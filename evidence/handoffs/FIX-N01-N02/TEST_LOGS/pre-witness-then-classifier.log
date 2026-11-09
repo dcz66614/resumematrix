@@ -1,0 +1,27 @@
+
+==================================== ERRORS ====================================
+________________ ERROR collecting tests/witness/test_witness.py ________________
+ImportError while importing test module '/home/hatch/workspace/p019-resumematrix/tests/witness/test_witness.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/witness/test_witness.py:28: in <module>
+    from conftest import (
+E   ImportError: cannot import name 'case_by_id' from 'conftest' (/home/hatch/workspace/p019-resumematrix/tests/classifier/conftest.py)
+____________ ERROR collecting tests/witness/test_witness_matrix.py _____________
+ImportError while importing test module '/home/hatch/workspace/p019-resumematrix/tests/witness/test_witness_matrix.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/witness/test_witness_matrix.py:38: in <module>
+    from conftest import (
+E   ImportError: cannot import name 'raw_diff_for' from 'conftest' (/home/hatch/workspace/p019-resumematrix/tests/classifier/conftest.py)
+=========================== short test summary info ============================
+ERROR tests/witness/test_witness.py
+ERROR tests/witness/test_witness_matrix.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 2 errors during collection !!!!!!!!!!!!!!!!!!!!
+2 errors in 0.26s

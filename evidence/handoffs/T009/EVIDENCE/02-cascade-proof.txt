@@ -1,0 +1,17 @@
+== 03 CASCADE DELETE PROOF ==
+delete_workspace returned: {'contract_versions': 1, 'fixtures': 192, 'runs': 1, 'matrix_cells': 168, 'witnesses': 48, 'exports': 2, 'workspaces': 1}
+  workspaces: 0 rows remain
+  contract_versions: 0 rows remain
+  fixtures: 0 rows remain
+  runs: 0 rows remain
+  exports: 0 rows remain
+  matrix_cells: 0 rows remain
+  witnesses: 0 rows remain
+get_workspace after delete: None
+get_run after delete: None
+
+== 04 DATABASE FILE REMOVAL ==
+file exists before: True
+delete_database_file: True
+file exists after: False
+EVIDENCE COMPLETE: workspace deletion leaves no related rows; database file removal leaves no file.

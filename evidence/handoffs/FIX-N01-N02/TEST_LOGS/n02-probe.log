@@ -1,0 +1,6 @@
+all-None -> ValueError: M06: change names no parameter operation (removed_parameter, renamed_parameter and added_parameter are all missing or empty) for tool 'lookup'
+renamed={} -> ValueError: M06: change names no parameter operation (removed_parameter, renamed_parameter and added_parameter are all missing or empty) for tool 'lookup'
+removed='' renamed={} -> ValueError: M06: change names no parameter operation (removed_parameter, renamed_parameter and added_parameter are all missing or empty) for tool 'lookup'
+CASE-CP-G01-P01-M06 -> builds OK
+CASE-CP-G01-P02-M06 -> builds OK
+CASE-CP-G01-P03-M06 -> builds OK

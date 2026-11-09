@@ -1,0 +1,124 @@
+{
+  "bounds": {
+    "max_completed_path_length": 64,
+    "max_edges_per_graph": 128,
+    "max_nesting_depth": 3,
+    "max_nodes_per_graph": 64,
+    "max_reads_writes_per_node": 32,
+    "max_state_keys": 128,
+    "max_string_length": 100000,
+    "max_tool_parameters": 64
+  },
+  "classification": {
+    "default_for_unknown": "UNVERIFIABLE",
+    "fail_closed": true,
+    "semantics": {
+      "COMPATIBLE": "Resume on the new version follows a semantically equivalent path with no migration and no protected-state loss.",
+      "INCOMPATIBLE": "Resume cannot proceed without losing state, changing semantics, or mis-calling a tool; the case must be blocked.",
+      "MIGRATION_REQUIRED": "A structural change was detected, but an explicit, finite, verifiable migration witness exists; it is validated only on a temporary synthetic copy, never by writing back the original checkpoint.",
+      "UNVERIFIABLE": "A required contract is missing, or an unsupported/dynamic construct was encountered; fail-closed, never reported as compatible."
+    },
+    "values": [
+      "COMPATIBLE",
+      "MIGRATION_REQUIRED",
+      "INCOMPATIBLE",
+      "UNVERIFIABLE"
+    ]
+  },
+  "contract": "resumematrix/v1",
+  "contract_version": "1.0.0",
+  "description": "Frozen enumeration values for compatibility classification, mutation classes, pause positions, graph templates, node kinds, pending-action kinds, witness operations and supported state types. UNVERIFIABLE is fail-closed: it must never be reported as compatible.",
+  "graph_template_descriptions": {
+    "G01-linear": "Sequential task path, no branches.",
+    "G02-conditional": "Contains a deterministic conditional branch decided by a state value already in the checkpoint.",
+    "G03-approval": "Contains an approval state; tests use only pre-set synthetic approval values, never a real human approval.",
+    "G04-tool-chain": "Sequential calls to several Mock Tool nodes."
+  },
+  "graph_templates": [
+    "G01-linear",
+    "G02-conditional",
+    "G03-approval",
+    "G04-tool-chain"
+  ],
+  "mock_result_status": [
+    "ok",
+    "error"
+  ],
+  "mutation_classes": [
+    {
+      "change": "node_rename",
+      "code": "M01",
+      "description": "A node_id changed but its semantic_key is unchanged. A unique explicit node mapping may yield a migration witness.",
+      "name": "M01_NODE_RENAME"
+    },
+    {
+      "change": "node_delete",
+      "code": "M02",
+      "description": "A node was deleted. If the checkpoint still needs to enter the deleted node and no semantically equivalent replacement path exists, the case is INCOMPATIBLE.",
+      "name": "M02_NODE_DELETE"
+    },
+    {
+      "change": "state_key_rename",
+      "code": "M03",
+      "description": "A state key was renamed. The old value must be preserved through an explicit mapping; silent discard is a state loss and blocks.",
+      "name": "M03_STATE_KEY_RENAME"
+    },
+    {
+      "change": "field_type_narrowing",
+      "code": "M04",
+      "description": "A field type was narrowed. Each checkpoint value must satisfy the new type; only a lossless conversion may be proposed as migration.",
+      "name": "M04_FIELD_TYPE_NARROWING"
+    },
+    {
+      "change": "tool_name_change",
+      "code": "M05",
+      "description": "A tool_name changed. Semantic identity is operation_id; a name change alone must never be judged by string similarity.",
+      "name": "M05_TOOL_NAME_CHANGE"
+    },
+    {
+      "change": "pending_tool_param_change",
+      "code": "M06",
+      "description": "Parameters of the pending tool changed. Missing required parameters, lost parameter semantics, or a non-lossless conversion blocks.",
+      "name": "M06_PENDING_TOOL_PARAM_CHANGE"
+    }
+  ],
+  "node_kinds": [
+    "start",
+    "task",
+    "conditional",
+    "approval",
+    "tool",
+    "terminal"
+  ],
+  "pause_positions": [
+    "BEFORE_NODE",
+    "AFTER_NODE",
+    "WAITING_APPROVAL",
+    "WAITING_TOOL_RESULT",
+    "BEFORE_TOOL_DISPATCH",
+    "AFTER_TOOL_RESULT"
+  ],
+  "pending_action_kinds": [
+    "none",
+    "tool_dispatch",
+    "tool_result",
+    "approval"
+  ],
+  "supported_state_types": [
+    "string",
+    "integer",
+    "number",
+    "boolean",
+    "array",
+    "object",
+    "null"
+  ],
+  "title": "Compatibility enums for P019 ResumeMatrix",
+  "witness_operations": [
+    "map_node",
+    "map_state_key",
+    "cast_state_value",
+    "map_tool_name",
+    "map_tool_parameter"
+  ]
+}

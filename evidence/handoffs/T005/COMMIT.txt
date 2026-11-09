@@ -1,0 +1,2 @@
+9abd6d4a1dae1da0df83ef2acf1cffd30ae1f7b8
+9abd6d4a1dae1da0df83ef2acf1cffd30ae1f7b8 T005: old/new path comparison and compatibility classification

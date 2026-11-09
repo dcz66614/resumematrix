@@ -1,0 +1,18 @@
+=== bad fixtures dir ===
+error: run-matrix: fixtures directory not found: /tmp/does-not-exist
+exit=1
+=== unknown run ===
+error: export-report: no run 'nope' in /tmp/t010-evidence/repo.sqlite3
+exit=1
+=== duplicate run id ===
+error: run-matrix: run 'evidence-002' already exists in /tmp/t010-evidence/repo.sqlite3; pick a different --run-id
+exit=1
+=== missing database file ===
+error: list-runs: database file not found: /tmp/t010-evidence/no-such.sqlite3
+exit=1
+=== illegal run id (path traversal attempt) ===
+error: run-matrix: run_id '../evil' must match [A-Za-z0-9][A-Za-z0-9_-]{0,127} (it is also used as an export filename, so no path characters)
+exit=1
+=== --db without --workspace ===
+error: run-matrix: --db needs --workspace (which workspace should store this run?)
+exit=1

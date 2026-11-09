@@ -1,0 +1,30 @@
+{
+  "case": "CASE-CP-G01-P01-M02",
+  "steps": [
+    {
+      "step": 1,
+      "action": "focus old-panel node prepare",
+      "observed": "prepare"
+    },
+    {
+      "step": 2,
+      "action": "press ArrowDown",
+      "observed": "tool.lookup"
+    },
+    {
+      "step": 3,
+      "action": "press Enter on tool.lookup",
+      "observed": "Selected node (semantic key “lookup”) is highlighted in both graphs."
+    },
+    {
+      "step": 4,
+      "action": "check new-panel tool.lookup selection outline",
+      "observed": "rgb(0, 0, 0) solid 3px"
+    },
+    {
+      "step": 5,
+      "action": "check new-panel tool.lookup aria-label",
+      "observed": "tool.lookup (tool). Status: Pending — on resume path, not yet executed. Selected."
+    }
+  ]
+}

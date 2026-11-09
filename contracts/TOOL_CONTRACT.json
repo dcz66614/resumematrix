@@ -1,0 +1,215 @@
+{
+  "$defs": {
+    "ToolParameter": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "description": "Human-readable note. Documentation only.",
+          "maxLength": 500,
+          "type": "string"
+        },
+        "enum": {
+          "description": "Allowed literal values for this parameter. Values must match the declared type.",
+          "maxItems": 64,
+          "minItems": 1,
+          "type": "array"
+        },
+        "items": {
+          "$ref": "#/$defs/ToolParameter",
+          "description": "Element schema. Only meaningful for type array. Nesting depth is at most 3 (semantic rule)."
+        },
+        "maxItems": {
+          "description": "Maximum array length. Only meaningful for type array.",
+          "maximum": 10000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "maxLength": {
+          "description": "Maximum string length. Only meaningful for type string.",
+          "maximum": 100000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "maximum": {
+          "description": "Inclusive upper bound. Only meaningful for type integer/number.",
+          "type": "number"
+        },
+        "minItems": {
+          "description": "Minimum array length. Only meaningful for type array.",
+          "maximum": 10000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "minLength": {
+          "description": "Minimum string length. Only meaningful for type string.",
+          "maximum": 100000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "minimum": {
+          "description": "Inclusive lower bound. Only meaningful for type integer/number.",
+          "type": "number"
+        },
+        "properties": {
+          "additionalProperties": {
+            "$ref": "#/$defs/ToolParameter"
+          },
+          "description": "Nested object properties. Only meaningful for type object. Nesting depth is at most 3 (semantic rule).",
+          "maxProperties": 64,
+          "type": "object"
+        },
+        "required": {
+          "description": "Required nested keys. Only meaningful for type object; every entry must be a key of properties.",
+          "items": {
+            "pattern": "^[a-z][a-zA-Z0-9_]{0,63}$",
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "type": {
+          "description": "Frozen supported type set, shared with the State Schema subset.",
+          "enum": [
+            "string",
+            "integer",
+            "number",
+            "boolean",
+            "array",
+            "object",
+            "null"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "https://resumematrix.local/contracts/tool/v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "contract": "resumematrix/v1",
+  "contract_version": "1.0.0",
+  "description": "Frozen Tool Contract for P019 ResumeMatrix (resumematrix/v1). Every tool is a deterministic Mock Tool: it never performs network access, never calls a real service, and never produces a side effect. A tool's semantic identity is its stable operation_id, not its tool_name (M05). The mock_result is the single fixed response the tool returns for any parameters that satisfy parameters_schema.",
+  "properties": {
+    "contract_version": {
+      "const": "resumematrix/v1",
+      "description": "Contract identifier. Only resumematrix/v1 is accepted by this version."
+    },
+    "description": {
+      "description": "Optional human-readable note. Documentation only; never part of the semantic comparison.",
+      "maxLength": 500,
+      "type": "string"
+    },
+    "mock_result": {
+      "additionalProperties": false,
+      "properties": {
+        "payload": {
+          "description": "Fixed deterministic result payload. Must contain only JSON values; must not contain wall-clock time, random UUIDs, machine paths, or any other non-deterministic value.",
+          "type": "object"
+        },
+        "status": {
+          "description": "Fixed outcome of the mock call. Deterministic: the same tool always returns the same status.",
+          "enum": [
+            "ok",
+            "error"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "payload"
+      ],
+      "type": "object"
+    },
+    "operation_id": {
+      "description": "Stable semantic identity, e.g. catalog.lookup.v1. Two tools with the same operation_id are the same operation even if tool_name differs. A changed operation_id means a different operation.",
+      "pattern": "^[a-z][a-z0-9_.-]+\\.v[0-9]+$",
+      "type": "string"
+    },
+    "parameters_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "additionalProperties": {
+          "const": false,
+          "description": "Undeclared parameters are forbidden. A call supplying an undeclared parameter is invalid."
+        },
+        "properties": {
+          "additionalProperties": {
+            "$ref": "#/$defs/ToolParameter"
+          },
+          "description": "Declared parameters. Every parameter a checkpoint pending_action supplies must be declared here.",
+          "maxProperties": 64,
+          "type": "object"
+        },
+        "required": {
+          "description": "Parameters that must be present in every call. Every entry must be a key of properties (semantic rule).",
+          "items": {
+            "pattern": "^[a-z][a-zA-Z0-9_]{0,63}$",
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "type": {
+          "const": "object",
+          "description": "Tool parameters are always a JSON object."
+        }
+      },
+      "required": [
+        "type",
+        "properties"
+      ],
+      "type": "object"
+    },
+    "tool_name": {
+      "description": "Display/invocation name of the tool. May change across versions (M05); identity is operation_id.",
+      "pattern": "^[a-z][a-z0-9_]{0,63}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "contract_version",
+    "tool_name",
+    "operation_id",
+    "parameters_schema",
+    "mock_result"
+  ],
+  "title": "ToolContract",
+  "type": "object",
+  "examples": [
+    {
+      "contract_version": "resumematrix/v1",
+      "tool_name": "lookup",
+      "operation_id": "catalog.lookup.v1",
+      "parameters_schema": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "key"
+        ],
+        "additionalProperties": false
+      },
+      "mock_result": {
+        "status": "ok",
+        "payload": {
+          "item": "synthetic-item-7"
+        }
+      }
+    }
+  ],
+  "invalid_examples_must_be_rejected": [
+    "missing mock_result or operation_id",
+    "operation_id without a .vN suffix",
+    "mock_result status outside ok/error",
+    "parameters_schema allowing undeclared parameters (additionalProperties true)",
+    "parameter type outside the frozen set, e.g. datetime"
+  ]
+}

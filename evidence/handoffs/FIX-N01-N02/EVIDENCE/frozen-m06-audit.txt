@@ -1,0 +1,33 @@
+total mutation_cases: 144
+M06 cases: 24
+Counter({('removed_parameter',): 8, ('added_parameter',): 8, ('renamed_parameter',): 8})
+cases with NO parameter op at all (removed+renamed+added all missing/empty): []
+cases with renamed_parameter == {} : []
+cases with removed+renamed both missing/empty (incl. added-only): ['CASE-CP-G01-P02-M06', 'CASE-CP-G01-P05-M06', 'CASE-CP-G02-P02-M06', 'CASE-CP-G02-P05-M06', 'CASE-CP-G03-P02-M06', 'CASE-CP-G03-P05-M06', 'CASE-CP-G04-P02-M06', 'CASE-CP-G04-P05-M06']
+added-only (legit, removed+renamed absent but added present): ['CASE-CP-G01-P02-M06', 'CASE-CP-G01-P05-M06', 'CASE-CP-G02-P02-M06', 'CASE-CP-G02-P05-M06', 'CASE-CP-G03-P02-M06', 'CASE-CP-G03-P05-M06', 'CASE-CP-G04-P02-M06', 'CASE-CP-G04-P05-M06']
+removed-only: ['CASE-CP-G01-P01-M06', 'CASE-CP-G01-P04-M06', 'CASE-CP-G02-P01-M06', 'CASE-CP-G02-P04-M06', 'CASE-CP-G03-P01-M06', 'CASE-CP-G03-P04-M06', 'CASE-CP-G04-P01-M06', 'CASE-CP-G04-P04-M06']
+renamed-only: ['CASE-CP-G01-P03-M06', 'CASE-CP-G01-P06-M06', 'CASE-CP-G02-P03-M06', 'CASE-CP-G02-P06-M06', 'CASE-CP-G03-P03-M06', 'CASE-CP-G03-P06-M06', 'CASE-CP-G04-P03-M06', 'CASE-CP-G04-P06-M06']
+CASE-CP-G01-P01-M06 removed= 'key' renamed= None added= None
+CASE-CP-G01-P02-M06 removed= None renamed= None added= 'limit'
+CASE-CP-G01-P03-M06 removed= None renamed= {'new': 'query_key', 'old': 'key'} added= None
+CASE-CP-G01-P04-M06 removed= 'key' renamed= None added= None
+CASE-CP-G01-P05-M06 removed= None renamed= None added= 'limit'
+CASE-CP-G01-P06-M06 removed= None renamed= {'new': 'query_key', 'old': 'key'} added= None
+CASE-CP-G02-P01-M06 removed= 'key' renamed= None added= None
+CASE-CP-G02-P02-M06 removed= None renamed= None added= 'limit'
+CASE-CP-G02-P03-M06 removed= None renamed= {'new': 'query_key', 'old': 'key'} added= None
+CASE-CP-G02-P04-M06 removed= 'key' renamed= None added= None
+CASE-CP-G02-P05-M06 removed= None renamed= None added= 'limit'
+CASE-CP-G02-P06-M06 removed= None renamed= {'new': 'query_key', 'old': 'key'} added= None
+CASE-CP-G03-P01-M06 removed= 'key' renamed= None added= None
+CASE-CP-G03-P02-M06 removed= None renamed= None added= 'limit'
+CASE-CP-G03-P03-M06 removed= None renamed= {'new': 'query_key', 'old': 'key'} added= None
+CASE-CP-G03-P04-M06 removed= 'key' renamed= None added= None
+CASE-CP-G03-P05-M06 removed= None renamed= None added= 'limit'
+CASE-CP-G03-P06-M06 removed= None renamed= {'new': 'query_key', 'old': 'key'} added= None
+CASE-CP-G04-P01-M06 removed= 'key' renamed= None added= None
+CASE-CP-G04-P02-M06 removed= None renamed= None added= 'detail_level'
+CASE-CP-G04-P03-M06 removed= None renamed= {'new': 'subject', 'old': 'item'} added= None
+CASE-CP-G04-P04-M06 removed= 'item' renamed= None added= None
+CASE-CP-G04-P05-M06 removed= None renamed= None added= 'detail_level'
+CASE-CP-G04-P06-M06 removed= None renamed= {'new': 'subject', 'old': 'item'} added= None

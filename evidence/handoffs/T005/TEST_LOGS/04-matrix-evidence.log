@@ -1,0 +1,47 @@
+{
+  "confusion_matrix": {
+    "COMPATIBLE": {
+      "COMPATIBLE": 72,
+      "INCOMPATIBLE": 0,
+      "MIGRATION_REQUIRED": 0,
+      "UNVERIFIABLE": 0
+    },
+    "INCOMPATIBLE": {
+      "COMPATIBLE": 0,
+      "INCOMPATIBLE": 48,
+      "MIGRATION_REQUIRED": 0,
+      "UNVERIFIABLE": 0
+    },
+    "MIGRATION_REQUIRED": {
+      "COMPATIBLE": 0,
+      "INCOMPATIBLE": 0,
+      "MIGRATION_REQUIRED": 48,
+      "UNVERIFIABLE": 0
+    },
+    "UNVERIFIABLE": {
+      "COMPATIBLE": 0,
+      "INCOMPATIBLE": 0,
+      "MIGRATION_REQUIRED": 0,
+      "UNVERIFIABLE": 0
+    }
+  },
+  "counts_actual": {
+    "COMPATIBLE": 72,
+    "INCOMPATIBLE": 48,
+    "MIGRATION_REQUIRED": 48,
+    "UNVERIFIABLE": 0
+  },
+  "false_block": 0,
+  "false_block_case_ids": [],
+  "label_match": 168,
+  "label_mismatch": 0,
+  "mismatched_case_ids": [],
+  "silent_state_loss": 0,
+  "silent_state_loss_case_ids": [],
+  "tool_misrouting_case_ids": [],
+  "tool_misrouting_cases": 0,
+  "total": 168,
+  "wrong_recovery_node": 0,
+  "wrong_recovery_node_case_ids": []
+}
+rows: 168

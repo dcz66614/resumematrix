@@ -1,0 +1,16 @@
+
+> resumematrix-ui@0.1.0 test
+> vitest run --run graph-compare
+
+
+ RUN  v3.2.7 /home/hatch/workspace/p019-resumematrix/ui
+
+ ✓ tests/graph-compare/deriveGraph.test.ts (10 tests) 23ms
+ ✓ tests/graph-compare/trace-conformance.test.ts (5 tests) 72ms
+ ✓ tests/graph-compare/GraphCompare.test.tsx (5 tests) 518ms
+
+ Test Files  3 passed (3)
+      Tests  20 passed (20)
+   Start at  02:47:13
+   Duration  3.25s (transform 614ms, setup 836ms, collect 1.08s, tests 613ms, environment 3.46s, prepare 752ms)
+

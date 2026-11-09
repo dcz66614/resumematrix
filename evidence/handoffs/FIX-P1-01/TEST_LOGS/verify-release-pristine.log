@@ -1,0 +1,31 @@
+verify-release: release gate summary
+
+| Step | Result | Time | Detail |
+|---|---|---|---|
+| pytest | PASS | 47.6s | exit 0 |
+| verify-s0 | PASS | 12.5s | exit 0 |
+| ui-tests | FAIL | 0.4s | exit 127 |
+| ui-build | FAIL | 0.3s | exit 127 |
+| hash-check | PASS | 0.0s | three canonical hashes match the frozen S0 hashes; verdict PASS; 168/168 labels |
+
+## Failing step output (tail)
+
+### ui-tests
+
+```
+> resumematrix-ui@0.1.0 test
+> vitest run
+
+sh: 1: vitest: not found
+```
+
+### ui-build
+
+```
+> resumematrix-ui@0.1.0 build
+> tsc -b && vite build
+
+sh: 1: tsc: not found
+```
+
+## Verdict: FAIL

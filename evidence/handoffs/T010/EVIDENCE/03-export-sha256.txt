@@ -1,0 +1,11 @@
+SHA-256 of the two independent exports of the same input (run-id evidence-001):
+f34b7713e5d0c16de95d2218be9e9d0e11d0da9ce1d924bd4ce5609d609918d9  evidence/handoffs/T010/EVIDENCE/exports-run1/report-evidence-001.json
+ae768b990c65f9f937f51131c0032f82d8d551b1b61e638ab604519e62778c60  evidence/handoffs/T010/EVIDENCE/exports-run1/report-evidence-001.md
+f34b7713e5d0c16de95d2218be9e9d0e11d0da9ce1d924bd4ce5609d609918d9  evidence/handoffs/T010/EVIDENCE/exports-run2/report-evidence-001.json
+ae768b990c65f9f937f51131c0032f82d8d551b1b61e638ab604519e62778c60  evidence/handoffs/T010/EVIDENCE/exports-run2/report-evidence-001.md
+
+DETERMINISM: byte-identical (both formats)
+
+USER_VALUE_NOT_MEASURED occurrences:
+evidence/handoffs/T010/EVIDENCE/exports-run1/report-evidence-001.json:1
+evidence/handoffs/T010/EVIDENCE/exports-run1/report-evidence-001.md:1

@@ -1,0 +1,8 @@
+
+Running 2 tests using 1 worker
+
+  ✓  1 tests/e2e/graph-compare.spec.ts:19:1 › graph-compare screenshots: COMPATIBLE, MIGRATION_REQUIRED, INCOMPATIBLE (2.4s)
+  ✓  2 tests/e2e/graph-compare.spec.ts:34:1 › keyboard operation log: focus, ArrowDown, Enter, cross-panel sync (1.7s)
+
+  2 passed (6.4s)
+playwright exit: 0

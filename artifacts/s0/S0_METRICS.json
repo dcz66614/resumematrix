@@ -1,0 +1,112 @@
+{
+  "contract_version": "resumematrix/v1",
+  "counts_actual": {
+    "COMPATIBLE": 72,
+    "INCOMPATIBLE": 48,
+    "MIGRATION_REQUIRED": 48,
+    "UNVERIFIABLE": 0,
+    "match": 168,
+    "mismatch": 0
+  },
+  "gates": {
+    "false_block_rate": {
+      "case_ids": [],
+      "denominator": 72,
+      "numerator": 0,
+      "passed": true,
+      "required": "<=5% (<=3 of 72)"
+    },
+    "incompatible_detection": {
+      "case_ids": [
+        "CASE-CP-G01-P01-M03",
+        "CASE-CP-G01-P01-M06",
+        "CASE-CP-G01-P02-M02",
+        "CASE-CP-G01-P02-M05",
+        "CASE-CP-G01-P03-M01",
+        "CASE-CP-G01-P03-M04",
+        "CASE-CP-G01-P04-M03",
+        "CASE-CP-G01-P04-M06",
+        "CASE-CP-G01-P05-M02",
+        "CASE-CP-G01-P05-M05",
+        "CASE-CP-G01-P06-M01",
+        "CASE-CP-G01-P06-M04",
+        "CASE-CP-G02-P01-M03",
+        "CASE-CP-G02-P01-M06",
+        "CASE-CP-G02-P02-M02",
+        "CASE-CP-G02-P02-M05",
+        "CASE-CP-G02-P03-M01",
+        "CASE-CP-G02-P03-M04",
+        "CASE-CP-G02-P04-M03",
+        "CASE-CP-G02-P04-M06",
+        "CASE-CP-G02-P05-M02",
+        "CASE-CP-G02-P05-M05",
+        "CASE-CP-G02-P06-M01",
+        "CASE-CP-G02-P06-M04",
+        "CASE-CP-G03-P01-M03",
+        "CASE-CP-G03-P01-M06",
+        "CASE-CP-G03-P02-M02",
+        "CASE-CP-G03-P02-M05",
+        "CASE-CP-G03-P03-M01",
+        "CASE-CP-G03-P03-M04",
+        "CASE-CP-G03-P04-M03",
+        "CASE-CP-G03-P04-M06",
+        "CASE-CP-G03-P05-M02",
+        "CASE-CP-G03-P05-M05",
+        "CASE-CP-G03-P06-M01",
+        "CASE-CP-G03-P06-M04",
+        "CASE-CP-G04-P01-M03",
+        "CASE-CP-G04-P01-M06",
+        "CASE-CP-G04-P02-M02",
+        "CASE-CP-G04-P02-M05",
+        "CASE-CP-G04-P03-M01",
+        "CASE-CP-G04-P03-M04",
+        "CASE-CP-G04-P04-M03",
+        "CASE-CP-G04-P04-M06",
+        "CASE-CP-G04-P05-M02",
+        "CASE-CP-G04-P05-M05",
+        "CASE-CP-G04-P06-M01",
+        "CASE-CP-G04-P06-M04"
+      ],
+      "denominator": 48,
+      "missed_case_ids": [],
+      "numerator": 48,
+      "passed": true,
+      "required": "100% (48/48)"
+    },
+    "repeat_hash": {
+      "case_ids": [],
+      "denominator": 100,
+      "hashes": {
+        "compatibility_matrix_sha256": "8ea8cceaa257bccf81d62c598c7a0a336a2646d8ef8c433d12b95c13970a2d75",
+        "migration_witnesses_sha256": "37243bcd7abe60c21068b96f55b8d6fd8c45744545ff2e8811c8e3a3c953fc91",
+        "oracle_comparison_sha256": "e53dfb7f8eb8dfb778c9203aa06f4f109d0874869f5741b8476076fbe4c170c4",
+        "run": 1
+      },
+      "numerator": 100,
+      "passed": true,
+      "required": "100 runs, identical SHA-256"
+    },
+    "silent_state_loss": {
+      "case_ids": [],
+      "denominator": 168,
+      "numerator": 0,
+      "passed": true,
+      "required": "0"
+    },
+    "wrong_recovery_node": {
+      "case_ids": [],
+      "denominator": 168,
+      "numerator": 0,
+      "passed": true,
+      "required": "0"
+    }
+  },
+  "label_match": 168,
+  "label_mismatch": 0,
+  "migration_witnesses_expected": 48,
+  "migration_witnesses_validated": 48,
+  "mismatched_case_ids": [],
+  "seed": "P019-RESUMEMATRIX-S0-2026-01",
+  "total_cases": 168,
+  "verdict": "PASS"
+}

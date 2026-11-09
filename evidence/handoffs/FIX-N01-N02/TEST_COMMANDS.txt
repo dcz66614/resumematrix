@@ -1,0 +1,61 @@
+# FIX-N01-N02 实际运行的测试命令（全部由修复员本人实际运行）
+
+工作目录：`~/workspace/p019-resumematrix`（除注明外）
+Python：`.venv/bin/python`（Python 3.12.3）。开始 HEAD：`8261002`。
+基线（修复前）：`.venv/bin/python -m pytest -q` = 374 passed（66.50s）。
+
+## N-01 复现（修复前，HEAD 8261002 干净树）
+
+| 命令 | 结果 | 退出码 |
+|---|---|---|
+| `.venv/bin/python -m pytest -q tests/compare tests/witness` | 2 errors during collection（`ImportError: cannot import name 'enter' / 'run_witnessed' from 'conftest' (.../tests/witness/conftest.py)`） | 2 |
+| `.venv/bin/python -m pytest -q tests/witness tests/compare` | 2 errors（`ImportError: cannot import name 'case_by_id' / 'raw_diff_for' from 'conftest' (.../tests/compare/conftest.py)`） | 2 |
+| `.venv/bin/python -m pytest -q tests/witness tests/classifier` | 2 errors（`ImportError: cannot import name 'case_by_id' / 'raw_diff_for' from 'conftest' (.../tests/classifier/conftest.py)`） | 2 |
+| `.venv/bin/python -m pytest -q tests/classifier tests/witness` | 1 error（`ImportError: cannot import name 'enter' from 'conftest' (.../tests/witness/conftest.py)`；注：任务书称双向均为 2 errors，实测此向为 1 error） | 2 |
+| `.venv/bin/python -m pytest -q tests/compare tests/classifier` | 74 passed | 0 |
+| `.venv/bin/python -m pytest -q tests/classifier tests/compare` | 74 passed | 0 |
+
+对应日志：`TEST_LOGS/pre-*.log`。
+
+## N-01 修复后（双向子集）
+
+| 命令 | 结果 | 退出码 |
+|---|---|---|
+| `.venv/bin/python -m pytest -q tests/compare tests/witness` | 75 passed（1.40s） | 0 |
+| `.venv/bin/python -m pytest -q tests/witness tests/compare` | 75 passed（1.15s） | 0 |
+| `.venv/bin/python -m pytest -q tests/witness tests/classifier` | 63 passed（0.38s） | 0 |
+| `.venv/bin/python -m pytest -q tests/classifier tests/witness` | 63 passed（0.36s） | 0 |
+| `.venv/bin/python -m pytest -q tests/compare tests/classifier` | 74 passed（0.92s） | 0 |
+| `.venv/bin/python -m pytest -q tests/classifier tests/compare` | 74 passed（0.92s） | 0 |
+| `.venv/bin/python -m pytest -q tests/regression tests/security` | 96 passed（10.23s） | 0 |
+| `.venv/bin/python -m pytest -q tests/security tests/regression` | 96 passed（10.07s） | 0 |
+
+对应日志：`TEST_LOGS/pytest-*.log`（不含 `pytest-full.log`）。
+
+## N-02 探针与回归测试（修复后）
+
+| 命令 | 结果 | 退出码 |
+|---|---|---|
+| 直接探针（`TEST_LOGS/n02-probe.log` 的 heredoc：对 CASE-CP-G01-P01-M06 的深拷贝改 change 后调 `cli_mod.build_new_contracts`） | 三空形态（全 None；`renamed_parameter: {}`；`removed: ""` + `renamed: {}`）均抛 `ValueError: M06: change names no parameter operation ... for tool 'lookup'`；CASE-CP-G01-P01/P02/P03-M06 三合法形态均 builds OK | 0 |
+| `.venv/bin/python -m pytest -q tests/regression/test_unknown_constructs.py -k m06` | 9 passed，24 deselected（9 = 1 个既有 M06 dangling-reference 参数 + 2 个既有 M06 dangling-parameter 参数 + 3 个新增 empty-op + 3 个新增 single-op guard） | 0 |
+
+## 全量与门禁（修复后）
+
+| 命令 | 结果 | 退出码 |
+|---|---|---|
+| `.venv/bin/python -m pytest -q` | 380 passed（46.11s；基线 374 + 新增 6） | 0 |
+| `.venv/bin/python -m resumematrix.cli verify-s0` | PASS（label match 168/168；incompatible 48/48；silent loss 0；wrong node 0；false block 0/72；repeat 100 runs identical=True） | 0 |
+| `.venv/bin/python -c` 重算三哈希（`cli.load_s0_fixtures` + `run_matrix_data` + `canonical_sha256`） | compatibility `8ea8cceaa257bccf81d62c598c7a0a336a2646d8ef8c433d12b95c13970a2d75`；oracle `e53dfb7f8eb8dfb778c9203aa06f4f109d0874869f5741b8476076fbe4c170c4`；witnesses `37243bcd7abe60c21068b96f55b8d6fd8c45744545ff2e8811c8e3a3c953fc91`；三者与冻结值完全一致 | 0 |
+| `.venv/bin/python -m resumematrix.cli verify-release` | PASS（pytest PASS 46.4s；verify-s0 PASS 9.1s；ui-tests PASS 10.2s；ui-build PASS 8.1s；hash-check PASS） | 0 |
+
+对应日志：`TEST_LOGS/pytest-full.log`、`verify-s0.log`、
+`canonical-hashes.log`、`verify-release.log`。
+
+## 附加核查（修复后，审计用）
+
+| 命令 | 结果 | 退出码 |
+|---|---|---|
+| `.venv/bin/python -m pytest -q tests/contracts tests/fixtures` | 45 passed（0.14s） | 0 |
+| `.venv/bin/python -m pytest -q tests/cli tests/report tests/s0 tests/engine tests/repository` | 133 passed（34.38s） | 0 |
+| 冻结 M06 审计（`EVIDENCE/frozen-m06-audit.txt` 的 heredoc：读 `fixtures/s0/MIGRATION_MUTATIONS.json`，按 removed/renamed/added 形态分类 24 个 M06 案例） | removed-only 8 / added-only 8 / renamed-only 8；无参数操作 0 个；`renamed_parameter: {}` 0 个 | 0 |
+| conftest 审计（`EVIDENCE/conftest-audit.txt`） | 修复前裸 `from conftest import` 5 处（compare 2、classifier 1、witness 2）；修复后 grep 为 0 处；compare 与 classifier 的 conftest 逐字节相同（`cmp` IDENTICAL） | 0 |

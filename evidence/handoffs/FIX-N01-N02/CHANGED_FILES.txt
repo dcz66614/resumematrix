@@ -1,0 +1,10 @@
+src/resumematrix/cli/__init__.py  66310
+tests/classifier/test_classifier.py  13073
+tests/compare/test_compare.py  15614
+tests/compare/test_matrix.py  6212
+tests/regression/test_unknown_constructs.py  19527
+tests/witness/test_witness.py  18101
+tests/witness/test_witness_matrix.py  9124
+tests/classifier/__init__.py  0
+tests/compare/__init__.py  0
+tests/witness/__init__.py  0

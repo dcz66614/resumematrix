@@ -1,0 +1,29 @@
+# FIX-P1-02 — test commands (all run from ~/workspace/p019-resumematrix,
+# Python is .venv/bin/python; bare `python` does not exist)
+
+# 1. Coordinator repro, BEFORE fix (pristine worktree at b56d37d;
+#    script: EVIDENCE/repro-p1-02-pristine.py, src/fixtures paths
+#    pointed at the worktree) — silent [] + matrix completes silently
+.venv/bin/python /tmp/fixp102/repro_pristine.py
+# (log: TEST_LOGS/repro-before-fix.log)
+
+# 2. Coordinator repro, AFTER fix (script saved as
+#    EVIDENCE/repro-p1-02.py) — ValueError, also from run_matrix_data
+.venv/bin/python /tmp/fixp102/repro.py
+# (log: TEST_LOGS/repro-after-fix.log)
+
+# 3. New regression tests only (7 new tests in test_unknown_constructs.py)
+.venv/bin/python -m pytest tests/regression/test_unknown_constructs.py -q
+# (log: TEST_LOGS/pytest-unknown-constructs.log)
+
+# 4. Full suite (367 baseline + 7 new = 374)
+.venv/bin/python -m pytest -q
+# (log: TEST_LOGS/pytest-full.log)
+
+# 5. S0 gate
+.venv/bin/python -m resumematrix.cli verify-s0
+# (log: TEST_LOGS/verify-s0.log)
+
+# 6. Release gate
+.venv/bin/python -m resumematrix.cli verify-release
+# (log: TEST_LOGS/verify-release.log)

@@ -1,0 +1,3 @@
+=== CMD: .venv/bin/python -m resumematrix.cli repeat-s0 --runs 100 ===
+repeat-s0: 100 runs, all_identical=True, hashes={'run': 1, 'compatibility_matrix_sha256': '8ea8cceaa257bccf81d62c598c7a0a336a2646d8ef8c433d12b95c13970a2d75', 'oracle_comparison_sha256': 'e53dfb7f8eb8dfb778c9203aa06f4f109d0874869f5741b8476076fbe4c170c4', 'migration_witnesses_sha256': '37243bcd7abe60c21068b96f55b8d6fd8c45744545ff2e8811c8e3a3c953fc91'}
+exit=0

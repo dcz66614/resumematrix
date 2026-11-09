@@ -1,0 +1,22 @@
+# FIX-P1-03 实际运行的测试命令（全部由修复员本人实际运行）
+
+工作目录：`~/workspace/p019-resumematrix`（除注明外）
+Python：`.venv/bin/python`（Python 3.12.3）。开始 HEAD：`0572002`。
+
+| 命令 | 结果 | 退出码 |
+|---|---|---|
+| `.venv/bin/python -m pytest -q tests/regression tests/security`（修复前，HEAD 干净副本 `/tmp/p019-repro`） | 4 errors during collection（`ImportError: cannot import name 'EXPECTED_HASHES' / 'canonical_json_bytes' from 'conftest' (.../tests/security/conftest.py)`） | 2 |
+| `.venv/bin/python -m pytest -q tests/regression tests/security`（修复后） | 83 passed（12.76s） | 0 |
+| `.venv/bin/python -m pytest -q tests/security tests/regression`（修复后） | 83 passed（14.56s） | 0 |
+| `.venv/bin/python -m pytest -q`（修复后） | 367 passed（64.70s） | 0 |
+| `.venv/bin/python -m resumematrix.cli verify-s0`（修复后） | PASS（label match 168/168；incompatible 48/48；silent loss 0；wrong node 0；false block 0/72；repeat 100 runs identical=True） | 0 |
+| `.venv/bin/python -c` 重算三哈希（`cli.load_s0_fixtures` + `run_matrix_data` + `canonical_sha256`，修复后） | compatibility `8ea8cceaa257bccf81d62c598c7a0a336a2646d8ef8c433d12b95c13970a2d75`；oracle `e53dfb7f8eb8dfb778c9203aa06f4f109d0874869f5741b8476076fbe4c170c4`；witnesses `37243bcd7abe60c21068b96f55b8d6fd8c45744545ff2e8811c8e3a3c953fc91` | 0 |
+
+对应日志见 `TEST_LOGS/`：
+`prefix-repro-regression-then-security.log`、
+`pytest-regression-then-security.log`、
+`pytest-security-then-regression.log`、`pytest-full.log`、
+`verify-s0.log`、`canonical-hashes.log`。
+
+未运行项：`verify-release` 与 `npm run test`（P1-03 只涉及 pytest
+收集次序，verify-s0 与全量 pytest 已覆盖；ui 未动）。

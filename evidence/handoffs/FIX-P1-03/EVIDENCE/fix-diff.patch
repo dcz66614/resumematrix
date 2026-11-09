@@ -1,0 +1,84 @@
+diff --git a/tests/regression/__init__.py b/tests/regression/__init__.py
+new file mode 100644
+index 0000000..e69de29
+diff --git a/tests/regression/test_boundaries.py b/tests/regression/test_boundaries.py
+index f719ce0..754f9a4 100644
+--- a/tests/regression/test_boundaries.py
++++ b/tests/regression/test_boundaries.py
+@@ -16,7 +16,7 @@ from resumematrix.engine.validation import (
+     validate_tool_contracts,
+ )
+ 
+-from conftest import case_setup, control_setup
++from tests.regression.conftest import case_setup, control_setup
+ 
+ 
+ def _graph_with_n_nodes(graph, target):
+diff --git a/tests/regression/test_offline.py b/tests/regression/test_offline.py
+index 9992a9f..6e0b645 100644
+--- a/tests/regression/test_offline.py
++++ b/tests/regression/test_offline.py
+@@ -5,7 +5,7 @@ standalone for the report); this module asserts it finds nothing.
+ """
+ from pathlib import Path
+ 
+-import offline_scan
++from tests.regression import offline_scan
+ 
+ 
+ def test_offline_scan_finds_nothing():
+diff --git a/tests/regression/test_regression_determinism.py b/tests/regression/test_regression_determinism.py
+index b060c22..b3077b1 100644
+--- a/tests/regression/test_regression_determinism.py
++++ b/tests/regression/test_regression_determinism.py
+@@ -13,7 +13,7 @@ import pytest
+ from resumematrix import cli as cli_mod
+ from resumematrix.report import render_json, render_markdown
+ 
+-from conftest import EXPECTED_HASHES, ROOT, fresh_matrix
++from tests.regression.conftest import EXPECTED_HASHES, ROOT, fresh_matrix
+ 
+ 
+ def test_repeat_100_runs_identical_hashes(s0_data):
+diff --git a/tests/regression/test_regression_matrix.py b/tests/regression/test_regression_matrix.py
+index e148abe..fb7df3b 100644
+--- a/tests/regression/test_regression_matrix.py
++++ b/tests/regression/test_regression_matrix.py
+@@ -9,7 +9,7 @@ import copy
+ from resumematrix import cli as cli_mod
+ from resumematrix.classifier import confusion_matrix
+ 
+-from conftest import EXPECTED_HASHES, fresh_matrix
++from tests.regression.conftest import EXPECTED_HASHES, fresh_matrix
+ 
+ 
+ def test_full_matrix_matches_goldens(s0_data):
+diff --git a/tests/regression/test_state_protection.py b/tests/regression/test_state_protection.py
+index 8a81da1..66663e7 100644
+--- a/tests/regression/test_state_protection.py
++++ b/tests/regression/test_state_protection.py
+@@ -13,7 +13,7 @@ from resumematrix import cli as cli_mod
+ from resumematrix.classifier import classify_traces
+ from resumematrix.engine import resume_new
+ 
+-from conftest import canonical_json_bytes, case_setup
++from tests.regression.conftest import canonical_json_bytes, case_setup
+ 
+ 
+ def _reference_and_actual(s0_data, case_id):
+diff --git a/tests/regression/test_unknown_constructs.py b/tests/regression/test_unknown_constructs.py
+index c647784..470d5e8 100644
+--- a/tests/regression/test_unknown_constructs.py
++++ b/tests/regression/test_unknown_constructs.py
+@@ -19,7 +19,7 @@ from resumematrix.engine.validation import (
+     validate_graph,
+ )
+ 
+-from conftest import case_setup
++from tests.regression.conftest import case_setup
+ 
+ 
+ def test_unknown_node_kind_is_unverifiable(s0_data, graphs, checkpoints,
+diff --git a/tests/security/__init__.py b/tests/security/__init__.py
+new file mode 100644
+index 0000000..e69de29

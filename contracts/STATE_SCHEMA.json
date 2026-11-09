@@ -1,0 +1,179 @@
+{
+  "$defs": {
+    "StateProperty": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "description": "Human-readable note. Documentation only; never part of the semantic comparison.",
+          "maxLength": 500,
+          "type": "string"
+        },
+        "enum": {
+          "description": "Allowed literal values for this property. Values must match the declared type.",
+          "maxItems": 64,
+          "minItems": 1,
+          "type": "array"
+        },
+        "items": {
+          "$ref": "#/$defs/StateProperty",
+          "description": "Element schema. Only meaningful for type array. Nesting depth of properties/items is at most 3 (semantic rule)."
+        },
+        "maxItems": {
+          "description": "Maximum array length. Only meaningful for type array.",
+          "maximum": 10000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "maxLength": {
+          "description": "Maximum string length (Unicode code points). Only meaningful for type string.",
+          "maximum": 100000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "maximum": {
+          "description": "Inclusive upper bound. Only meaningful for type integer/number.",
+          "type": "number"
+        },
+        "minItems": {
+          "description": "Minimum array length. Only meaningful for type array.",
+          "maximum": 10000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "minLength": {
+          "description": "Minimum string length (Unicode code points). Only meaningful for type string.",
+          "maximum": 100000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "minimum": {
+          "description": "Inclusive lower bound. Only meaningful for type integer/number.",
+          "type": "number"
+        },
+        "properties": {
+          "additionalProperties": {
+            "$ref": "#/$defs/StateProperty"
+          },
+          "description": "Nested object properties. Only meaningful for type object. Nesting depth is at most 3 (semantic rule).",
+          "maxProperties": 64,
+          "type": "object"
+        },
+        "required": {
+          "description": "Required nested keys. Only meaningful for type object; every entry must be a key of properties.",
+          "items": {
+            "pattern": "^[a-z][a-zA-Z0-9_]{0,63}$",
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "type": {
+          "description": "Frozen supported type set. No other type string is accepted.",
+          "enum": [
+            "string",
+            "integer",
+            "number",
+            "boolean",
+            "array",
+            "object",
+            "null"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "https://resumematrix.local/contracts/state/v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "contract": "resumematrix/v1",
+  "contract_version": "1.0.0",
+  "description": "Frozen JSON Schema subset for P019 ResumeMatrix (resumematrix/v1) agent state. Only the property keywords listed in $defs/StateProperty are supported. Anything outside this subset (e.g. $ref to external schemas, patternProperties, allOf/anyOf/oneOf/not, if/then, format assertions, recursive depth beyond 3) is unsupported and must yield UNVERIFIABLE, never a guessed validation.",
+  "properties": {
+    "contract_version": {
+      "const": "resumematrix/v1",
+      "description": "Contract identifier. Only resumematrix/v1 is accepted by this version."
+    },
+    "properties": {
+      "additionalProperties": {
+        "$ref": "#/$defs/StateProperty"
+      },
+      "description": "Declared state keys. Every key a graph node reads or writes, and every key present in a checkpoint state, must be declared here.",
+      "maxProperties": 128,
+      "minProperties": 1,
+      "type": "object"
+    },
+    "required": {
+      "description": "State keys that must be present in every checkpoint state. Every entry must be a key of properties (semantic rule, checked outside JSON Schema).",
+      "items": {
+        "pattern": "^[a-z][a-zA-Z0-9_]{0,63}$",
+        "type": "string"
+      },
+      "maxItems": 128,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "schema_version": {
+      "description": "Semantic version (MAJOR.MINOR.PATCH) of this state schema revision.",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "contract_version",
+    "schema_version",
+    "properties",
+    "required"
+  ],
+  "title": "StateSchema",
+  "type": "object",
+  "examples": [
+    {
+      "contract_version": "resumematrix/v1",
+      "schema_version": "1.0.0",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "approved": {
+          "type": "boolean"
+        },
+        "lookup_key": {
+          "type": "string"
+        },
+        "lookup_result": {
+          "type": "object",
+          "properties": {
+            "item": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "item"
+          ]
+        },
+        "retries": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        }
+      },
+      "required": [
+        "request_id"
+      ]
+    }
+  ],
+  "invalid_examples_must_be_rejected": [
+    "missing properties or required",
+    "property type outside the frozen set, e.g. date",
+    "required key not declared in properties",
+    "nesting deeper than 3 levels",
+    "contract_version other than resumematrix/v1"
+  ]
+}

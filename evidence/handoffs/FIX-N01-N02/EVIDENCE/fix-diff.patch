@@ -1,0 +1,176 @@
+diff --git a/src/resumematrix/cli/__init__.py b/src/resumematrix/cli/__init__.py
+index 093c5c6..ca3ea3e 100644
+--- a/src/resumematrix/cli/__init__.py
++++ b/src/resumematrix/cli/__init__.py
+@@ -637,6 +637,27 @@ def build_new_contracts(case, checkpoint, old_graph, old_schema, old_tools):
+                 f"{change.get('old_tool_name')!r} not found in tool "
+                 f"contracts")
+     elif code == "M06":
++        # FIX-N02 fail-closed: an M06 change that names no parameter
++        # operation at all (removed_parameter, renamed_parameter and
++        # added_parameter all missing or empty — including
++        # renamed_parameter: {}) used to fall through and only bump
++        # the version stamp, scoring as no change. The frozen 24 M06
++        # cases each name exactly one operation (8 removed-only, 8
++        # added-only, 8 renamed-only; see
++        # evidence/handoffs/FIX-N01-N02/EVIDENCE/frozen-m06-audit.txt),
++        # so no frozen case trips this guard. Note the guard must
++        # count added_parameter: 8 frozen added-only cases
++        # (CASE-CP-G0*-P02/P05-M06) have removed_parameter and
++        # renamed_parameter both absent yet are legitimate M06
++        # changes, so a removed+renamed-only check would break them.
++        if not (change.get("removed_parameter")
++                or change.get("renamed_parameter")
++                or change.get("added_parameter")):
++            raise ValueError(
++                "M06: change names no parameter operation "
++                "(removed_parameter, renamed_parameter and "
++                "added_parameter are all missing or empty) for tool "
++                f"{change.get('target_tool')!r}")
+         # FIX-P1-01 fail-closed: a parameter change naming a tool or
+         # a parameter that does not exist must raise, not silently
+         # return the old tool contracts. (Validation runs before any
+diff --git a/tests/classifier/__init__.py b/tests/classifier/__init__.py
+new file mode 100644
+index 0000000..e69de29
+diff --git a/tests/classifier/test_classifier.py b/tests/classifier/test_classifier.py
+index c511e42..a1b7202 100644
+--- a/tests/classifier/test_classifier.py
++++ b/tests/classifier/test_classifier.py
+@@ -15,7 +15,7 @@ from resumematrix.classifier import (
+     summarise_results,
+ )
+ from resumematrix.compare import compare_traces
+-from conftest import (
++from tests.classifier.conftest import (
+     all_cases,
+     enter,
+     intent,
+diff --git a/tests/compare/__init__.py b/tests/compare/__init__.py
+new file mode 100644
+index 0000000..e69de29
+diff --git a/tests/compare/test_compare.py b/tests/compare/test_compare.py
+index 9205d03..015543a 100644
+--- a/tests/compare/test_compare.py
++++ b/tests/compare/test_compare.py
+@@ -14,7 +14,7 @@ from resumematrix.compare import (
+     values_equal,
+     witness_key_map,
+ )
+-from conftest import (
++from tests.compare.conftest import (
+     all_cases,
+     enter,
+     intent,
+diff --git a/tests/compare/test_matrix.py b/tests/compare/test_matrix.py
+index 5cc1571..1349945 100644
+--- a/tests/compare/test_matrix.py
++++ b/tests/compare/test_matrix.py
+@@ -19,7 +19,7 @@ from resumematrix.classifier import (
+     summarise_results,
+ )
+ from resumematrix.compare import compare_traces
+-from conftest import all_cases, run_pair, run_witnessed
++from tests.compare.conftest import all_cases, run_pair, run_witnessed
+ 
+ 
+ def run_full_matrix(s0_data, labels):
+diff --git a/tests/regression/test_unknown_constructs.py b/tests/regression/test_unknown_constructs.py
+index d27c9b3..971a5a3 100644
+--- a/tests/regression/test_unknown_constructs.py
++++ b/tests/regression/test_unknown_constructs.py
+@@ -144,6 +144,65 @@ def test_m06_dangling_parameter_raises(s0_data, graphs, checkpoints,
+         cli_mod.build_new_contracts(case, cp, graph, schema, tools)
+ 
+ 
++@pytest.mark.parametrize("removed,renamed,added", [
++    # FIX-N02: an M06 change naming no parameter operation at all.
++    (None, None, None),
++    # The exact N-02 repro shape: renamed_parameter present but {}.
++    (None, {}, None),
++    # Empty-string removed is also "no operation named".
++    ("", {}, None),
++])
++def test_m06_empty_parameter_op_raises(s0_data, graphs, checkpoints,
++                                       old_contracts, removed, renamed,
++                                       added):
++    """FIX-N02: an M06 change that names no parameter operation
++    (removed_parameter, renamed_parameter and added_parameter all
++    missing or empty — including renamed_parameter: {}) must raise
++    ValueError (fail-closed, same as P1-01), not silently return the
++    old tool contracts with only the version stamp bumped, which
++    downstream would score COMPATIBLE. All inputs are synthetic
++    copies — no golden fixture is touched."""
++    goldens, mutations, _labels = s0_data
++    cp = checkpoints["CP-G01-P01"]
++    graph = graphs[cp["graph_id"]]
++    schema, tools = old_contracts
++    case = copy.deepcopy(next(
++        c for c in mutations["mutation_cases"]
++        if c["case_id"] == "CASE-CP-G01-P01-M06"))
++    case["change"]["removed_parameter"] = removed
++    case["change"]["renamed_parameter"] = renamed
++    case["change"]["added_parameter"] = added
++    with pytest.raises(ValueError, match="M06.*no parameter operation"):
++        cli_mod.build_new_contracts(case, cp, graph, schema, tools)
++
++
++@pytest.mark.parametrize("case_id", [
++    "CASE-CP-G01-P01-M06",  # removed-only
++    "CASE-CP-G01-P02-M06",  # added-only
++    "CASE-CP-G01-P03-M06",  # renamed-only
++])
++def test_m06_single_parameter_op_still_builds(s0_data, graphs, checkpoints,
++                                              old_contracts, case_id):
++    """FIX-N02 guard: each legitimate frozen M06 shape names exactly
++    one parameter operation, so all three must still build. In
++    particular the added-only shape has removed_parameter and
++    renamed_parameter both absent — a removed+renamed-only emptiness
++    check would wrongly reject it, which is why the FIX-N02 guard
++    counts added_parameter too. All inputs are frozen cases read
++    through the loader; nothing is written back."""
++    goldens, mutations, _labels = s0_data
++    case = copy.deepcopy(next(
++        c for c in mutations["mutation_cases"]
++        if c["case_id"] == case_id))
++    cp = checkpoints[case["checkpoint_id"]]
++    graph = graphs[cp["graph_id"]]
++    schema, tools = old_contracts
++    new_graph, _new_schema, new_tools = cli_mod.build_new_contracts(
++        case, cp, graph, schema, tools)
++    assert new_graph is not None
++    assert new_tools is not None
++
++
+ def test_unknown_witness_operation_returns_error(s0_data, graphs,
+                                                  checkpoints, old_contracts):
+     cp = checkpoints["CP-G01-P01"]
+diff --git a/tests/witness/__init__.py b/tests/witness/__init__.py
+new file mode 100644
+index 0000000..e69de29
+diff --git a/tests/witness/test_witness.py b/tests/witness/test_witness.py
+index f158a32..9ea36e4 100644
+--- a/tests/witness/test_witness.py
++++ b/tests/witness/test_witness.py
+@@ -25,7 +25,7 @@ from resumematrix.compare import compare_traces
+ from resumematrix.engine import resume_new
+ from resumematrix import cli as cli_mod
+ 
+-from conftest import (
++from tests.witness.conftest import (
+     all_cases,
+     case_by_id,
+     case_inputs,
+diff --git a/tests/witness/test_witness_matrix.py b/tests/witness/test_witness_matrix.py
+index 0c98890..55f5565 100644
+--- a/tests/witness/test_witness_matrix.py
++++ b/tests/witness/test_witness_matrix.py
+@@ -35,7 +35,7 @@ from resumematrix.witness import (
+     witness_for_case,
+ )
+ 
+-from conftest import (
++from tests.witness.conftest import (
+     ROOT,
+     all_cases,
+     case_inputs,

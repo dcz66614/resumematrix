@@ -1,0 +1,21 @@
+
+> resumematrix-ui@0.1.0 test
+> vitest run --run matrix
+
+
+ RUN  v3.2.7 /home/hatch/workspace/p019-resumematrix/ui
+
+ ✓ tests/matrix/matrixModel.test.ts (10 tests) 34ms
+ ✓ tests/matrix/CaseEvidence.test.tsx (9 tests) 588ms
+ ✓ tests/matrix/matrix-conformance.test.ts (6 tests) 10ms
+ ✓ tests/matrix/CompatibilityMatrix.test.tsx (10 tests) 3195ms
+   ✓ CompatibilityMatrix > shows the backend summary counts 72 / 48 / 48 / 0 and 168 total  398ms
+   ✓ CompatibilityMatrix > clicking an INCOMPATIBLE cell opens evidence with the backend blocking reason  786ms
+   ✓ CompatibilityMatrix > clicking a MIGRATION_REQUIRED cell opens evidence with a validated witness  408ms
+   ✓ CompatibilityMatrix > unchecking COMPATIBLE hides compatible cells and updates the shown count  590ms
+
+ Test Files  4 passed (4)
+      Tests  35 passed (35)
+   Start at  02:47:06
+   Duration  5.91s (transform 635ms, setup 1.03s, collect 1.19s, tests 3.83s, environment 4.74s, prepare 1.04s)
+

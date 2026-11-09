@@ -1,0 +1,4 @@
+=== CMD: .venv/bin/python -m pytest -q tests/engine ===
+...........................................                              [100%]
+43 passed in 0.30s
+exit=0

@@ -1,0 +1,11 @@
+FIX-N01-N02: package remaining conftests; M06 empty parameter op fails closed
+
+Parent HEAD: 8261002 (T013 re-review handoff; clean tree at fix start)
+Files: 10 fix files (see CHANGED_FILES.txt) + handoff package
+  evidence/handoffs/FIX-N01-N02/ (SUMMARY.md, CHANGED_FILES.txt,
+  COMMIT.txt, TEST_COMMANDS.txt, TEST_LOGS/, EVIDENCE/,
+  SHA256SUMS.txt, KNOWN_LIMITATIONS.md, ROLLBACK.md)
+
+Verify the commit hash (this file cannot name its own commit's hash;
+it is recorded in the coordinator's report):
+  git log -1 --format='%H %s'   # in ~/workspace/p019-resumematrix

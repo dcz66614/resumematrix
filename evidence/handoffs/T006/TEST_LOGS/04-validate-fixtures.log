@@ -1,0 +1,1 @@
+validate-fixtures: OK (24 checkpoints, 144 mutation cases, 24 controls, 8/8/8 per class, manifest hashes match, canonical byte form, checkpoints conform to resumematrix/v1)

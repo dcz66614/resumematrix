@@ -1,0 +1,207 @@
+{
+  "blocked_reason": null,
+  "checkpoint_id": "CP-G04-P01",
+  "events": [
+    {
+      "event": "node_enter",
+      "kind": "tool",
+      "node_id": "tool.lookup",
+      "semantic_key": "lookup"
+    },
+    {
+      "event": "state_read",
+      "key": "lookup_key",
+      "node_id": "tool.lookup",
+      "value": "synthetic-item-19"
+    },
+    {
+      "event": "tool_intent",
+      "node_id": "tool.lookup",
+      "operation_id": "catalog.lookup.v1",
+      "parameters": {
+        "key": "synthetic-item-19"
+      },
+      "tool_name": "lookup"
+    },
+    {
+      "event": "state_write",
+      "key": "lookup_result",
+      "node_id": "tool.lookup",
+      "value": {
+        "item": "synthetic-item-01"
+      }
+    },
+    {
+      "event": "node_enter",
+      "kind": "tool",
+      "node_id": "tool.enrich",
+      "semantic_key": "enrich"
+    },
+    {
+      "event": "state_read",
+      "key": "lookup_result",
+      "node_id": "tool.enrich",
+      "value": {
+        "item": "synthetic-item-01"
+      }
+    },
+    {
+      "event": "tool_intent",
+      "node_id": "tool.enrich",
+      "operation_id": "catalog.enrich.v1",
+      "parameters": {
+        "item": "synthetic-item-19"
+      },
+      "tool_name": "enrich"
+    },
+    {
+      "event": "state_write",
+      "key": "enrich_result",
+      "node_id": "tool.enrich",
+      "value": {
+        "detail": "synthetic-detail-01"
+      }
+    },
+    {
+      "event": "node_enter",
+      "kind": "task",
+      "node_id": "task.finalize",
+      "semantic_key": "finalize"
+    },
+    {
+      "event": "state_read",
+      "key": "enrich_result",
+      "node_id": "task.finalize",
+      "value": {
+        "detail": "synthetic-detail-01"
+      }
+    },
+    {
+      "event": "node_enter",
+      "kind": "terminal",
+      "node_id": "terminal",
+      "semantic_key": "terminal"
+    },
+    {
+      "event": "terminal",
+      "node_id": "terminal"
+    }
+  ],
+  "first_fork": null,
+  "mock_tool_calls": [
+    {
+      "mock_payload": {
+        "item": "synthetic-item-01"
+      },
+      "mock_status": "ok",
+      "node_id": "tool.lookup",
+      "operation_id": "catalog.lookup.v1",
+      "parameters": {
+        "key": "synthetic-item-19"
+      },
+      "seq": 1,
+      "tool_name": "lookup",
+      "writes": [
+        "lookup_result"
+      ]
+    },
+    {
+      "mock_payload": {
+        "detail": "synthetic-detail-01"
+      },
+      "mock_status": "ok",
+      "node_id": "tool.enrich",
+      "operation_id": "catalog.enrich.v1",
+      "parameters": {
+        "item": "synthetic-item-19"
+      },
+      "seq": 2,
+      "tool_name": "enrich",
+      "writes": [
+        "enrich_result"
+      ]
+    }
+  ],
+  "node_path": [
+    "tool.lookup",
+    "tool.enrich",
+    "task.finalize",
+    "terminal"
+  ],
+  "pause_position": "BEFORE_NODE",
+  "paused_node_id": "tool.lookup",
+  "protected_state_keys": [
+    "lookup_key",
+    "lookup_result",
+    "enrich_result"
+  ],
+  "resume_start_node": "tool.lookup",
+  "state_loss_paths": [],
+  "status": "ok",
+  "step_count": 4,
+  "terminal_state": {
+    "enrich_result": {
+      "detail": "synthetic-detail-01"
+    },
+    "lookup_key": "synthetic-item-19",
+    "lookup_result": {
+      "item": "synthetic-item-01"
+    },
+    "request_id": "REQ-G04-P01",
+    "retries": 0,
+    "run_note": "synthetic-note-19",
+    "score": 4.0
+  },
+  "tool_name_mismatches": [],
+  "type_violations": [],
+  "version": "1.0.0",
+  "whitelist": {
+    "node_ids": [
+      "prepare",
+      "start",
+      "task.finalize",
+      "terminal",
+      "tool.enrich",
+      "tool.lookup"
+    ],
+    "node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "pause_positions": [
+      "AFTER_NODE",
+      "AFTER_TOOL_RESULT",
+      "BEFORE_NODE",
+      "BEFORE_TOOL_DISPATCH",
+      "WAITING_APPROVAL",
+      "WAITING_TOOL_RESULT"
+    ],
+    "semantic_keys": [
+      "enrich",
+      "finalize",
+      "lookup",
+      "prepare",
+      "start",
+      "terminal"
+    ],
+    "state_keys": [
+      "approved",
+      "enrich_result",
+      "lookup_key",
+      "lookup_result",
+      "request_id",
+      "retries",
+      "run_note",
+      "score"
+    ],
+    "tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  }
+}

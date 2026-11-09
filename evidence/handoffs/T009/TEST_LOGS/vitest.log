@@ -1,0 +1,33 @@
+
+> resumematrix-ui@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /home/hatch/workspace/p019-resumematrix/ui
+
+ ✓ tests/matrix/CaseEvidence.test.tsx (9 tests) 871ms
+   ✓ CaseEvidence > unknown case id renders an alert, not a crash  301ms
+ ✓ tests/graph-compare/GraphCompare.test.tsx (5 tests) 1396ms
+   ✓ GraphCompare component > renders pause position, backend classification, paths and text statuses for a COMPATIBLE case  524ms
+   ✓ GraphCompare component > clicking a node in the old panel selects the same semantic node in the new panel  306ms
+ ✓ tests/matrix/CompatibilityMatrix.test.tsx (10 tests) 6965ms
+   ✓ CompatibilityMatrix > shows the backend summary counts 72 / 48 / 48 / 0 and 168 total  615ms
+   ✓ CompatibilityMatrix > shows "Showing 144 of 144 matrix cells" before filtering  312ms
+   ✓ CompatibilityMatrix > clicking an INCOMPATIBLE cell opens evidence with the backend blocking reason  1174ms
+   ✓ CompatibilityMatrix > clicking a MIGRATION_REQUIRED cell opens evidence with a validated witness  804ms
+   ✓ CompatibilityMatrix > unchecking COMPATIBLE hides compatible cells and updates the shown count  1019ms
+   ✓ CompatibilityMatrix > checkpoint search narrows rows to CP-G02  606ms
+   ✓ CompatibilityMatrix > only-mismatches filter shows the empty state (backend has 0 mismatches)  392ms
+   ✓ CompatibilityMatrix > severity sort keeps all rows; Z→A sort puts CP-G04-P06 first  485ms
+   ✓ CompatibilityMatrix > control list shows 24 controls; clicking one opens its evidence  706ms
+   ✓ CompatibilityMatrix > evidence "Open in graph compare" calls onOpenInGraph with the case id  805ms
+ ✓ tests/graph-compare/trace-conformance.test.ts (5 tests) 84ms
+ ✓ tests/matrix/matrixModel.test.ts (10 tests) 179ms
+ ✓ tests/matrix/matrix-conformance.test.ts (6 tests) 20ms
+ ✓ tests/graph-compare/deriveGraph.test.ts (10 tests) 83ms
+
+ Test Files  7 passed (7)
+      Tests  55 passed (55)
+   Start at  02:57:42
+   Duration  15.38s (transform 2.09s, setup 3.78s, collect 3.10s, tests 9.60s, environment 17.70s, prepare 2.74s)
+

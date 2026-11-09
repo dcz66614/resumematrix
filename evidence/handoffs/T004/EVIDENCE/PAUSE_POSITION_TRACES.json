@@ -1,0 +1,1108 @@
+[
+  {
+    "case_id": "CTRL-CP-G01-P01",
+    "checkpoint_id": "CP-G01-P01",
+    "graph_id": "G01-linear",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-01"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "prepare",
+      "tool.lookup",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "BEFORE_NODE",
+    "paused_node_id": "prepare",
+    "protected_state_keys": [
+      "request_id",
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "prepare",
+    "status": "ok",
+    "trace_sha256": "61f9edd1148ed262a0c879dd88e08f2d17c0ae1d0403fee37dfd8c9e1a350b09",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G01-P02",
+    "checkpoint_id": "CP-G01-P02",
+    "graph_id": "G01-linear",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-02"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "tool.lookup",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "AFTER_NODE",
+    "paused_node_id": "prepare",
+    "protected_state_keys": [
+      "request_id",
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "tool.lookup",
+    "status": "ok",
+    "trace_sha256": "3d5bd1a91f9aeaa83b71c87d889c98d9c12db17ebb7698a5c5c2989cc6e751da",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G01-P03",
+    "checkpoint_id": "CP-G01-P03",
+    "graph_id": "G01-linear",
+    "mock_tool_calls": [],
+    "node_path": [
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "WAITING_APPROVAL",
+    "paused_node_id": "task.finalize",
+    "protected_state_keys": [
+      "lookup_result"
+    ],
+    "resume_start_node": "task.finalize",
+    "status": "ok",
+    "trace_sha256": "33545c598c078f27f6670ece3556b2f540fad768ea4fc4033d64af86e297b282",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G01-P04",
+    "checkpoint_id": "CP-G01-P04",
+    "graph_id": "G01-linear",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-04"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "tool.lookup",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "WAITING_TOOL_RESULT",
+    "paused_node_id": "tool.lookup",
+    "protected_state_keys": [
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "tool.lookup",
+    "status": "ok",
+    "trace_sha256": "09d803aab3e5b20bf71e8fac90ec6e203abfa5b6847d20ec2ea6cac21f58bc41",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G01-P05",
+    "checkpoint_id": "CP-G01-P05",
+    "graph_id": "G01-linear",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-05"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "tool.lookup",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "BEFORE_TOOL_DISPATCH",
+    "paused_node_id": "tool.lookup",
+    "protected_state_keys": [
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "tool.lookup",
+    "status": "ok",
+    "trace_sha256": "fa12d1a66f19c7b8782dd6eb0f58020ddc584db4cb467e4519879ef390f1ee54",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G01-P06",
+    "checkpoint_id": "CP-G01-P06",
+    "graph_id": "G01-linear",
+    "mock_tool_calls": [],
+    "node_path": [
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "AFTER_TOOL_RESULT",
+    "paused_node_id": "tool.lookup",
+    "protected_state_keys": [
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "task.finalize",
+    "status": "ok",
+    "trace_sha256": "2fc6189685bacbd6571498a0b78bca68c7aa72f9a1a64494c667191d8de45ccd",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G02-P01",
+    "checkpoint_id": "CP-G02-P01",
+    "graph_id": "G02-conditional",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-07"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "check.approved",
+      "task.go",
+      "tool.lookup",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "BEFORE_NODE",
+    "paused_node_id": "check.approved",
+    "protected_state_keys": [
+      "approved",
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "check.approved",
+    "status": "ok",
+    "trace_sha256": "e148045ca504e717eb288a9c8ebe13173dcf4e81e82e83f56a0c6824591548e3",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G02-P02",
+    "checkpoint_id": "CP-G02-P02",
+    "graph_id": "G02-conditional",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-08"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "task.go",
+      "tool.lookup",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "AFTER_NODE",
+    "paused_node_id": "check.approved",
+    "protected_state_keys": [
+      "approved",
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "task.go",
+    "status": "ok",
+    "trace_sha256": "a5fe95cb545b8acd7f5cf0b48c38207074cf70692ca16aa6fba2c7cfb679397c",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G02-P03",
+    "checkpoint_id": "CP-G02-P03",
+    "graph_id": "G02-conditional",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-09"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "check.approved",
+      "task.go",
+      "tool.lookup",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "WAITING_APPROVAL",
+    "paused_node_id": "check.approved",
+    "protected_state_keys": [
+      "approved",
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "check.approved",
+    "status": "ok",
+    "trace_sha256": "16ac4f8a6869f3b8b9c94be7a7bb4ef7a2a2a6363b7ca44b9383430ba67e1c98",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G02-P04",
+    "checkpoint_id": "CP-G02-P04",
+    "graph_id": "G02-conditional",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-10"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "tool.lookup",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "WAITING_TOOL_RESULT",
+    "paused_node_id": "tool.lookup",
+    "protected_state_keys": [
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "tool.lookup",
+    "status": "ok",
+    "trace_sha256": "76799e0d1be8ab98b6dfd56c58a93007d5fe0ce29258c21f6307c6ab57b05384",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G02-P05",
+    "checkpoint_id": "CP-G02-P05",
+    "graph_id": "G02-conditional",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-11"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "tool.lookup",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "BEFORE_TOOL_DISPATCH",
+    "paused_node_id": "tool.lookup",
+    "protected_state_keys": [
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "tool.lookup",
+    "status": "ok",
+    "trace_sha256": "b0d4adc30b1ab9626bf632a6ed6aab0df448c204b39fbfb8bc31b97b0c87ffa5",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G02-P06",
+    "checkpoint_id": "CP-G02-P06",
+    "graph_id": "G02-conditional",
+    "mock_tool_calls": [],
+    "node_path": [
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "AFTER_TOOL_RESULT",
+    "paused_node_id": "tool.lookup",
+    "protected_state_keys": [
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "task.finalize",
+    "status": "ok",
+    "trace_sha256": "a22786afde0d6c15e82954e3c94946de50474e83406fb35f936cb6c67252128f",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G03-P01",
+    "checkpoint_id": "CP-G03-P01",
+    "graph_id": "G03-approval",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-13"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "approval.review",
+      "tool.lookup",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "BEFORE_NODE",
+    "paused_node_id": "approval.review",
+    "protected_state_keys": [
+      "request_id",
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "approval.review",
+    "status": "ok",
+    "trace_sha256": "acd945b2655023601ee92d79efe50c3c75e342a83c36e1dd9d7cbea3d3168360",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G03-P02",
+    "checkpoint_id": "CP-G03-P02",
+    "graph_id": "G03-approval",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-14"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "tool.lookup",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "AFTER_NODE",
+    "paused_node_id": "approval.review",
+    "protected_state_keys": [
+      "request_id",
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "tool.lookup",
+    "status": "ok",
+    "trace_sha256": "10a994e0b5d75e2ee47394b9ddbeb20871c28442d143f2c71d65620990d328bf",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G03-P03",
+    "checkpoint_id": "CP-G03-P03",
+    "graph_id": "G03-approval",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-15"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "approval.review",
+      "tool.lookup",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "WAITING_APPROVAL",
+    "paused_node_id": "approval.review",
+    "protected_state_keys": [
+      "request_id",
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "approval.review",
+    "status": "ok",
+    "trace_sha256": "d531b8e52302a2cbc2911ed05c5dfe6744b88b10f747539e29c6060b0f9712ef",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G03-P04",
+    "checkpoint_id": "CP-G03-P04",
+    "graph_id": "G03-approval",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-16"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "tool.lookup",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "WAITING_TOOL_RESULT",
+    "paused_node_id": "tool.lookup",
+    "protected_state_keys": [
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "tool.lookup",
+    "status": "ok",
+    "trace_sha256": "c4f779eba695e9ddeee422b9af08eb0cb1677d2e0b8b91e83c33161c92baf7e4",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G03-P05",
+    "checkpoint_id": "CP-G03-P05",
+    "graph_id": "G03-approval",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-17"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "tool.lookup",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "BEFORE_TOOL_DISPATCH",
+    "paused_node_id": "tool.lookup",
+    "protected_state_keys": [
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "tool.lookup",
+    "status": "ok",
+    "trace_sha256": "dc16e32244d766bf6145d8f3a331c1d7611365fb7eaf4abc381e577aa630abeb",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G03-P06",
+    "checkpoint_id": "CP-G03-P06",
+    "graph_id": "G03-approval",
+    "mock_tool_calls": [],
+    "node_path": [
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "AFTER_TOOL_RESULT",
+    "paused_node_id": "tool.lookup",
+    "protected_state_keys": [
+      "lookup_key",
+      "lookup_result"
+    ],
+    "resume_start_node": "task.finalize",
+    "status": "ok",
+    "trace_sha256": "8af53a072badc093196babf6bdb854e6285b832851cd5bfaa016c3e231424840",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G04-P01",
+    "checkpoint_id": "CP-G04-P01",
+    "graph_id": "G04-tool-chain",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "item": "synthetic-item-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.lookup",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-19"
+        },
+        "seq": 1,
+        "tool_name": "lookup",
+        "writes": [
+          "lookup_result"
+        ]
+      },
+      {
+        "mock_payload": {
+          "detail": "synthetic-detail-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.enrich",
+        "operation_id": "catalog.enrich.v1",
+        "parameters": {
+          "item": "synthetic-item-19"
+        },
+        "seq": 2,
+        "tool_name": "enrich",
+        "writes": [
+          "enrich_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "tool.lookup",
+      "tool.enrich",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "BEFORE_NODE",
+    "paused_node_id": "tool.lookup",
+    "protected_state_keys": [
+      "lookup_key",
+      "lookup_result",
+      "enrich_result"
+    ],
+    "resume_start_node": "tool.lookup",
+    "status": "ok",
+    "trace_sha256": "e7aa7711e0165fbfaaae8c50a864c051091c9016e1c2d77b35f53df9c37a3bda",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G04-P02",
+    "checkpoint_id": "CP-G04-P02",
+    "graph_id": "G04-tool-chain",
+    "mock_tool_calls": [],
+    "node_path": [
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "AFTER_NODE",
+    "paused_node_id": "tool.enrich",
+    "protected_state_keys": [
+      "lookup_result",
+      "enrich_result"
+    ],
+    "resume_start_node": "task.finalize",
+    "status": "ok",
+    "trace_sha256": "6b5958ec002bb04526b6149533475157890b80ddcdca6a88f8033a62a068d27d",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G04-P03",
+    "checkpoint_id": "CP-G04-P03",
+    "graph_id": "G04-tool-chain",
+    "mock_tool_calls": [],
+    "node_path": [
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "WAITING_APPROVAL",
+    "paused_node_id": "task.finalize",
+    "protected_state_keys": [
+      "enrich_result"
+    ],
+    "resume_start_node": "task.finalize",
+    "status": "ok",
+    "trace_sha256": "c558921e479853e8fd85cd4ef3434456e72fb63608969f3094d9db75bc186692",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G04-P04",
+    "checkpoint_id": "CP-G04-P04",
+    "graph_id": "G04-tool-chain",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "detail": "synthetic-detail-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.enrich",
+        "operation_id": "catalog.enrich.v1",
+        "parameters": {
+          "item": "synthetic-item-22"
+        },
+        "seq": 1,
+        "tool_name": "enrich",
+        "writes": [
+          "enrich_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "tool.enrich",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "WAITING_TOOL_RESULT",
+    "paused_node_id": "tool.enrich",
+    "protected_state_keys": [
+      "lookup_result",
+      "enrich_result"
+    ],
+    "resume_start_node": "tool.enrich",
+    "status": "ok",
+    "trace_sha256": "9583d95708166ef2307fec704938570da89d1ce01e73083fbf39364a53ecb44c",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G04-P05",
+    "checkpoint_id": "CP-G04-P05",
+    "graph_id": "G04-tool-chain",
+    "mock_tool_calls": [
+      {
+        "mock_payload": {
+          "detail": "synthetic-detail-01"
+        },
+        "mock_status": "ok",
+        "node_id": "tool.enrich",
+        "operation_id": "catalog.enrich.v1",
+        "parameters": {
+          "item": "synthetic-item-23"
+        },
+        "seq": 1,
+        "tool_name": "enrich",
+        "writes": [
+          "enrich_result"
+        ]
+      }
+    ],
+    "node_path": [
+      "tool.enrich",
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "BEFORE_TOOL_DISPATCH",
+    "paused_node_id": "tool.enrich",
+    "protected_state_keys": [
+      "lookup_result",
+      "enrich_result"
+    ],
+    "resume_start_node": "tool.enrich",
+    "status": "ok",
+    "trace_sha256": "5ad2799f814d72268cfe83fb04e0b90bd1be2fb686369711634dfc5f3277d47e",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  },
+  {
+    "case_id": "CTRL-CP-G04-P06",
+    "checkpoint_id": "CP-G04-P06",
+    "graph_id": "G04-tool-chain",
+    "mock_tool_calls": [],
+    "node_path": [
+      "task.finalize",
+      "terminal"
+    ],
+    "pause_position": "AFTER_TOOL_RESULT",
+    "paused_node_id": "tool.enrich",
+    "protected_state_keys": [
+      "lookup_result",
+      "enrich_result"
+    ],
+    "resume_start_node": "task.finalize",
+    "status": "ok",
+    "trace_sha256": "cca02ee7167d5480bfe121d47a357e96f0e8c45623c7f3f8b609538b78e0dffb",
+    "whitelist_node_kinds": [
+      "approval",
+      "conditional",
+      "start",
+      "task",
+      "terminal",
+      "tool"
+    ],
+    "whitelist_tool_operation_ids": [
+      "catalog.archive.v1",
+      "catalog.enrich.v1",
+      "catalog.lookup.v1"
+    ]
+  }
+]

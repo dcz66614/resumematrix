@@ -1,0 +1,15 @@
+== 01 MIGRATION LOG ==
+database: /tmp/t009-evidence-0nmgoxmf/evidence.sqlite3 (temporary, deleted at the end)
+applied on open: [{'version': 1, 'name': 'initial', 'sha256': '2c3c83b340f1330a8297734fa907cad7b2562eabb6be3db60576121f897ca3ce'}]
+re-apply (idempotent): []
+foreign_keys pragma: 1
+tables: contract_versions, exports, fixtures, matrix_cells, runs, schema_migrations, witnesses, workspaces
+
+== 02 SEED + RUN ==
+seeded: {'contract_versions': 1, 'checkpoints': 24, 'mutation_cases': 144, 'control_cases': 24}
+run stored: run-evidence counts={'COMPATIBLE': 72, 'INCOMPATIBLE': 48, 'MIGRATION_REQUIRED': 48, 'UNVERIFIABLE': 0, 'match': 168, 'mismatch': 0}
+matrix_sha256=8ea8cceaa257bccf81d62c598c7a0a336a2646d8ef8c433d12b95c13970a2d75
+oracle_sha256=e53dfb7f8eb8dfb778c9203aa06f4f109d0874869f5741b8476076fbe4c170c4
+witnesses_sha256=37243bcd7abe60c21068b96f55b8d6fd8c45744545ff2e8811c8e3a3c953fc91
+counts before delete: {'contract_versions': 1, 'fixtures': 192, 'runs': 1, 'matrix_cells': 168, 'witnesses': 48, 'exports': 2, 'workspaces': 1}
+

@@ -1,0 +1,7 @@
+cd ui && npm run test -- --run matrix
+cd ui && npm run test -- --run graph-compare
+cd ui && npm run build
+cd ui && npx playwright test
+cd ui && T007_EVIDENCE_DIR=../evidence/handoffs/T008/EVIDENCE T008_EVIDENCE_DIR=../evidence/handoffs/T008/EVIDENCE npx playwright test
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m pytest -q
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli verify-s0

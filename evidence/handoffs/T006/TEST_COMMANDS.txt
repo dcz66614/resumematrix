@@ -1,0 +1,4 @@
+.venv/bin/python -m pytest -q tests/witness
+.venv/bin/python -m pytest -q
+.venv/bin/python -m resumematrix.cli verify-s0
+.venv/bin/python -m resumematrix.cli validate-fixtures --path fixtures/s0

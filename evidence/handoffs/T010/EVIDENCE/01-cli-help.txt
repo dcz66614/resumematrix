@@ -1,0 +1,75 @@
+=== $ .venv/bin/python -m resumematrix.cli --help ===
+usage: resumematrix.cli [-h]
+                        {validate-fixtures,verify-s0,repeat-s0,run-matrix,export-report,list-runs,init-workspace}
+                        ...
+
+positional arguments:
+  {validate-fixtures,verify-s0,repeat-s0,run-matrix,export-report,list-runs,init-workspace}
+    validate-fixtures   validate the frozen S0 fixture directory
+    verify-s0           run the full S0 matrix + 100-run repeat hash check
+    repeat-s0           repeat the S0 matrix and check hash identity
+    run-matrix          run the full 168-case matrix twice and export the
+                        JSON/Markdown batch report (optionally storing the run
+                        in a SQLite repository)
+    export-report       re-export a stored run from a SQLite repository to
+                        JSON/Markdown (byte-identical on re-export)
+    list-runs           list the runs stored in a SQLite repository
+    init-workspace      create a workspace in a SQLite repository and seed it
+                        from the frozen fixtures
+
+options:
+  -h, --help            show this help message and exit
+
+=== $ .venv/bin/python -m resumematrix.cli run-matrix --help ===
+usage: resumematrix.cli run-matrix [-h] [--fixtures FIXTURES]
+                                   [--run-id RUN_ID] [--out OUT]
+                                   [--format {json,md,both}] [--db DB]
+                                   [--workspace WORKSPACE]
+                                   [--create-workspace]
+
+options:
+  -h, --help            show this help message and exit
+  --fixtures FIXTURES   fixture directory (default: fixtures/s0)
+  --run-id RUN_ID       id for this run (default: batch-001)
+  --out OUT             export directory (default: report goes to stdout)
+  --format {json,md,both}
+                        report format(s) to write (default: both)
+  --db DB               SQLite repository file to store the run in
+  --workspace WORKSPACE
+                        workspace id inside --db (required with --db)
+  --create-workspace    create and seed --workspace in --db first
+
+=== $ .venv/bin/python -m resumematrix.cli export-report --help ===
+usage: resumematrix.cli export-report [-h] --db DB --run-id RUN_ID --out OUT
+                                      [--format {json,md,both}]
+
+options:
+  -h, --help            show this help message and exit
+  --db DB               SQLite repository file
+  --run-id RUN_ID       stored run id to export
+  --out OUT             export directory
+  --format {json,md,both}
+                        report format(s) to write (default: both)
+
+=== $ .venv/bin/python -m resumematrix.cli list-runs --help ===
+usage: resumematrix.cli list-runs [-h] --db DB [--workspace WORKSPACE]
+                                  [--format {text,json}]
+
+options:
+  -h, --help            show this help message and exit
+  --db DB               SQLite repository file
+  --workspace WORKSPACE
+                        only runs of this workspace (default: all)
+  --format {text,json}  output format (default: text)
+
+=== $ .venv/bin/python -m resumematrix.cli init-workspace --help ===
+usage: resumematrix.cli init-workspace [-h] --db DB --workspace WORKSPACE
+                                       [--name NAME] [--fixtures FIXTURES]
+
+options:
+  -h, --help            show this help message and exit
+  --db DB               SQLite repository file to create/use
+  --workspace WORKSPACE
+                        workspace id to create
+  --name NAME           workspace display name (default: workspace id)
+  --fixtures FIXTURES   fixture directory (default: fixtures/s0)

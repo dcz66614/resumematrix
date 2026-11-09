@@ -1,0 +1,54 @@
+=== tests/ 下全部 conftest.py ===
+tests/classifier/conftest.py
+tests/compare/conftest.py
+tests/engine/conftest.py
+tests/regression/conftest.py
+tests/repository/conftest.py
+tests/s0/conftest.py
+tests/security/conftest.py
+tests/witness/conftest.py
+
+=== 修复前全部裸 from conftest import（grep -rn）===
+17:from conftest import (
+(修复后：无剩余)
+
+=== 修复前 5 处（git HEAD 版）===
+tests/compare/test_compare.py: 1 处
+tests/compare/test_matrix.py: 1 处
+tests/classifier/test_classifier.py: 1 处
+tests/witness/test_witness.py: 1 处
+tests/witness/test_witness_matrix.py: 1 处
+
+=== 其余目录核查 ===
+--- engine / repository：早已用 from tests.<dir>.conftest import（无裸导入），无 __init__.py 亦可工作（PEP 420 命名空间包），本次未动 ---
+tests/engine/test_engine.py:11:from tests.engine.conftest import case_setup, control_setup, run_new
+tests/engine/test_determinism.py:6:from tests.engine.conftest import control_setup, run_new
+tests/repository/test_runs.py:9:from tests.repository.conftest import (
+tests/repository/test_cascade.py:13:from tests.repository.conftest import FIXTURES_DIR, small_matrix
+tests/repository/test_exports.py:8:from tests.repository.conftest import small_matrix
+tests/repository/test_fixture_store.py:8:from tests.repository.conftest import FIXTURES_DIR, load_fixture_json
+--- cli / report：无 conftest.py，无任何 conftest 导入 ---
+tests/cli:
+__pycache__
+test_batch_cli.py
+
+tests/report:
+__pycache__
+test_report_export.py
+(无 conftest 引用)
+--- s0：有 conftest.py + __init__.py；测试文件不从 conftest 导入名字（只用 fixture），本次未动 ---
+(无裸导入)
+--- contracts：from helpers import（tests/contracts/helpers.py，tests/ 下唯一 helpers.py，无同名冲突）；fixtures：import generate_fixtures as gen（tests/ 下唯一），均非 conftest 槽位问题，本次未动；联合运行 tests/contracts tests/fixtures 通过（45 passed，见 TEST_LOGS/pytest-contracts-then-fixtures.log）---
+tests/contracts/test_contracts.py:24:from helpers import (  # noqa: E402
+tests/fixtures/test_fixtures.py:19:import generate_fixtures as gen
+
+=== compare 与 classifier 的 conftest 是否逐字节相同 ===
+IDENTICAL（故 compare/classifier 双向修复前即通过，属运气）
+
+=== 修复后 tests/ 下 __init__.py ===
+tests/classifier/__init__.py
+tests/compare/__init__.py
+tests/regression/__init__.py
+tests/s0/__init__.py
+tests/security/__init__.py
+tests/witness/__init__.py

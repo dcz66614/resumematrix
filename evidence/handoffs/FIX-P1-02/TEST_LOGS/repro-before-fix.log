@@ -1,0 +1,6 @@
+baseline recorded: [{'node_id': 'tool.lookup', 'tool_name': 'lookup', 'operation_id': 'catalog.lookup.v1', 'parameters': {'key': 'synthetic-item-03'}}]
+double-missing recorded: []
+RESULT: silent []
+single-missing (lookup_key) recorded: [{'node_id': 'tool.lookup', 'tool_name': 'lookup', 'operation_id': 'catalog.lookup.v1', 'parameters': {'key': 'synthetic-item-03'}}]
+single-missing (lookup_result) recorded: [{'node_id': 'tool.lookup', 'tool_name': 'lookup', 'operation_id': 'catalog.lookup.v1', 'parameters': {'key': 'synthetic-item-03'}}]
+run_matrix_data on double-missing: completed silently

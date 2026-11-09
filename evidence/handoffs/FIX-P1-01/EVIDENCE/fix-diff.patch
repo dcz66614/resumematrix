@@ -1,0 +1,207 @@
+diff --git a/src/resumematrix/cli/__init__.py b/src/resumematrix/cli/__init__.py
+index b5db3a9..5967700 100644
+--- a/src/resumematrix/cli/__init__.py
++++ b/src/resumematrix/cli/__init__.py
+@@ -504,6 +504,13 @@ def build_new_contracts(case, checkpoint, old_graph, old_schema, old_tools):
+         old_id = change.get("old_node_id")
+         new_id = change.get("new_node_id")
+         node = node_by_id(new_graph, old_id)
++        if node is None:
++            # FIX-P1-01 fail-closed: a rename whose old node does not
++            # exist must raise, not silently return the old contracts
++            # (which downstream would score COMPATIBLE).
++            raise ValueError(
++                f"M01: old_node_id {old_id!r} not found in graph "
++                f"{old_graph.get('graph_id')!r}")
+         if node is not None:
+             node["node_id"] = new_id
+             if change.get("semantic_key_changed"):
+@@ -526,6 +533,12 @@ def build_new_contracts(case, checkpoint, old_graph, old_schema, old_tools):
+         target = change.get("target_node")
+         replacement = change.get("replacement_node")
+         victim = node_by_id(new_graph, target)
++        if victim is None:
++            # FIX-P1-01 fail-closed: deleting a node that does not
++            # exist must raise, not silently return the old contracts.
++            raise ValueError(
++                f"M02: target_node {target!r} not found in graph "
++                f"{old_graph.get('graph_id')!r}")
+         if victim is not None:
+             successors = [e.get("to") for e in new_graph.get("edges", [])
+                           if e.get("from") == target]
+@@ -571,6 +584,13 @@ def build_new_contracts(case, checkpoint, old_graph, old_schema, old_tools):
+         old_key = change.get("old_state_key")
+         new_key = change.get("new_state_key")
+         props = new_schema.get("properties") or {}
++        if old_key not in props:
++            # FIX-P1-01 fail-closed: renaming a state key that does
++            # not exist must raise, not silently leave the schema
++            # unchanged (which downstream would score COMPATIBLE).
++            raise ValueError(
++                f"M03: old_state_key {old_key!r} not found in state "
++                f"schema properties")
+         if old_key in props:
+             props[new_key] = props.pop(old_key)
+         required = new_schema.get("required") or []
+@@ -579,20 +599,56 @@ def build_new_contracts(case, checkpoint, old_graph, old_schema, old_tools):
+     elif code == "M04":
+         field = change.get("field")
+         props = new_schema.get("properties") or {}
++        if field not in props:
++            # FIX-P1-01 fail-closed: narrowing a field that does not
++            # exist must raise, not silently leave the schema
++            # unchanged (which downstream would score COMPATIBLE).
++            raise ValueError(
++                f"M04: field {field!r} not found in state schema "
++                f"properties")
+         if field in props:
+             props[field] = _copy.deepcopy(change.get("new_type") or {})
+     elif code == "M05":
++        # FIX-P1-01 fail-closed: renaming a tool that does not exist
++        # must raise, not silently return the old tool contracts.
++        matched = False
+         for tool in new_tools:
+             if tool.get("tool_name") == change.get("old_tool_name"):
++                matched = True
+                 tool["tool_name"] = change.get("new_tool_name")
+                 if change.get("operation_id_changed"):
+                     tool["operation_id"] = change.get("new_operation_id")
++        if not matched:
++            raise ValueError(
++                f"M05: old_tool_name "
++                f"{change.get('old_tool_name')!r} not found in tool "
++                f"contracts")
+     elif code == "M06":
++        # FIX-P1-01 fail-closed: a parameter change naming a tool or
++        # a parameter that does not exist must raise, not silently
++        # return the old tool contracts. (Validation runs before any
++        # mutation of the matched tool.)
++        matched = False
+         for tool in new_tools:
+             if tool.get("tool_name") != change.get("target_tool"):
+                 continue
++            matched = True
+             schema = tool.get("parameters_schema") or {}
+             props = schema.get("properties") or {}
++            if change.get("removed_parameter"):
++                removed = change["removed_parameter"]
++                if removed not in props:
++                    raise ValueError(
++                        f"M06: removed_parameter {removed!r} not "
++                        f"found in parameters of tool "
++                        f"{change.get('target_tool')!r}")
++            if change.get("renamed_parameter"):
++                old_p = change["renamed_parameter"]["old"]
++                if old_p not in props:
++                    raise ValueError(
++                        f"M06: renamed_parameter old {old_p!r} not "
++                        f"found in parameters of tool "
++                        f"{change.get('target_tool')!r}")
+             required = list(schema.get("required") or [])
+             if change.get("removed_parameter"):
+                 removed = change["removed_parameter"]
+@@ -609,6 +665,10 @@ def build_new_contracts(case, checkpoint, old_graph, old_schema, old_tools):
+                 props[added["name"]] = {"type": added["type"]}
+             schema["properties"] = props
+             schema["required"] = required
++        if not matched:
++            raise ValueError(
++                f"M06: target_tool {change.get('target_tool')!r} not "
++                f"found in tool contracts")
+     elif code == "CTRL":
+         # Unmodified control case: no contract change (only the
+         # version stamp below, which matches new_contract_ref).
+diff --git a/tests/regression/test_unknown_constructs.py b/tests/regression/test_unknown_constructs.py
+index 470d5e8..43d733c 100644
+--- a/tests/regression/test_unknown_constructs.py
++++ b/tests/regression/test_unknown_constructs.py
+@@ -60,8 +60,87 @@ def test_unknown_mutation_code_raises(s0_data, graphs, checkpoints,
+         with pytest.raises(ValueError, match="unknown mutation_code"):
+             cli_mod.build_new_contracts(case, cp, graph, schema, tools)
+     # The known codes still build (guard must not break the matrix).
+-    for good_code in ("CTRL", "M01", "M02", "M03", "M04", "M05", "M06"):
+-        case["mutation_code"] = good_code
++    # NOTE (FIX-P1-01): each code needs its own real change dict —
++    # reusing the M01 change for M03/M04/M05/M06 now correctly raises
++    # ValueError, because those codes' referenced targets are absent
++    # from the M01 change.
++    for good_code in ("M01", "M02", "M03", "M04", "M05", "M06"):
++        good_case = copy.deepcopy(next(
++            c for c in mutations["mutation_cases"]
++            if c["mutation_code"] == good_code))
++        cli_mod.build_new_contracts(good_case, cp, graph, schema, tools)
++    case["mutation_code"] = "CTRL"
++    cli_mod.build_new_contracts(case, cp, graph, schema, tools)
++
++
++@pytest.mark.parametrize("code,field,bad_value", [
++    # FIX-P1-01: one dangling reference per known mutation code.
++    ("M01", "old_node_id", "no.such.node"),
++    ("M02", "target_node", "no.such.node"),
++    ("M03", "old_state_key", "no_such_key"),
++    ("M04", "field", "no_such_field"),
++    ("M05", "old_tool_name", "no_such_tool"),
++    ("M06", "target_tool", "no_such_tool"),
++])
++def test_dangling_reference_raises(s0_data, graphs, checkpoints,
++                                   old_contracts, code, field, bad_value):
++    """FIX-P1-01: a known mutation code whose referenced target does
++    not exist in the old contracts must raise ValueError (fail-closed),
++    never silently return the old contracts, which downstream would
++    score COMPATIBLE. Each case starts from a real frozen case for
++    that code and dangles exactly one reference; all inputs are
++    synthetic copies — no golden fixture is touched."""
++    goldens, mutations, _labels = s0_data
++    cp = checkpoints["CP-G01-P01"]
++    graph = graphs[cp["graph_id"]]
++    schema, tools = old_contracts
++    case = copy.deepcopy(next(
++        c for c in mutations["mutation_cases"]
++        if c["mutation_code"] == code))
++    assert case["checkpoint_id"] == "CP-G01-P01"
++    case["change"][field] = bad_value
++    with pytest.raises(ValueError, match=code):
++        cli_mod.build_new_contracts(case, cp, graph, schema, tools)
++
++
++def test_m01_coordinator_repro_now_raises(s0_data, graphs, checkpoints,
++                                           old_contracts):
++    """FIX-P1-01: the coordinator's exact repro — CASE-CP-G01-P01-M01
++    with change.old_node_id pointed at a nonexistent node — must now
++    raise ValueError instead of returning contracts identical to the
++    old ones apart from the version stamp."""
++    goldens, mutations, _labels = s0_data
++    cp = checkpoints["CP-G01-P01"]
++    graph = graphs[cp["graph_id"]]
++    schema, tools = old_contracts
++    case = copy.deepcopy(next(
++        c for c in mutations["mutation_cases"]
++        if c["case_id"] == "CASE-CP-G01-P01-M01"))
++    case["change"]["old_node_id"] = "no.such.node"
++    with pytest.raises(ValueError, match="M01"):
++        cli_mod.build_new_contracts(case, cp, graph, schema, tools)
++
++
++@pytest.mark.parametrize("field,bad_value", [
++    ("removed_parameter", "no_such_param"),
++    ("renamed_parameter", {"old": "no_such_param", "new": "query_key"}),
++])
++def test_m06_dangling_parameter_raises(s0_data, graphs, checkpoints,
++                                       old_contracts, field, bad_value):
++    """FIX-P1-01 (M06, second dangling surface): the target tool
++    exists but the named parameter does not — removing or renaming a
++    nonexistent parameter must also raise, not silently no-op."""
++    goldens, mutations, _labels = s0_data
++    cp = checkpoints["CP-G01-P01"]
++    graph = graphs[cp["graph_id"]]
++    schema, tools = old_contracts
++    case = copy.deepcopy(next(
++        c for c in mutations["mutation_cases"]
++        if c["case_id"] == "CASE-CP-G01-P01-M06"))
++    case["change"]["removed_parameter"] = None
++    case["change"]["renamed_parameter"] = None
++    case["change"][field] = bad_value
++    with pytest.raises(ValueError, match="M06"):
+         cli_mod.build_new_contracts(case, cp, graph, schema, tools)
+ 
+ 

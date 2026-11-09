@@ -1,0 +1,4 @@
+=== CMD: .venv/bin/python -m pytest -q tests/contracts tests/fixtures tests/s0 ===
+.......................................................................  [100%]
+71 passed in 27.95s
+exit=0

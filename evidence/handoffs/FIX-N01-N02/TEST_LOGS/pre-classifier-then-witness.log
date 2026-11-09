@@ -1,0 +1,16 @@
+
+==================================== ERRORS ====================================
+_____________ ERROR collecting tests/classifier/test_classifier.py _____________
+ImportError while importing test module '/home/hatch/workspace/p019-resumematrix/tests/classifier/test_classifier.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/classifier/test_classifier.py:18: in <module>
+    from conftest import (
+E   ImportError: cannot import name 'enter' from 'conftest' (/home/hatch/workspace/p019-resumematrix/tests/witness/conftest.py)
+=========================== short test summary info ============================
+ERROR tests/classifier/test_classifier.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.22s

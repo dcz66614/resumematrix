@@ -1,0 +1,2 @@
+1925be54a9fea1d06ae5cd1550aa683ec2da69ca
+1925be54a9fea1d06ae5cd1550aa683ec2da69ca T006: minimal migration witness generator

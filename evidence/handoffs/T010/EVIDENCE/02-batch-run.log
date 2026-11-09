@@ -1,0 +1,6 @@
+=== run 1 ===
+run-matrix: PASS (cases 168; COMPATIBLE 72 / MIGRATION_REQUIRED 48 / INCOMPATIBLE 48 / UNVERIFIABLE 0; match 168/168; determinism 2 runs identical=True; wrote evidence/handoffs/T010/EVIDENCE/exports-run1/report-evidence-001.json, evidence/handoffs/T010/EVIDENCE/exports-run1/report-evidence-001.md
+exit=0
+=== run 2 (same input, different directory) ===
+run-matrix: PASS (cases 168; COMPATIBLE 72 / MIGRATION_REQUIRED 48 / INCOMPATIBLE 48 / UNVERIFIABLE 0; match 168/168; determinism 2 runs identical=True; wrote evidence/handoffs/T010/EVIDENCE/exports-run2/report-evidence-001.json, evidence/handoffs/T010/EVIDENCE/exports-run2/report-evidence-001.md
+exit=0

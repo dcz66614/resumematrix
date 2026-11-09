@@ -1,0 +1,57 @@
+{
+  "confusion_matrix": {
+    "COMPATIBLE": {
+      "COMPATIBLE": 72,
+      "INCOMPATIBLE": 0,
+      "MIGRATION_REQUIRED": 0,
+      "UNVERIFIABLE": 0
+    },
+    "INCOMPATIBLE": {
+      "COMPATIBLE": 0,
+      "INCOMPATIBLE": 48,
+      "MIGRATION_REQUIRED": 0,
+      "UNVERIFIABLE": 0
+    },
+    "MIGRATION_REQUIRED": {
+      "COMPATIBLE": 0,
+      "INCOMPATIBLE": 0,
+      "MIGRATION_REQUIRED": 48,
+      "UNVERIFIABLE": 0
+    },
+    "UNVERIFIABLE": {
+      "COMPATIBLE": 0,
+      "INCOMPATIBLE": 0,
+      "MIGRATION_REQUIRED": 0,
+      "UNVERIFIABLE": 0
+    }
+  },
+  "counts_actual": {
+    "COMPATIBLE": 72,
+    "INCOMPATIBLE": 48,
+    "MIGRATION_REQUIRED": 48,
+    "UNVERIFIABLE": 0
+  },
+  "false_block": 0,
+  "generated_witnesses": 48,
+  "label_match": 168,
+  "minimal_witnesses": 48,
+  "raw_blocked_migration_required": 38,
+  "raw_ok_migration_required": 10,
+  "total_cases": 168,
+  "validated_witnesses": 48,
+  "witnesses_by_mutation_class": {
+    "M01_NODE_RENAME": 8,
+    "M02_NODE_DELETE": 8,
+    "M03_STATE_KEY_RENAME": 8,
+    "M04_FIELD_TYPE_NARROWING": 8,
+    "M05_TOOL_NAME_CHANGE": 8,
+    "M06_PENDING_TOOL_PARAM_CHANGE": 8
+  },
+  "witnesses_by_operation": {
+    "cast_state_value": 8,
+    "map_node": 16,
+    "map_state_key": 8,
+    "map_tool_name": 8,
+    "map_tool_parameter": 8
+  }
+}

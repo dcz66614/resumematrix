@@ -1,0 +1,36 @@
+# FIX-P1-01 — test commands (all run from ~/workspace/p019-resumematrix,
+# Python is .venv/bin/python; bare `python` does not exist)
+
+# 1. Coordinator repro (before fix: no error, silent no-op; after fix: ValueError)
+.venv/bin/python /tmp/fixp101/repro.py
+# (saved copy: evidence/handoffs/FIX-P1-01/EVIDENCE/repro-m01-dangling.py;
+#  log: TEST_LOGS/repro-m01-dangling.log)
+
+# 2. New regression tests only (9 new tests in test_unknown_constructs.py)
+.venv/bin/python -m pytest tests/regression/test_unknown_constructs.py -q
+# (log: TEST_LOGS/pytest-unknown-constructs.log)
+
+# 3. Full suite (358 baseline + 9 new = 367)
+.venv/bin/python -m pytest -q
+# (log: TEST_LOGS/pytest-full.log)
+
+# 4. S0 gate
+.venv/bin/python -m resumematrix.cli verify-s0
+# (log: TEST_LOGS/verify-s0.log)
+
+# 5. Release gate
+.venv/bin/python -m resumematrix.cli verify-release
+# (log: TEST_LOGS/verify-release.log)
+
+# 6. Pristine re-verification (git worktree at 0572002 + this fix only,
+#    to prove the result does not depend on the parallel FIX-P1-03 session's
+#    uncommitted tree state at the time)
+#    cd /tmp/fixp101/pristine && PYTHONPATH=/tmp/fixp101/pristine/src \
+#      /home/hatch/workspace/p019-resumematrix/.venv/bin/python -m pytest -q
+#    (log: TEST_LOGS/pytest-full-pristine.log)
+#    PYTHONPATH=... /home/hatch/workspace/p019-resumematrix/.venv/bin/python \
+#      -m resumematrix.cli verify-s0
+#    (log: TEST_LOGS/verify-s0-pristine.log)
+#    ... verify-release
+#    (log: TEST_LOGS/verify-release-pristine.log — UI steps fail there only
+#     because the fresh worktree has no node_modules; see KNOWN_LIMITATIONS.md)

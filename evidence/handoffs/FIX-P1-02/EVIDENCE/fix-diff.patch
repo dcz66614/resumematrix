@@ -1,0 +1,129 @@
+diff --git a/src/resumematrix/cli/__init__.py b/src/resumematrix/cli/__init__.py
+index 5967700..093c5c6 100644
+--- a/src/resumematrix/cli/__init__.py
++++ b/src/resumematrix/cli/__init__.py
+@@ -466,8 +466,21 @@ def build_recorded_calls(checkpoint, old_graph):
+     for node_id in checkpoint.get("completed_path") or []:
+         if node_id in ("tool.lookup", "tool.enrich") and node_id not in seen:
+             params = _tool_params_for(node_id, state)
+-            if params is None or params.get("key") is None and params.get("item") is None:
+-                continue
++            if params is None or (params.get("key") is None
++                                  and params.get("item") is None):
++                # FIX-P1-02 fail-closed: a completed tool call whose
++                # parameter cannot be derived from either
++                # state["lookup_key"] or state["lookup_result"].item
++                # must raise, not be silently dropped. Dropping it
++                # would skip re-verification of that call (e.g. under
++                # M05/M06) while looking like "no completed call".
++                # Same pattern as FIX-P1-01 / T011 unknown-code.
++                raise ValueError(
++                    "build_recorded_calls: cannot derive parameters "
++                    f"for completed {node_id!r} in checkpoint "
++                    f"{checkpoint.get('checkpoint_id')!r}: both "
++                    f"state['lookup_key'] and "
++                    f"state['lookup_result'].item are missing")
+             op = ("catalog.lookup.v1" if node_id == "tool.lookup"
+                   else "catalog.enrich.v1")
+             name = "lookup" if node_id == "tool.lookup" else "enrich"
+diff --git a/tests/regression/test_unknown_constructs.py b/tests/regression/test_unknown_constructs.py
+index 43d733c..d27c9b3 100644
+--- a/tests/regression/test_unknown_constructs.py
++++ b/tests/regression/test_unknown_constructs.py
+@@ -255,6 +255,96 @@ def test_unknown_recorded_tool_call_blocks_resume(s0_data):
+     assert trace["status"] == "blocked"
+ 
+ 
++def test_p1_02_coordinator_repro_now_raises(s0_data, graphs, checkpoints):
++    """FIX-P1-02: the coordinator's exact repro — CP-G01-P03 with
++    state.lookup_key AND state.lookup_result deleted — must now raise
++    ValueError instead of silently returning [] (which dropped the one
++    completed tool.lookup call and skipped its M05/M06 re-verification).
++    All inputs are synthetic copies — no golden fixture is touched."""
++    cp = copy.deepcopy(checkpoints["CP-G01-P03"])
++    graph = graphs[cp["graph_id"]]
++    assert cli_mod.build_recorded_calls(
++        copy.deepcopy(checkpoints["CP-G01-P03"]), graph)
++    del cp["state"]["lookup_key"]
++    del cp["state"]["lookup_result"]
++    with pytest.raises(ValueError, match="build_recorded_calls"):
++        cli_mod.build_recorded_calls(cp, graph)
++
++
++def test_p1_02_coordinator_repro_message_names_call(s0_data, graphs,
++                                                    checkpoints):
++    """FIX-P1-02: the raised error must name the unparseable call and
++    the checkpoint, so the failure is diagnosable, not just loud."""
++    cp = copy.deepcopy(checkpoints["CP-G01-P03"])
++    graph = graphs[cp["graph_id"]]
++    del cp["state"]["lookup_key"]
++    del cp["state"]["lookup_result"]
++    with pytest.raises(ValueError) as exc:
++        cli_mod.build_recorded_calls(cp, graph)
++    assert "tool.lookup" in str(exc.value)
++    assert "CP-G01-P03" in str(exc.value)
++
++
++@pytest.mark.parametrize("drop", ["lookup_key", "lookup_result"])
++def test_p1_02_single_missing_still_derives(s0_data, graphs, checkpoints,
++                                            drop):
++    """FIX-P1-02: only the DOUBLE-missing case is unparseable. With
++    exactly one derivation basis left, the completed call must still
++    be recorded with the same parameter as the frozen baseline."""
++    cp = copy.deepcopy(checkpoints["CP-G01-P03"])
++    graph = graphs[cp["graph_id"]]
++    baseline = cli_mod.build_recorded_calls(copy.deepcopy(cp), graph)
++    assert len(baseline) == 1
++    del cp["state"][drop]
++    recorded = cli_mod.build_recorded_calls(cp, graph)
++    assert recorded == baseline
++    assert recorded[0]["parameters"] == {"key": "synthetic-item-03"}
++
++
++def test_p1_02_result_without_item_still_raises(s0_data, graphs,
++                                                checkpoints):
++    """FIX-P1-02: lookup_result present but carrying no item is the
++    same as double-missing — lookup_key absent and
++    lookup_result.item absent — so it must also raise."""
++    cp = copy.deepcopy(checkpoints["CP-G01-P03"])
++    graph = graphs[cp["graph_id"]]
++    del cp["state"]["lookup_key"]
++    cp["state"]["lookup_result"] = {}
++    with pytest.raises(ValueError, match="build_recorded_calls"):
++        cli_mod.build_recorded_calls(cp, graph)
++
++
++def test_p1_02_enrich_double_missing_raises(s0_data, graphs, checkpoints):
++    """FIX-P1-02: the same fail-closed rule covers tool.enrich, whose
++    parameter is derived from the same two bases (CP-G04-P02 has both
++    tool.lookup and tool.enrich completed)."""
++    cp = copy.deepcopy(checkpoints["CP-G04-P02"])
++    graph = graphs[cp["graph_id"]]
++    baseline = cli_mod.build_recorded_calls(copy.deepcopy(cp), graph)
++    assert [c["node_id"] for c in baseline] == [
++        "tool.lookup", "tool.enrich"]
++    del cp["state"]["lookup_key"]
++    del cp["state"]["lookup_result"]
++    with pytest.raises(ValueError, match="build_recorded_calls"):
++        cli_mod.build_recorded_calls(cp, graph)
++
++
++def test_p1_02_double_missing_fails_matrix_loudly(s0_data, graphs,
++                                                  checkpoints):
++    """FIX-P1-02: run_matrix_data must not silently complete the
++    matrix when a checkpoint's recorded history is unparseable — the
++    ValueError from build_recorded_calls must propagate, not be
++    swallowed into a scored row."""
++    goldens, mutations, labels_doc = s0_data
++    bad_goldens = copy.deepcopy(goldens)
++    for bad_cp in bad_goldens["checkpoints"]:
++        if bad_cp["checkpoint_id"] == "CP-G01-P03":
++            del bad_cp["state"]["lookup_key"]
++            del bad_cp["state"]["lookup_result"]
++    with pytest.raises(ValueError, match="build_recorded_calls"):
++        cli_mod.run_matrix_data(bad_goldens, mutations, labels_doc)
++
++
+ def test_unknown_state_key_in_protected_read_blocks(s0_data, graphs,
+                                                     checkpoints,
+                                                     old_contracts):

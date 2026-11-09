@@ -1,0 +1,52 @@
+{
+  "opened": [
+    {
+      "case_id": "CASE-CP-G01-P01-M01",
+      "actual_class": "COMPATIBLE",
+      "evidence_seen": [
+        "No state loss paths reported",
+        "No migration witness for this case"
+      ]
+    },
+    {
+      "case_id": "CASE-CP-G01-P01-M02",
+      "actual_class": "MIGRATION_REQUIRED",
+      "evidence_seen": [
+        "WIT-CASE-CP-G01-P01-M02",
+        "Validated by re-run on a temporary copy: yes"
+      ]
+    },
+    {
+      "case_id": "CASE-CP-G01-P01-M03",
+      "actual_class": "INCOMPATIBLE",
+      "evidence_seen": [
+        "$.state.request_id",
+        "value would be lost"
+      ]
+    },
+    {
+      "case_id": "CASE-CP-G01-P02-M05",
+      "actual_class": "INCOMPATIBLE",
+      "evidence_seen": [
+        "operation_id changed: true",
+        "catalog.lookup.v2"
+      ]
+    },
+    {
+      "case_id": "CASE-CP-G01-P01-M06",
+      "actual_class": "INCOMPATIBLE",
+      "evidence_seen": [
+        "Removed parameter: \"key\"",
+        "Mapping provided: false"
+      ]
+    },
+    {
+      "case_id": "CTRL-CP-G01-P01",
+      "actual_class": "COMPATIBLE",
+      "evidence_seen": [
+        "COMPATIBLE"
+      ]
+    }
+  ],
+  "total_opened": 6
+}

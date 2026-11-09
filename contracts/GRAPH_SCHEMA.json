@@ -1,0 +1,256 @@
+{
+  "$defs": {
+    "GraphEdge": {
+      "additionalProperties": false,
+      "properties": {
+        "condition": {
+          "description": "Optional deterministic branch label. null (or absent) means an unconditional edge.",
+          "enum": [
+            "true",
+            "false",
+            null
+          ],
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "from": {
+          "description": "Source node_id. Must be a declared node.",
+          "pattern": "^[a-z][a-z0-9_.-]{0,63}$",
+          "type": "string"
+        },
+        "to": {
+          "description": "Target node_id. Must be a declared node.",
+          "pattern": "^[a-z][a-z0-9_.-]{0,63}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "from",
+        "to"
+      ],
+      "type": "object"
+    },
+    "GraphNode": {
+      "additionalProperties": false,
+      "properties": {
+        "branches": {
+          "additionalProperties": false,
+          "description": "Deterministic branch targets, only for kind=conditional. Keys are the literal strings \"true\" and \"false\"; the branch taken is decided solely by a state value already present in the checkpoint. No other branch keys are allowed.",
+          "properties": {
+            "false": {
+              "pattern": "^[a-z][a-z0-9_.-]{0,63}$",
+              "type": "string"
+            },
+            "true": {
+              "pattern": "^[a-z][a-z0-9_.-]{0,63}$",
+              "type": "string"
+            }
+          },
+          "type": "object"
+        },
+        "kind": {
+          "description": "Restricted node kinds only. Any other kind is unsupported and must yield UNVERIFIABLE.",
+          "enum": [
+            "start",
+            "task",
+            "conditional",
+            "approval",
+            "tool",
+            "terminal"
+          ],
+          "type": "string"
+        },
+        "next": {
+          "description": "Default successor node_id. Must be null for kind=terminal; must be a declared node_id otherwise, unless the node is kind=conditional and uses branches.",
+          "pattern": "^[a-z][a-z0-9_.-]{0,63}$",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "node_id": {
+          "description": "Unique node identifier within the graph. Lowercase start; letters, digits, underscore, dot, hyphen.",
+          "pattern": "^[a-z][a-z0-9_.-]{0,63}$",
+          "type": "string"
+        },
+        "reads": {
+          "description": "State keys this node may read. Keys must be declared in the State Schema.",
+          "items": {
+            "pattern": "^[a-z][a-zA-Z0-9_]{0,63}$",
+            "type": "string"
+          },
+          "maxItems": 32,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "semantic_key": {
+          "description": "Stable semantic identity of the node. Survives renames (M01): two nodes with the same semantic_key are the same step.",
+          "pattern": "^[a-z][a-z0-9_.-]{0,63}$",
+          "type": "string"
+        },
+        "writes": {
+          "description": "State keys this node may write. Keys must be declared in the State Schema.",
+          "items": {
+            "pattern": "^[a-z][a-zA-Z0-9_]{0,63}$",
+            "type": "string"
+          },
+          "maxItems": 32,
+          "type": "array",
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "node_id",
+        "semantic_key",
+        "kind",
+        "reads",
+        "writes",
+        "next"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "https://resumematrix.local/contracts/graph/v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "contract": "resumematrix/v1",
+  "contract_version": "1.0.0",
+  "description": "Frozen Agent Graph contract for P019 ResumeMatrix (resumematrix/v1). A restricted, declarative graph: explicit nodes, edges, stable semantic keys and declared state reads/writes. No arbitrary code, no dynamic control flow, no undeclared external state.",
+  "properties": {
+    "contract_version": {
+      "const": "resumematrix/v1",
+      "description": "Contract identifier. Only resumematrix/v1 is accepted by this version."
+    },
+    "edges": {
+      "items": {
+        "$ref": "#/$defs/GraphEdge"
+      },
+      "maxItems": 128,
+      "type": "array"
+    },
+    "entry_node": {
+      "description": "node_id of the entry node. Must be one of nodes[].node_id (semantic rule, checked outside JSON Schema).",
+      "pattern": "^[a-z][a-z0-9_.-]{0,63}$",
+      "type": "string"
+    },
+    "graph_id": {
+      "description": "Stable graph identifier. Frozen S0 templates: G01-linear, G02-conditional, G03-approval, G04-tool-chain.",
+      "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$",
+      "type": "string"
+    },
+    "graph_version": {
+      "description": "Semantic version (MAJOR.MINOR.PATCH) of this graph revision.",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$",
+      "type": "string"
+    },
+    "nodes": {
+      "items": {
+        "$ref": "#/$defs/GraphNode"
+      },
+      "maxItems": 64,
+      "minItems": 1,
+      "type": "array"
+    }
+  },
+  "required": [
+    "contract_version",
+    "graph_id",
+    "graph_version",
+    "nodes",
+    "edges",
+    "entry_node"
+  ],
+  "title": "GraphContract",
+  "type": "object",
+  "examples": [
+    {
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G01-linear",
+      "graph_version": "1.0.0",
+      "nodes": [
+        {
+          "node_id": "start",
+          "semantic_key": "start",
+          "kind": "start",
+          "reads": [],
+          "writes": [
+            "request_id"
+          ],
+          "next": "prepare"
+        },
+        {
+          "node_id": "prepare",
+          "semantic_key": "prepare",
+          "kind": "task",
+          "reads": [
+            "request_id"
+          ],
+          "writes": [
+            "lookup_key"
+          ],
+          "next": "tool.lookup"
+        },
+        {
+          "node_id": "tool.lookup",
+          "semantic_key": "lookup",
+          "kind": "tool",
+          "reads": [
+            "lookup_key"
+          ],
+          "writes": [
+            "lookup_result"
+          ],
+          "next": "task.finalize"
+        },
+        {
+          "node_id": "task.finalize",
+          "semantic_key": "finalize",
+          "kind": "task",
+          "reads": [
+            "lookup_result"
+          ],
+          "writes": [],
+          "next": "terminal"
+        },
+        {
+          "node_id": "terminal",
+          "semantic_key": "terminal",
+          "kind": "terminal",
+          "reads": [],
+          "writes": [],
+          "next": null
+        }
+      ],
+      "edges": [
+        {
+          "from": "start",
+          "to": "prepare"
+        },
+        {
+          "from": "prepare",
+          "to": "tool.lookup"
+        },
+        {
+          "from": "tool.lookup",
+          "to": "task.finalize"
+        },
+        {
+          "from": "task.finalize",
+          "to": "terminal"
+        }
+      ],
+      "entry_node": "start"
+    }
+  ],
+  "invalid_examples_must_be_rejected": [
+    "missing entry_node or nodes",
+    "node kind outside start/task/conditional/approval/tool/terminal",
+    "duplicate node_id",
+    "entry_node or edge endpoint not a declared node",
+    "terminal node with non-null next",
+    "non-terminal node with neither next nor branches",
+    "more than 64 nodes or 128 edges"
+  ]
+}

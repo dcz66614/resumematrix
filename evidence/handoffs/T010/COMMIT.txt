@@ -1,0 +1,1 @@
+ac3cd22f1646a0694f08061dc5b9ba515b9b1d87 T010: CLI batch runs and JSON/Markdown report export

@@ -1,0 +1,40 @@
+=== init-workspace ===
+init-workspace: OK (workspace 'ws-evidence' in /tmp/t010-evidence/repo.sqlite3; contract_versions 1, checkpoints 24, mutation_cases 144, control_cases 24)
+exit=0
+=== run-matrix --db (stored run evidence-002) ===
+run-matrix: PASS (cases 168; COMPATIBLE 72 / MIGRATION_REQUIRED 48 / INCOMPATIBLE 48 / UNVERIFIABLE 0; match 168/168; determinism 2 runs identical=True; wrote /tmp/t010-evidence/exp-db/report-evidence-002.json, /tmp/t010-evidence/exp-db/report-evidence-002.md; stored run 'evidence-002' in workspace 'ws-evidence' (/tmp/t010-evidence/repo.sqlite3)
+exit=0
+=== list-runs (text) ===
+run_id                  kind      seed                            status  matrix_sha256
+evidence-002            batch     P019-RESUMEMATRIX-S0-2026-01    PASS    8ea8cceaa257bccf81d62c598c7a0a336a2646d8ef8c433d12b95c13970a2d75
+exit=0
+=== list-runs (json) ===
+{
+  "runs": [
+    {
+      "matrix_sha256": "8ea8cceaa257bccf81d62c598c7a0a336a2646d8ef8c433d12b95c13970a2d75",
+      "run_id": "evidence-002",
+      "run_kind": "batch",
+      "seed": "P019-RESUMEMATRIX-S0-2026-01",
+      "status": "PASS"
+    }
+  ]
+}
+exit=0
+=== export-report (1st) ===
+export-report: wrote /tmp/t010-evidence/exp-re1/report-evidence-002.json (168993 bytes, sha256 321222bb738053642519ac628c7ae50d83e30f49599c1b27a915c9f6ee618a57)
+export-report: wrote /tmp/t010-evidence/exp-re1/report-evidence-002.md (25607 bytes, sha256 6e1f87734e808ac0550a16ff83c1f6780853ca739a58312830b813e45de06d89)
+export-report: OK (run 'evidence-002', 168 cases, verdict PASS)
+exit=0
+=== export-report (2nd, re-export determinism) ===
+export-report: wrote /tmp/t010-evidence/exp-re2/report-evidence-002.json (168993 bytes, sha256 321222bb738053642519ac628c7ae50d83e30f49599c1b27a915c9f6ee618a57)
+export-report: wrote /tmp/t010-evidence/exp-re2/report-evidence-002.md (25607 bytes, sha256 6e1f87734e808ac0550a16ff83c1f6780853ca739a58312830b813e45de06d89)
+export-report: OK (run 'evidence-002', 168 cases, verdict PASS)
+exit=0
+321222bb738053642519ac628c7ae50d83e30f49599c1b27a915c9f6ee618a57  /tmp/t010-evidence/exp-re1/report-evidence-002.json
+6e1f87734e808ac0550a16ff83c1f6780853ca739a58312830b813e45de06d89  /tmp/t010-evidence/exp-re1/report-evidence-002.md
+321222bb738053642519ac628c7ae50d83e30f49599c1b27a915c9f6ee618a57  /tmp/t010-evidence/exp-re2/report-evidence-002.json
+6e1f87734e808ac0550a16ff83c1f6780853ca739a58312830b813e45de06d89  /tmp/t010-evidence/exp-re2/report-evidence-002.md
+=== export index rows in the repository ===
+{'export_id': 'evidence-002-matrix-report-json', 'run_id': 'evidence-002', 'export_kind': 'matrix-report', 'format': 'json', 'filename': 'report-evidence-002.json', 'bytes': 168993, 'sha256': '321222bb738053642519ac628c7ae50d83e30f49599c1b27a915c9f6ee618a57'}
+{'export_id': 'evidence-002-matrix-report-md', 'run_id': 'evidence-002', 'export_kind': 'matrix-report', 'format': 'md', 'filename': 'report-evidence-002.md', 'bytes': 25607, 'sha256': '6e1f87734e808ac0550a16ff83c1f6780853ca739a58312830b813e45de06d89'}

@@ -1,0 +1,5 @@
+.venv/bin/python -m pytest -q tests/engine
+.venv/bin/python -m pytest -q tests/contracts tests/fixtures tests/s0
+.venv/bin/python -m pytest -q
+.venv/bin/python -m resumematrix.cli verify-s0
+.venv/bin/python -m resumematrix.cli repeat-s0 --runs 100

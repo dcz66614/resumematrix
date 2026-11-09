@@ -1,0 +1,28 @@
+
+> resumematrix-ui@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /home/hatch/workspace/p019-resumematrix/ui
+
+ ✓ tests/matrix/CaseEvidence.test.tsx (9 tests) 613ms
+ ✓ tests/graph-compare/GraphCompare.test.tsx (5 tests) 892ms
+   ✓ GraphCompare component > renders pause position, backend classification, paths and text statuses for a COMPATIBLE case  328ms
+ ✓ tests/graph-compare/trace-conformance.test.ts (5 tests) 12ms
+ ✓ tests/matrix/matrixModel.test.ts (10 tests) 82ms
+ ✓ tests/matrix/CompatibilityMatrix.test.tsx (10 tests) 4736ms
+   ✓ CompatibilityMatrix > shows the backend summary counts 72 / 48 / 48 / 0 and 168 total  424ms
+   ✓ CompatibilityMatrix > clicking an INCOMPATIBLE cell opens evidence with the backend blocking reason  1002ms
+   ✓ CompatibilityMatrix > clicking a MIGRATION_REQUIRED cell opens evidence with a validated witness  494ms
+   ✓ CompatibilityMatrix > unchecking COMPATIBLE hides compatible cells and updates the shown count  594ms
+   ✓ CompatibilityMatrix > control list shows 24 controls; clicking one opens its evidence  418ms
+   ✓ CompatibilityMatrix > evidence "Open in graph compare" calls onOpenInGraph with the case id  713ms
+ ✓ tests/graph-compare/deriveGraph.test.ts (10 tests) 10ms
+ ✓ tests/matrix/matrix-conformance.test.ts (6 tests) 8ms
+
+ Test Files  7 passed (7)
+      Tests  55 passed (55)
+   Start at  03:44:11
+   Duration  8.22s (transform 982ms, setup 2.07s, collect 1.74s, tests 6.35s, environment 8.61s, prepare 1.65s)
+
+EXIT=0

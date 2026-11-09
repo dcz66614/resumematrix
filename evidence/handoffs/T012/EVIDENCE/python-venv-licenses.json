@@ -1,0 +1,37 @@
+[
+ {
+  "name": "iniconfig",
+  "version": "2.3.1",
+  "license": "MIT"
+ },
+ {
+  "name": "packaging",
+  "version": "26.3",
+  "license": "Apache-2.0 OR BSD-2-Clause"
+ },
+ {
+  "name": "pip",
+  "version": "24.0",
+  "license": "MIT"
+ },
+ {
+  "name": "pluggy",
+  "version": "1.7.0",
+  "license": "MIT"
+ },
+ {
+  "name": "Pygments",
+  "version": "2.21.0",
+  "license": "BSD-2-Clause"
+ },
+ {
+  "name": "pytest",
+  "version": "9.2.0",
+  "license": "MIT"
+ },
+ {
+  "name": "setuptools",
+  "version": "84.2.1",
+  "license": "MIT"
+ }
+]

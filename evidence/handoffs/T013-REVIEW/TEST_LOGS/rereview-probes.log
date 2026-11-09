@@ -1,0 +1,30 @@
+[PASS] P1-01/M01-coordinator-repro :: ValueError: M01: old_node_id 'no.such.node' not found in graph 'G01-linear'
+[PASS] P1-01/M03-dangling :: ValueError: M03: old_state_key 'no_such_key' not found in state schema properties
+[PASS] P1-01/M05-dangling :: ValueError: M05: old_tool_name 'no_such_tool' not found in tool contracts
+[PASS] P1-01/M06-dangling-tool :: ValueError: M06: target_tool 'no_such_tool' not found in tool contracts
+[PASS] P1-01/M02-dangling :: ValueError: M02: target_node 'no.such.node' not found in graph 'G01-linear'
+[PASS] P1-01/M04-dangling :: ValueError: M04: field 'no_such_field' not found in state schema properties
+[PASS] P1-01/M06-dangling-removed-param :: ValueError: M06: removed_parameter 'no_such_param' not found in parameters of tool 'lookup'
+[SKIP] P1-01/M06 renamed_parameter not present in frozen M06 case
+[PASS] P1-01/positive-M01-still-builds :: built OK
+[PASS] P1-01/positive-M02-still-builds :: built OK
+[PASS] P1-01/positive-M03-still-builds :: built OK
+[PASS] P1-01/positive-M04-still-builds :: built OK
+[PASS] P1-01/positive-M05-still-builds :: built OK
+[PASS] P1-01/positive-M06-still-builds :: built OK
+[PASS] P1-01/positive-CTRL-still-builds :: built OK
+[PASS] P1-02/baseline-CP-G01-P03 :: baseline recorded=[{'node_id': 'tool.lookup', 'tool_name': 'lookup', 'operation_id': 'catalog.lookup.v1', 'parameters': {'key': 'synthetic-item-03'}}]
+[PASS] P1-02/double-missing-raises :: ValueError: build_recorded_calls: cannot derive parameters for completed 'tool.lookup' in checkpoint 'CP-G01-P03': both state['lookup_key'] and state['lookup_result'].item are missing
+[PASS] P1-02/single-missing-lookup_key-derives :: recorded=[{'node_id': 'tool.lookup', 'tool_name': 'lookup', 'operation_id': 'catalog.lookup.v1', 'parameters': {'key': 'synthetic-item-03'}}] baseline-identical=True
+[PASS] P1-02/single-missing-lookup_result-derives :: recorded=[{'node_id': 'tool.lookup', 'tool_name': 'lookup', 'operation_id': 'catalog.lookup.v1', 'parameters': {'key': 'synthetic-item-03'}}] baseline-identical=True
+[PASS] P1-02/result-without-item-raises :: ValueError: build_recorded_calls: cannot derive parameters for completed 'tool.lookup' in checkpoint 'CP-G01-P03': both state['lookup_key'] and state['lookup_result'].item are missing
+[PASS] P1-02/matrix-double-missing-loud :: ValueError: build_recorded_calls: cannot derive parameters for completed 'tool.lookup' in checkpoint 'CP-G01-P03': both state['lookup_key'] and state['lookup_result'].item are missing
+[PASS] P2-03/approved-values :: approved values present: ['<missing>', 'True']
+[PASS] P2-04/no-standalone-hash-files :: files in artifacts/s0: ['COMPATIBILITY_MATRIX.json', 'REPEAT_HASHES.json', 'RESUME_ORACLE_REPORT.json', 'S0_METRICS.json', 'S0_VERDICT.md']
+[PASS] P2-07/no-LICENSE :: no LICENSE* at repo root
+[PASS] P2-10/empty-ref-path :: resume_start_equal=False wrong_recovery_node=False
+[PASS] P2-11/missing-graph_version-still-valid :: problems=[]
+[PASS] P2-11/missing-state_schema_version-still-valid :: problems=[]
+[PASS] P2-11/missing-graph_id-still-valid :: problems=[]
+
+TOTAL 27 checks, 0 FAILED

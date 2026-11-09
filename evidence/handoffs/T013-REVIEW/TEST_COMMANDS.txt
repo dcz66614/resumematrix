@@ -1,0 +1,61 @@
+# T013 re-review — test commands (all run from ~/workspace/p019-resumematrix,
+# Python is .venv/bin/python; bare `python` does not exist; HEAD 563a428,
+# working tree clean)
+
+# 1. Re-reviewer probe script (27 independent checks: P1-01 incl. coordinator
+#    repro + M03/M05/M06 spot checks + M02/M04/M06-param extras + positive
+#    controls; P1-02 double-missing + single-missing + result-without-item +
+#    matrix-loud; P2-03/P2-04/P2-07/P2-10/P2-11 spot re-checks)
+#    (saved copy: evidence/handoffs/T013-REVIEW/EVIDENCE/rereview-probes.py;
+#     log: TEST_LOGS/rereview-probes.log)
+.venv/bin/python /tmp/t013_rereview_probes.py
+
+# 2. P2-01 depth probes (1500-deep nesting)
+#    (saved copies: EVIDENCE/t013_p201.py, EVIDENCE/t013_p201b.py)
+.venv/bin/python /tmp/t013_p201.py
+.venv/bin/python /tmp/t013_p201b.py
+
+# 3. N-02 M06 no-op edge probe
+#    (saved copy: EVIDENCE/t013_edge.py; log: TEST_LOGS/edge-m06-noop.log)
+.venv/bin/python /tmp/t013_edge.py
+
+# 4. P1-03 subset orders (both directions)
+#    (logs: TEST_LOGS/pytest-reg-sec.log, TEST_LOGS/pytest-sec-reg.log)
+.venv/bin/python -m pytest -q tests/regression tests/security
+.venv/bin/python -m pytest -q tests/security tests/regression
+
+# 5. N-01 residual conftest-collision subset scan (2 errors each, exit 2)
+#    (logs: TEST_LOGS/subset-compare-witness.log,
+#     TEST_LOGS/subset-witness-classifier.log,
+#     TEST_LOGS/subset-compare-classifier.log)
+.venv/bin/python -m pytest -q tests/compare tests/witness
+.venv/bin/python -m pytest -q tests/witness tests/compare
+.venv/bin/python -m pytest -q tests/witness tests/classifier
+.venv/bin/python -m pytest -q tests/compare tests/classifier
+.venv/bin/python -m pytest -q tests/engine tests/compare
+.venv/bin/python -m pytest -q tests/engine tests/witness
+.venv/bin/python -m pytest -q tests/s0 tests/compare
+
+# 6. Full suite
+#    (log: TEST_LOGS/pytest-full.log)
+.venv/bin/python -m pytest -q
+
+# 7. S0 gate
+#    (log: TEST_LOGS/verify-s0.log)
+.venv/bin/python -m resumematrix.cli verify-s0
+
+# 8. Release gate
+#    (log: TEST_LOGS/verify-release.log)
+.venv/bin/python -m resumematrix.cli verify-release
+
+# 9. Review-pack gate (first-round reviewer's read-only command; not modified)
+#    (log: TEST_LOGS/verify-review-pack.log)
+.venv/bin/python -m resumematrix.cli verify-review-pack
+
+# 10. P2-06 npm audit re-check (cwd ui/; still 403-blocked, NOT_TESTED)
+#     (log: TEST_LOGS/npm-audit.log)
+cd ui && npm audit --omit=dev
+
+# 11. P2-09 export-report re-check (run-matrix into /tmp, then export)
+.venv/bin/python -m resumematrix.cli run-matrix --db /tmp/t013rr/repo.sqlite --workspace ws1 --create-workspace
+.venv/bin/python -m resumematrix.cli export-report --db /tmp/t013rr/repo.sqlite --run-id batch-001 --out /tmp/t013rr/export.json

@@ -1,0 +1,21 @@
+$ grep -rn "^import \|^from " oracle/reference_oracle/oracle.py src/resumematrix/engine/engine.py src/resumematrix/compare/compare.py src/resumematrix/classifier/classifier.py src/resumematrix/witness/witness.py
+oracle/reference_oracle/oracle.py:32:from __future__ import annotations
+oracle/reference_oracle/oracle.py:34:import copy
+src/resumematrix/engine/engine.py:46:from __future__ import annotations
+src/resumematrix/engine/engine.py:48:import copy
+src/resumematrix/engine/engine.py:49:import hashlib
+src/resumematrix/engine/engine.py:50:import json
+src/resumematrix/engine/engine.py:52:from .mock_tools import MockToolRegistry
+src/resumematrix/engine/engine.py:53:from .validation import (
+src/resumematrix/engine/engine.py:62:from .values import parameter_problems, value_problems
+src/resumematrix/compare/compare.py:56:from __future__ import annotations
+src/resumematrix/compare/compare.py:58:import copy
+src/resumematrix/classifier/classifier.py:49:from __future__ import annotations
+src/resumematrix/classifier/classifier.py:51:from resumematrix.compare import compare_traces
+src/resumematrix/witness/witness.py:93:from __future__ import annotations
+src/resumematrix/witness/witness.py:95:import copy
+src/resumematrix/witness/witness.py:97:from resumematrix.classifier import classify_case
+src/resumematrix/witness/witness.py:98:from resumematrix.compare import compare_traces
+
+$ grep -rn "resumematrix" oracle/ --include=*.py (expect no match)
+oracle/reference_oracle/oracle.py:1:"""P019 T003 -- Independent Python Reference Oracle (resumematrix/v1).

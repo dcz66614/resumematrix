@@ -1,0 +1,49 @@
+
+==================================== ERRORS ====================================
+_____________ ERROR collecting tests/regression/test_boundaries.py _____________
+ImportError while importing test module '/home/hatch/workspace/p019-resumematrix/tests/regression/test_boundaries.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/regression/test_boundaries.py:19: in <module>
+    from conftest import case_setup, control_setup
+E   ImportError: cannot import name 'control_setup' from 'conftest' (/home/hatch/workspace/p019-resumematrix/tests/security/conftest.py)
+_______ ERROR collecting tests/regression/test_regression_determinism.py _______
+ImportError while importing test module '/home/hatch/workspace/p019-resumematrix/tests/regression/test_regression_determinism.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/regression/test_regression_determinism.py:16: in <module>
+    from conftest import EXPECTED_HASHES, ROOT, fresh_matrix
+E   ImportError: cannot import name 'EXPECTED_HASHES' from 'conftest' (/home/hatch/workspace/p019-resumematrix/tests/security/conftest.py)
+_________ ERROR collecting tests/regression/test_regression_matrix.py __________
+ImportError while importing test module '/home/hatch/workspace/p019-resumematrix/tests/regression/test_regression_matrix.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/regression/test_regression_matrix.py:12: in <module>
+    from conftest import EXPECTED_HASHES, fresh_matrix
+E   ImportError: cannot import name 'EXPECTED_HASHES' from 'conftest' (/home/hatch/workspace/p019-resumematrix/tests/security/conftest.py)
+__________ ERROR collecting tests/regression/test_state_protection.py __________
+ImportError while importing test module '/home/hatch/workspace/p019-resumematrix/tests/regression/test_state_protection.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/regression/test_state_protection.py:16: in <module>
+    from conftest import canonical_json_bytes, case_setup
+E   ImportError: cannot import name 'canonical_json_bytes' from 'conftest' (/home/hatch/workspace/p019-resumematrix/tests/security/conftest.py)
+=========================== short test summary info ============================
+ERROR tests/regression/test_boundaries.py
+ERROR tests/regression/test_regression_determinism.py
+ERROR tests/regression/test_regression_matrix.py
+ERROR tests/regression/test_state_protection.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 4 errors during collection !!!!!!!!!!!!!!!!!!!!
+4 errors in 0.38s

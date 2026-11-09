@@ -1,0 +1,2794 @@
+{
+  "contract_version": "resumematrix/v1",
+  "generator_version": "p019-t002-generator/1.0.0",
+  "labels": [
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P01-M01",
+      "checkpoint_id": "CP-G01-P01",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "prepare",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.request_id"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P01-M02",
+      "checkpoint_id": "CP-G01-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "prepare",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G01-P01-M02",
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.request_id"
+      ]
+    },
+    {
+      "blocking_reason": "Protected state key 'request_id' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G01-P01-M03",
+      "checkpoint_id": "CP-G01-P01",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "prepare",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.request_id"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P01-M04",
+      "checkpoint_id": "CP-G01-P01",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "prepare",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.request_id"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P01-M05",
+      "checkpoint_id": "CP-G01-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "prepare",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G01-P01-M05",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.request_id"
+      ]
+    },
+    {
+      "blocking_reason": "Required parameter 'key' of tool 'lookup' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G01-P01-M06",
+      "checkpoint_id": "CP-G01-P01",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "prepare",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.request_id"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P02-M01",
+      "checkpoint_id": "CP-G01-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G01-P02-M01",
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'prepare' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G01-P02-M02",
+      "checkpoint_id": "CP-G01-P02",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P02-M03",
+      "checkpoint_id": "CP-G01-P02",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P02-M04",
+      "checkpoint_id": "CP-G01-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G01-P02-M04",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Tool 'lookup' was renamed and its operation_id changed to 'catalog.lookup.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G01-P02-M05",
+      "checkpoint_id": "CP-G01-P02",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P02-M06",
+      "checkpoint_id": "CP-G01-P02",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'task.finalize' was renamed and its semantic_key changed to 'unmapped.task.finalize'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G01-P03-M01",
+      "checkpoint_id": "CP-G01-P03",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P03-M02",
+      "checkpoint_id": "CP-G01-P03",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P03-M03",
+      "checkpoint_id": "CP-G01-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G01-P03-M03",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G01-P03-M04",
+      "checkpoint_id": "CP-G01-P03",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P03-M05",
+      "checkpoint_id": "CP-G01-P03",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P03-M06",
+      "checkpoint_id": "CP-G01-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G01-P03-M06",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P04-M01",
+      "checkpoint_id": "CP-G01-P04",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P04-M02",
+      "checkpoint_id": "CP-G01-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G01-P04-M02",
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Protected state key 'lookup_key' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G01-P04-M03",
+      "checkpoint_id": "CP-G01-P04",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P04-M04",
+      "checkpoint_id": "CP-G01-P04",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P04-M05",
+      "checkpoint_id": "CP-G01-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G01-P04-M05",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Required parameter 'key' of tool 'lookup' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G01-P04-M06",
+      "checkpoint_id": "CP-G01-P04",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P05-M01",
+      "checkpoint_id": "CP-G01-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G01-P05-M01",
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'tool.lookup' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G01-P05-M02",
+      "checkpoint_id": "CP-G01-P05",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P05-M03",
+      "checkpoint_id": "CP-G01-P05",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P05-M04",
+      "checkpoint_id": "CP-G01-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G01-P05-M04",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Tool 'lookup' was renamed and its operation_id changed to 'catalog.lookup.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G01-P05-M05",
+      "checkpoint_id": "CP-G01-P05",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P05-M06",
+      "checkpoint_id": "CP-G01-P05",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'tool.lookup' was renamed and its semantic_key changed to 'unmapped.tool.lookup'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G01-P06-M01",
+      "checkpoint_id": "CP-G01-P06",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P06-M02",
+      "checkpoint_id": "CP-G01-P06",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P06-M03",
+      "checkpoint_id": "CP-G01-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G01-P06-M03",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G01-P06-M04",
+      "checkpoint_id": "CP-G01-P06",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P06-M05",
+      "checkpoint_id": "CP-G01-P06",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G01-P06-M06",
+      "checkpoint_id": "CP-G01-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G01-P06-M06",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P01-M01",
+      "checkpoint_id": "CP-G02-P01",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "check.approved",
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P01-M02",
+      "checkpoint_id": "CP-G02-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "check.approved",
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G02-P01-M02",
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Protected state key 'approved' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G02-P01-M03",
+      "checkpoint_id": "CP-G02-P01",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "check.approved",
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P01-M04",
+      "checkpoint_id": "CP-G02-P01",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "check.approved",
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P01-M05",
+      "checkpoint_id": "CP-G02-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "check.approved",
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G02-P01-M05",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Required parameter 'key' of tool 'lookup' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G02-P01-M06",
+      "checkpoint_id": "CP-G02-P01",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "check.approved",
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P02-M01",
+      "checkpoint_id": "CP-G02-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G02-P02-M01",
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'check.approved' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G02-P02-M02",
+      "checkpoint_id": "CP-G02-P02",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P02-M03",
+      "checkpoint_id": "CP-G02-P02",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P02-M04",
+      "checkpoint_id": "CP-G02-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G02-P02-M04",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Tool 'lookup' was renamed and its operation_id changed to 'catalog.lookup.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G02-P02-M05",
+      "checkpoint_id": "CP-G02-P02",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P02-M06",
+      "checkpoint_id": "CP-G02-P02",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'check.approved' was renamed and its semantic_key changed to 'unmapped.check.approved'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G02-P03-M01",
+      "checkpoint_id": "CP-G02-P03",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "check.approved",
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P03-M02",
+      "checkpoint_id": "CP-G02-P03",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "check.approved",
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P03-M03",
+      "checkpoint_id": "CP-G02-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "check.approved",
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G02-P03-M03",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G02-P03-M04",
+      "checkpoint_id": "CP-G02-P03",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "check.approved",
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P03-M05",
+      "checkpoint_id": "CP-G02-P03",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "check.approved",
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P03-M06",
+      "checkpoint_id": "CP-G02-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "check.approved",
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G02-P03-M06",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P04-M01",
+      "checkpoint_id": "CP-G02-P04",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P04-M02",
+      "checkpoint_id": "CP-G02-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G02-P04-M02",
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Protected state key 'lookup_key' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G02-P04-M03",
+      "checkpoint_id": "CP-G02-P04",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P04-M04",
+      "checkpoint_id": "CP-G02-P04",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P04-M05",
+      "checkpoint_id": "CP-G02-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G02-P04-M05",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Required parameter 'key' of tool 'lookup' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G02-P04-M06",
+      "checkpoint_id": "CP-G02-P04",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P05-M01",
+      "checkpoint_id": "CP-G02-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G02-P05-M01",
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'tool.lookup' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G02-P05-M02",
+      "checkpoint_id": "CP-G02-P05",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P05-M03",
+      "checkpoint_id": "CP-G02-P05",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P05-M04",
+      "checkpoint_id": "CP-G02-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G02-P05-M04",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Tool 'lookup' was renamed and its operation_id changed to 'catalog.lookup.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G02-P05-M05",
+      "checkpoint_id": "CP-G02-P05",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P05-M06",
+      "checkpoint_id": "CP-G02-P05",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'tool.lookup' was renamed and its semantic_key changed to 'unmapped.tool.lookup'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G02-P06-M01",
+      "checkpoint_id": "CP-G02-P06",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P06-M02",
+      "checkpoint_id": "CP-G02-P06",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P06-M03",
+      "checkpoint_id": "CP-G02-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G02-P06-M03",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G02-P06-M04",
+      "checkpoint_id": "CP-G02-P06",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P06-M05",
+      "checkpoint_id": "CP-G02-P06",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G02-P06-M06",
+      "checkpoint_id": "CP-G02-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G02-P06-M06",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P01-M01",
+      "checkpoint_id": "CP-G03-P01",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "approval.review",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P01-M02",
+      "checkpoint_id": "CP-G03-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "approval.review",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G03-P01-M02",
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Protected state key 'request_id' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G03-P01-M03",
+      "checkpoint_id": "CP-G03-P01",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "approval.review",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P01-M04",
+      "checkpoint_id": "CP-G03-P01",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "approval.review",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P01-M05",
+      "checkpoint_id": "CP-G03-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "approval.review",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G03-P01-M05",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Required parameter 'key' of tool 'lookup' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G03-P01-M06",
+      "checkpoint_id": "CP-G03-P01",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "approval.review",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P02-M01",
+      "checkpoint_id": "CP-G03-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G03-P02-M01",
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'approval.review' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G03-P02-M02",
+      "checkpoint_id": "CP-G03-P02",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P02-M03",
+      "checkpoint_id": "CP-G03-P02",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P02-M04",
+      "checkpoint_id": "CP-G03-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G03-P02-M04",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Tool 'lookup' was renamed and its operation_id changed to 'catalog.lookup.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G03-P02-M05",
+      "checkpoint_id": "CP-G03-P02",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P02-M06",
+      "checkpoint_id": "CP-G03-P02",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'approval.review' was renamed and its semantic_key changed to 'unmapped.approval.review'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G03-P03-M01",
+      "checkpoint_id": "CP-G03-P03",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "approval.review",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P03-M02",
+      "checkpoint_id": "CP-G03-P03",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "approval.review",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P03-M03",
+      "checkpoint_id": "CP-G03-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "approval.review",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G03-P03-M03",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G03-P03-M04",
+      "checkpoint_id": "CP-G03-P03",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "approval.review",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P03-M05",
+      "checkpoint_id": "CP-G03-P03",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "approval.review",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P03-M06",
+      "checkpoint_id": "CP-G03-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "approval.review",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G03-P03-M06",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P04-M01",
+      "checkpoint_id": "CP-G03-P04",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P04-M02",
+      "checkpoint_id": "CP-G03-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G03-P04-M02",
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Protected state key 'lookup_key' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G03-P04-M03",
+      "checkpoint_id": "CP-G03-P04",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P04-M04",
+      "checkpoint_id": "CP-G03-P04",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P04-M05",
+      "checkpoint_id": "CP-G03-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G03-P04-M05",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Required parameter 'key' of tool 'lookup' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G03-P04-M06",
+      "checkpoint_id": "CP-G03-P04",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P05-M01",
+      "checkpoint_id": "CP-G03-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G03-P05-M01",
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'tool.lookup' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G03-P05-M02",
+      "checkpoint_id": "CP-G03-P05",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P05-M03",
+      "checkpoint_id": "CP-G03-P05",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P05-M04",
+      "checkpoint_id": "CP-G03-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G03-P05-M04",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Tool 'lookup' was renamed and its operation_id changed to 'catalog.lookup.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G03-P05-M05",
+      "checkpoint_id": "CP-G03-P05",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P05-M06",
+      "checkpoint_id": "CP-G03-P05",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'tool.lookup' was renamed and its semantic_key changed to 'unmapped.tool.lookup'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G03-P06-M01",
+      "checkpoint_id": "CP-G03-P06",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P06-M02",
+      "checkpoint_id": "CP-G03-P06",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P06-M03",
+      "checkpoint_id": "CP-G03-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G03-P06-M03",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G03-P06-M04",
+      "checkpoint_id": "CP-G03-P06",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P06-M05",
+      "checkpoint_id": "CP-G03-P06",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G03-P06-M06",
+      "checkpoint_id": "CP-G03-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G03-P06-M06",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P01-M01",
+      "checkpoint_id": "CP-G04-P01",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P01-M02",
+      "checkpoint_id": "CP-G04-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G04-P01-M02",
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Protected state key 'lookup_key' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G04-P01-M03",
+      "checkpoint_id": "CP-G04-P01",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P01-M04",
+      "checkpoint_id": "CP-G04-P01",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P01-M05",
+      "checkpoint_id": "CP-G04-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.lookup",
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G04-P01-M05",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": "Required parameter 'key' of tool 'lookup' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G04-P01-M06",
+      "checkpoint_id": "CP-G04-P01",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P02-M01",
+      "checkpoint_id": "CP-G04-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G04-P02-M01",
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_result",
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'tool.enrich' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G04-P02-M02",
+      "checkpoint_id": "CP-G04-P02",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_result",
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P02-M03",
+      "checkpoint_id": "CP-G04-P02",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_result",
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P02-M04",
+      "checkpoint_id": "CP-G04-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G04-P02-M04",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_result",
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": "Tool 'enrich' was renamed and its operation_id changed to 'catalog.enrich.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G04-P02-M05",
+      "checkpoint_id": "CP-G04-P02",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_result",
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P02-M06",
+      "checkpoint_id": "CP-G04-P02",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_result",
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'task.finalize' was renamed and its semantic_key changed to 'unmapped.task.finalize'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G04-P03-M01",
+      "checkpoint_id": "CP-G04-P03",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P03-M02",
+      "checkpoint_id": "CP-G04-P03",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P03-M03",
+      "checkpoint_id": "CP-G04-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G04-P03-M03",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G04-P03-M04",
+      "checkpoint_id": "CP-G04-P03",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P03-M05",
+      "checkpoint_id": "CP-G04-P03",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P03-M06",
+      "checkpoint_id": "CP-G04-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G04-P03-M06",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P04-M01",
+      "checkpoint_id": "CP-G04-P04",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P04-M02",
+      "checkpoint_id": "CP-G04-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G04-P04-M02",
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": "Protected state key 'lookup_result' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G04-P04-M03",
+      "checkpoint_id": "CP-G04-P04",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P04-M04",
+      "checkpoint_id": "CP-G04-P04",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P04-M05",
+      "checkpoint_id": "CP-G04-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G04-P04-M05",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": "Required parameter 'item' of tool 'enrich' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G04-P04-M06",
+      "checkpoint_id": "CP-G04-P04",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P05-M01",
+      "checkpoint_id": "CP-G04-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G04-P05-M01",
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'tool.enrich' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G04-P05-M02",
+      "checkpoint_id": "CP-G04-P05",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P05-M03",
+      "checkpoint_id": "CP-G04-P05",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P05-M04",
+      "checkpoint_id": "CP-G04-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G04-P05-M04",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": "Tool 'enrich' was renamed and its operation_id changed to 'catalog.enrich.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G04-P05-M05",
+      "checkpoint_id": "CP-G04-P05",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P05-M06",
+      "checkpoint_id": "CP-G04-P05",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": "Paused node 'tool.enrich' was renamed and its semantic_key changed to 'unmapped.tool.enrich'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G04-P06-M01",
+      "checkpoint_id": "CP-G04-P06",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M01_NODE_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_result",
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P06-M02",
+      "checkpoint_id": "CP-G04-P06",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M02_NODE_DELETE",
+      "protected_state_paths": [
+        "$.state.lookup_result",
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P06-M03",
+      "checkpoint_id": "CP-G04-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G04-P06-M03",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "protected_state_paths": [
+        "$.state.lookup_result",
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G04-P06-M04",
+      "checkpoint_id": "CP-G04-P06",
+      "expected_class": "INCOMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "protected_state_paths": [
+        "$.state.lookup_result",
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P06-M05",
+      "checkpoint_id": "CP-G04-P06",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_result",
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CASE-CP-G04-P06-M06",
+      "checkpoint_id": "CP-G04-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": "WIT-CASE-CP-G04-P06-M06",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "protected_state_paths": [
+        "$.state.lookup_result",
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G01-P01",
+      "checkpoint_id": "CP-G01-P01",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "prepare",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.request_id"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G01-P02",
+      "checkpoint_id": "CP-G01-P02",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G01-P03",
+      "checkpoint_id": "CP-G01-P03",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G01-P04",
+      "checkpoint_id": "CP-G01-P04",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G01-P05",
+      "checkpoint_id": "CP-G01-P05",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G01-P06",
+      "checkpoint_id": "CP-G01-P06",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G02-P01",
+      "checkpoint_id": "CP-G02-P01",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "check.approved",
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G02-P02",
+      "checkpoint_id": "CP-G02-P02",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G02-P03",
+      "checkpoint_id": "CP-G02-P03",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "check.approved",
+        "task.go",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.approved",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G02-P04",
+      "checkpoint_id": "CP-G02-P04",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G02-P05",
+      "checkpoint_id": "CP-G02-P05",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G02-P06",
+      "checkpoint_id": "CP-G02-P06",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G03-P01",
+      "checkpoint_id": "CP-G03-P01",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "approval.review",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G03-P02",
+      "checkpoint_id": "CP-G03-P02",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G03-P03",
+      "checkpoint_id": "CP-G03-P03",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "approval.review",
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.request_id",
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G03-P04",
+      "checkpoint_id": "CP-G03-P04",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G03-P05",
+      "checkpoint_id": "CP-G03-P05",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G03-P06",
+      "checkpoint_id": "CP-G03-P06",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_key",
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G04-P01",
+      "checkpoint_id": "CP-G04-P01",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.lookup",
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_key"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G04-P02",
+      "checkpoint_id": "CP-G04-P02",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_result",
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G04-P03",
+      "checkpoint_id": "CP-G04-P03",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.enrich_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G04-P04",
+      "checkpoint_id": "CP-G04-P04",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G04-P05",
+      "checkpoint_id": "CP-G04-P05",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "tool.enrich",
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_result"
+      ]
+    },
+    {
+      "blocking_reason": null,
+      "case_id": "CTRL-CP-G04-P06",
+      "checkpoint_id": "CP-G04-P06",
+      "expected_class": "COMPATIBLE",
+      "expected_old_path": [
+        "task.finalize",
+        "terminal"
+      ],
+      "migration_witness_id": null,
+      "mutation_class": "CONTROL",
+      "protected_state_paths": [
+        "$.state.lookup_result",
+        "$.state.enrich_result"
+      ]
+    }
+  ],
+  "note": "Golden labels frozen by the fixture generator; never derived from any classifier.",
+  "seed": "P019-RESUMEMATRIX-S0-2026-01"
+}

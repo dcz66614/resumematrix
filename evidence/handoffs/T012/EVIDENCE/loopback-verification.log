@@ -1,0 +1,11 @@
+# Loopback verification (T012, 2026-11-08, run by hand + by tests/security/test_security.py::test_vite_preview_binds_loopback_only_and_serves)
+$ cd ui && npm run preview -- --port 4173 --strictPort   # background
+$ curl -s -o /dev/null -w "GET http://127.0.0.1:4173/ -> %{http_code}\n" http://127.0.0.1:4173/
+GET http://127.0.0.1:4173/ -> 200
+$ ss -tln | grep 4173
+LISTEN 0      0          127.0.0.1:4173      0.0.0.0:*
+$ hostname -I   # host non-loopback IP: 198.19.0.2
+$ curl -s -o /dev/null -w "GET http://198.19.0.2:4173/ -> %{http_code}\n" --max-time 3 http://198.19.0.2:4173/
+GET http://198.19.0.2:4173/ -> 000
+# Conclusion: preview binds 127.0.0.1 only; the external interface refuses the connection.
+# Dev server config (ui/vite.config.ts): server: { host: '127.0.0.1', port: 5173 } -- same loopback binding, verified by config test.

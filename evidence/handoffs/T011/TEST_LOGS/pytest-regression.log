@@ -1,0 +1,5 @@
+CMD: .venv/bin/python -m pytest -q tests/regression/
+EXIT: 0
+---
+.........................................                                [100%]
+41 passed in 15.80s

@@ -1,0 +1,29 @@
+P-A label mismatches (T004/T005/T006 vs goldens): 0 []
+P-A witness op mismatch on 48 MIGRATION_REQUIRED: []
+P-A unexpected witness on non-migration cases: []
+P-A raw-blocked MIGRATION_REQUIRED: 38, raw-blocked INCOMPATIBLE: 48
+P-B G02 approved=False oracle status=ok path=['check.approved', 'terminal']
+P-B G02 approved=False T004  status=ok path=['check.approved', 'terminal']
+P-B paths equal: True, terminal equal: True
+P-B golden approved values: ['None', 'True']
+P-C unknown M99: ValueError: unknown mutation_code 'M99'; expected one of ['CTRL', 'M01', 'M02', 'M03', 'M04', 'M05', 'M06']
+P-C lowercase m01: ValueError: unknown mutation_code 'm01'; expected one of ['CTRL', 'M01', 'M02', 'M03', 'M04', 'M05', 'M06']
+P-C M01 trailing space: ValueError: unknown mutation_code 'M01 '; expected one of ['CTRL', 'M01', 'M02', 'M03', 'M04', 'M05', 'M06']
+P-C code None: ValueError: unknown mutation_code None; expected one of ['CTRL', 'M01', 'M02', 'M03', 'M04', 'M05', 'M06']
+P-C M01 nonexistent node: NO raise; real_change=False
+P-C M03 nonexistent key: NO raise; real_change=False
+P-C M05 nonexistent tool: NO raise; real_change=False
+P-C M06 nonexistent tool: NO raise; real_change=False
+P-C M04 nonexistent field: NO raise; real_change=False
+P-D base checkpoint CP-G01-P03 recorded calls: [{'node_id': 'tool.lookup', 'tool_name': 'lookup', 'operation_id': 'catalog.lookup.v1', 'parameters': {'key': 'synthetic-item-03'}}]
+P-D after removing lookup_key/lookup_result, recorded calls: []
+P-E validate_state_schema depth1500: RecursionError
+P-E value_problems deep value: []
+P-E canonical_bytes deep value: RecursionError
+P-F score=2.5 M04->integer: status=blocked reason=state value violates the new state schema: $.state.score: expected integer, got 2.5
+P-G pending op mismatch: status=blocked reason=pending tool call operation 'catalog.bogus.v9' does not match tool node 'tool.lookup'
+P-G pending bad params: status=blocked reason=tool call for 'lookup' is invalid under the new contract: missing required parameter 'key'; unknown parameter 'wrong_param'
+P-H changed op id: routing_errors=1 class=INCOMPATIBLE
+P-H extra terminal key: semantic_equal=False class=INCOMPATIBLE
+P-H empty ref path: wrong_recovery_node=False resume_start_equal=False
+PROBES DONE

@@ -1,0 +1,4265 @@
+{
+  "contract_version": "resumematrix/v1",
+  "control_cases": [
+    {
+      "case_id": "CTRL-CP-G01-P01",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G01-P01",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G01-P02",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G01-P02",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G01-P03",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G01-P03",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G01-P04",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G01-P04",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G01-P05",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G01-P05",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G01-P06",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G01-P06",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G02-P01",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G02-P01",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G02-P02",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G02-P02",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G02-P03",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G02-P03",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G02-P04",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G02-P04",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G02-P05",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G02-P05",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G02-P06",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G02-P06",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G03-P01",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G03-P01",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G03-P02",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G03-P02",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G03-P03",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G03-P03",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G03-P04",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G03-P04",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G03-P05",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G03-P05",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G03-P06",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G03-P06",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G04-P01",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G04-P01",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G04-P02",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G04-P02",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G04-P03",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G04-P03",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G04-P04",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G04-P04",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G04-P05",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G04-P05",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CTRL-CP-G04-P06",
+      "change": {
+        "change": "none",
+        "note": "No change; unmodified control case."
+      },
+      "checkpoint_id": "CP-G04-P06",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "CONTROL",
+      "mutation_code": "CTRL",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.0.0",
+        "state_schema_version": "1.0.0"
+      }
+    }
+  ],
+  "generator_version": "p019-t002-generator/1.0.0",
+  "mutation_cases": [
+    {
+      "case_id": "CASE-CP-G01-P01-M01",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_node_id": "start.v2",
+        "note": "Renamed node is already completed and not on the remaining resume path.",
+        "old_node_id": "start",
+        "semantic_key": "start",
+        "semantic_key_changed": false,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G01-P01",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P01-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Deleted node on the resume path has a semantically equivalent replacement with the same semantic_key.",
+        "replacement_node": "prepare.replacement",
+        "replacement_semantic_key": "prepare",
+        "target_node": "prepare"
+      },
+      "checkpoint_id": "CP-G01-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G01-P01",
+        "expected_semantic_effect": "Resume continues through the replacement node with identical semantics.",
+        "from_path": "$.graph.nodes.prepare",
+        "mutation_class": "M02_NODE_DELETE",
+        "operation": "map_node",
+        "precondition": "replacement node carries the same semantic_key and edges are rewired",
+        "to_path": "$.graph.nodes.prepare.replacement",
+        "witness_id": "WIT-CASE-CP-G01-P01-M02"
+      },
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Protected state key 'request_id' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G01-P01-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_state_key": "request_id_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "request_id"
+      },
+      "checkpoint_id": "CP-G01-P01",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P01-M04",
+      "change": {
+        "field": "retries",
+        "new_type": {
+          "maximum": 3,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "note": "Checkpoint value satisfies the narrowed range; no conversion needed.",
+        "old_type": {
+          "maximum": 5,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "value": 0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G01-P01",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P01-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.lookup.v1",
+        "new_tool_name": "find_item",
+        "note": "Relevant tool renamed; operation_id unchanged, explicit mapping exists.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": false,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G01-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G01-P01",
+        "expected_semantic_effect": "Tool call routes to the same operation under its new name.",
+        "from_path": "lookup",
+        "mutation_class": "M05_TOOL_NAME_CHANGE",
+        "operation": "map_tool_name",
+        "precondition": "operation_id unchanged (catalog.lookup.v1)",
+        "to_path": "find_item",
+        "witness_id": "WIT-CASE-CP-G01-P01-M05"
+      },
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Required parameter 'key' of tool 'lookup' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G01-P01-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": false,
+        "note": "Required parameter removed without a mapping.",
+        "removed_parameter": "key",
+        "renamed_parameter": null,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G01-P01",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P02-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_node_id": "prepare.v2",
+        "note": "Paused node renamed; semantic_key unchanged, explicit mapping exists.",
+        "old_node_id": "prepare",
+        "semantic_key": "prepare",
+        "semantic_key_changed": false,
+        "target_node": "prepare"
+      },
+      "checkpoint_id": "CP-G01-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G01-P02",
+        "expected_semantic_effect": "Resume continues at the renamed node with identical semantics.",
+        "from_path": "$.graph.nodes.prepare",
+        "mutation_class": "M01_NODE_RENAME",
+        "operation": "map_node",
+        "precondition": "semantic_key unchanged",
+        "to_path": "$.graph.nodes.prepare.v2",
+        "witness_id": "WIT-CASE-CP-G01-P02-M01"
+      },
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'prepare' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G01-P02-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Paused node deleted with no semantically equivalent replacement.",
+        "replacement_node": null,
+        "target_node": "prepare"
+      },
+      "checkpoint_id": "CP-G01-P02",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P02-M03",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_state_key": "run_note_v2",
+        "note": "Renamed state key is never read or written on the remaining resume path.",
+        "old_state_key": "run_note"
+      },
+      "checkpoint_id": "CP-G01-P02",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P02-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value is integral; a lossless cast to integer exists.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 4.0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G01-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G01-P02",
+        "expected_semantic_effect": "Value becomes integer 4 with no loss.",
+        "from_path": "$.state.score",
+        "mutation_class": "M04_FIELD_TYPE_NARROWING",
+        "operation": "cast_state_value",
+        "precondition": "value is integral (4.0)",
+        "to_path": "$.state.score",
+        "witness_id": "WIT-CASE-CP-G01-P02-M04"
+      },
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Tool 'lookup' was renamed and its operation_id changed to 'catalog.lookup.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G01-P02-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.lookup.v2",
+        "new_tool_name": "find_item",
+        "note": "Relevant tool renamed and its operation_id changed; identity is lost.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": true,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G01-P02",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P02-M06",
+      "change": {
+        "added_parameter": {
+          "default": 10,
+          "name": "limit",
+          "required": false,
+          "type": "integer"
+        },
+        "affects_resume": false,
+        "note": "New parameter is optional with a default; the existing tool call remains valid.",
+        "removed_parameter": null,
+        "renamed_parameter": null,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G01-P02",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'task.finalize' was renamed and its semantic_key changed to 'unmapped.task.finalize'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G01-P03-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_node_id": "task.finalize.v2",
+        "new_semantic_key": "unmapped.task.finalize",
+        "note": "Paused node renamed and its semantic_key changed; no mapping identifies the resume node.",
+        "old_node_id": "task.finalize",
+        "semantic_key": "finalize",
+        "semantic_key_changed": true,
+        "target_node": "task.finalize"
+      },
+      "checkpoint_id": "CP-G01-P03",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P03-M02",
+      "change": {
+        "affects_resume": false,
+        "note": "Deleted node is already completed and not on the remaining resume path.",
+        "replacement_node": null,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G01-P03",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P03-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_state_key": "lookup_result_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "lookup_result"
+      },
+      "checkpoint_id": "CP-G01-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G01-P03",
+        "expected_semantic_effect": "Reads on the resume path resolve to the preserved value.",
+        "from_path": "$.state.lookup_result",
+        "mutation_class": "M03_STATE_KEY_RENAME",
+        "operation": "map_state_key",
+        "precondition": "old value preserved under the new key",
+        "to_path": "$.state.lookup_result_v2",
+        "witness_id": "WIT-CASE-CP-G01-P03-M03"
+      },
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G01-P03-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value cannot be narrowed to integer without loss.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 2.5,
+        "value_satisfies_new_type": false
+      },
+      "checkpoint_id": "CP-G01-P03",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P03-M05",
+      "change": {
+        "affects_resume": false,
+        "new_operation_id": "catalog.lookup.v1",
+        "new_tool_name": "find_item",
+        "note": "Renamed tool already completed and is not called again on the remaining resume path.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": false,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G01-P03",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P03-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": true,
+        "note": "Required parameter renamed with an explicit mapping.",
+        "removed_parameter": null,
+        "renamed_parameter": {
+          "new": "query_key",
+          "old": "key"
+        },
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G01-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G01-P03",
+        "expected_semantic_effect": "Pending/recorded tool call supplies the renamed parameter with the same value.",
+        "from_path": "key",
+        "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+        "operation": "map_tool_parameter",
+        "precondition": "mapping is explicit and value type unchanged",
+        "to_path": "query_key",
+        "witness_id": "WIT-CASE-CP-G01-P03-M06"
+      },
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P04-M01",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_node_id": "start.v2",
+        "note": "Renamed node is already completed and not on the remaining resume path.",
+        "old_node_id": "start",
+        "semantic_key": "start",
+        "semantic_key_changed": false,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G01-P04",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P04-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Deleted node on the resume path has a semantically equivalent replacement with the same semantic_key.",
+        "replacement_node": "tool.lookup.replacement",
+        "replacement_semantic_key": "lookup",
+        "target_node": "tool.lookup"
+      },
+      "checkpoint_id": "CP-G01-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G01-P04",
+        "expected_semantic_effect": "Resume continues through the replacement node with identical semantics.",
+        "from_path": "$.graph.nodes.tool.lookup",
+        "mutation_class": "M02_NODE_DELETE",
+        "operation": "map_node",
+        "precondition": "replacement node carries the same semantic_key and edges are rewired",
+        "to_path": "$.graph.nodes.tool.lookup.replacement",
+        "witness_id": "WIT-CASE-CP-G01-P04-M02"
+      },
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Protected state key 'lookup_key' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G01-P04-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_state_key": "lookup_key_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "lookup_key"
+      },
+      "checkpoint_id": "CP-G01-P04",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P04-M04",
+      "change": {
+        "field": "retries",
+        "new_type": {
+          "maximum": 3,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "note": "Checkpoint value satisfies the narrowed range; no conversion needed.",
+        "old_type": {
+          "maximum": 5,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "value": 0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G01-P04",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P04-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.lookup.v1",
+        "new_tool_name": "find_item",
+        "note": "Relevant tool renamed; operation_id unchanged, explicit mapping exists.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": false,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G01-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G01-P04",
+        "expected_semantic_effect": "Tool call routes to the same operation under its new name.",
+        "from_path": "lookup",
+        "mutation_class": "M05_TOOL_NAME_CHANGE",
+        "operation": "map_tool_name",
+        "precondition": "operation_id unchanged (catalog.lookup.v1)",
+        "to_path": "find_item",
+        "witness_id": "WIT-CASE-CP-G01-P04-M05"
+      },
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Required parameter 'key' of tool 'lookup' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G01-P04-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": false,
+        "note": "Required parameter removed without a mapping.",
+        "removed_parameter": "key",
+        "renamed_parameter": null,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G01-P04",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P05-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_node_id": "tool.lookup.v2",
+        "note": "Paused node renamed; semantic_key unchanged, explicit mapping exists.",
+        "old_node_id": "tool.lookup",
+        "semantic_key": "lookup",
+        "semantic_key_changed": false,
+        "target_node": "tool.lookup"
+      },
+      "checkpoint_id": "CP-G01-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G01-P05",
+        "expected_semantic_effect": "Resume continues at the renamed node with identical semantics.",
+        "from_path": "$.graph.nodes.tool.lookup",
+        "mutation_class": "M01_NODE_RENAME",
+        "operation": "map_node",
+        "precondition": "semantic_key unchanged",
+        "to_path": "$.graph.nodes.tool.lookup.v2",
+        "witness_id": "WIT-CASE-CP-G01-P05-M01"
+      },
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'tool.lookup' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G01-P05-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Paused node deleted with no semantically equivalent replacement.",
+        "replacement_node": null,
+        "target_node": "tool.lookup"
+      },
+      "checkpoint_id": "CP-G01-P05",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P05-M03",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_state_key": "run_note_v2",
+        "note": "Renamed state key is never read or written on the remaining resume path.",
+        "old_state_key": "run_note"
+      },
+      "checkpoint_id": "CP-G01-P05",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P05-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value is integral; a lossless cast to integer exists.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 4.0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G01-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G01-P05",
+        "expected_semantic_effect": "Value becomes integer 4 with no loss.",
+        "from_path": "$.state.score",
+        "mutation_class": "M04_FIELD_TYPE_NARROWING",
+        "operation": "cast_state_value",
+        "precondition": "value is integral (4.0)",
+        "to_path": "$.state.score",
+        "witness_id": "WIT-CASE-CP-G01-P05-M04"
+      },
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Tool 'lookup' was renamed and its operation_id changed to 'catalog.lookup.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G01-P05-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.lookup.v2",
+        "new_tool_name": "find_item",
+        "note": "Relevant tool renamed and its operation_id changed; identity is lost.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": true,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G01-P05",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P05-M06",
+      "change": {
+        "added_parameter": {
+          "default": 10,
+          "name": "limit",
+          "required": false,
+          "type": "integer"
+        },
+        "affects_resume": false,
+        "note": "New parameter is optional with a default; the existing tool call remains valid.",
+        "removed_parameter": null,
+        "renamed_parameter": null,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G01-P05",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'tool.lookup' was renamed and its semantic_key changed to 'unmapped.tool.lookup'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G01-P06-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_node_id": "tool.lookup.v2",
+        "new_semantic_key": "unmapped.tool.lookup",
+        "note": "Paused node renamed and its semantic_key changed; no mapping identifies the resume node.",
+        "old_node_id": "tool.lookup",
+        "semantic_key": "lookup",
+        "semantic_key_changed": true,
+        "target_node": "tool.lookup"
+      },
+      "checkpoint_id": "CP-G01-P06",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P06-M02",
+      "change": {
+        "affects_resume": false,
+        "note": "Deleted node is already completed and not on the remaining resume path.",
+        "replacement_node": null,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G01-P06",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P06-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_state_key": "lookup_key_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "lookup_key"
+      },
+      "checkpoint_id": "CP-G01-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G01-P06",
+        "expected_semantic_effect": "Reads on the resume path resolve to the preserved value.",
+        "from_path": "$.state.lookup_key",
+        "mutation_class": "M03_STATE_KEY_RENAME",
+        "operation": "map_state_key",
+        "precondition": "old value preserved under the new key",
+        "to_path": "$.state.lookup_key_v2",
+        "witness_id": "WIT-CASE-CP-G01-P06-M03"
+      },
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G01-P06-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value cannot be narrowed to integer without loss.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 2.5,
+        "value_satisfies_new_type": false
+      },
+      "checkpoint_id": "CP-G01-P06",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P06-M05",
+      "change": {
+        "affects_resume": false,
+        "new_operation_id": "catalog.lookup.v1",
+        "new_tool_name": "find_item",
+        "note": "Renamed tool already completed and is not called again on the remaining resume path.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": false,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G01-P06",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G01-P06-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": true,
+        "note": "Required parameter renamed with an explicit mapping.",
+        "removed_parameter": null,
+        "renamed_parameter": {
+          "new": "query_key",
+          "old": "key"
+        },
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G01-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G01-P06",
+        "expected_semantic_effect": "Pending/recorded tool call supplies the renamed parameter with the same value.",
+        "from_path": "key",
+        "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+        "operation": "map_tool_parameter",
+        "precondition": "mapping is explicit and value type unchanged",
+        "to_path": "query_key",
+        "witness_id": "WIT-CASE-CP-G01-P06-M06"
+      },
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G01-linear",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P01-M01",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_node_id": "start.v2",
+        "note": "Renamed node is already completed and not on the remaining resume path.",
+        "old_node_id": "start",
+        "semantic_key": "start",
+        "semantic_key_changed": false,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G02-P01",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P01-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Deleted node on the resume path has a semantically equivalent replacement with the same semantic_key.",
+        "replacement_node": "check.approved.replacement",
+        "replacement_semantic_key": "check-approved",
+        "target_node": "check.approved"
+      },
+      "checkpoint_id": "CP-G02-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G02-P01",
+        "expected_semantic_effect": "Resume continues through the replacement node with identical semantics.",
+        "from_path": "$.graph.nodes.check.approved",
+        "mutation_class": "M02_NODE_DELETE",
+        "operation": "map_node",
+        "precondition": "replacement node carries the same semantic_key and edges are rewired",
+        "to_path": "$.graph.nodes.check.approved.replacement",
+        "witness_id": "WIT-CASE-CP-G02-P01-M02"
+      },
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Protected state key 'approved' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G02-P01-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_state_key": "approved_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "approved"
+      },
+      "checkpoint_id": "CP-G02-P01",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P01-M04",
+      "change": {
+        "field": "retries",
+        "new_type": {
+          "maximum": 3,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "note": "Checkpoint value satisfies the narrowed range; no conversion needed.",
+        "old_type": {
+          "maximum": 5,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "value": 0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G02-P01",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P01-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.lookup.v1",
+        "new_tool_name": "find_item",
+        "note": "Relevant tool renamed; operation_id unchanged, explicit mapping exists.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": false,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G02-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G02-P01",
+        "expected_semantic_effect": "Tool call routes to the same operation under its new name.",
+        "from_path": "lookup",
+        "mutation_class": "M05_TOOL_NAME_CHANGE",
+        "operation": "map_tool_name",
+        "precondition": "operation_id unchanged (catalog.lookup.v1)",
+        "to_path": "find_item",
+        "witness_id": "WIT-CASE-CP-G02-P01-M05"
+      },
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Required parameter 'key' of tool 'lookup' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G02-P01-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": false,
+        "note": "Required parameter removed without a mapping.",
+        "removed_parameter": "key",
+        "renamed_parameter": null,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G02-P01",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P02-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_node_id": "check.approved.v2",
+        "note": "Paused node renamed; semantic_key unchanged, explicit mapping exists.",
+        "old_node_id": "check.approved",
+        "semantic_key": "check-approved",
+        "semantic_key_changed": false,
+        "target_node": "check.approved"
+      },
+      "checkpoint_id": "CP-G02-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G02-P02",
+        "expected_semantic_effect": "Resume continues at the renamed node with identical semantics.",
+        "from_path": "$.graph.nodes.check.approved",
+        "mutation_class": "M01_NODE_RENAME",
+        "operation": "map_node",
+        "precondition": "semantic_key unchanged",
+        "to_path": "$.graph.nodes.check.approved.v2",
+        "witness_id": "WIT-CASE-CP-G02-P02-M01"
+      },
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'check.approved' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G02-P02-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Paused node deleted with no semantically equivalent replacement.",
+        "replacement_node": null,
+        "target_node": "check.approved"
+      },
+      "checkpoint_id": "CP-G02-P02",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P02-M03",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_state_key": "run_note_v2",
+        "note": "Renamed state key is never read or written on the remaining resume path.",
+        "old_state_key": "run_note"
+      },
+      "checkpoint_id": "CP-G02-P02",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P02-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value is integral; a lossless cast to integer exists.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 4.0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G02-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G02-P02",
+        "expected_semantic_effect": "Value becomes integer 4 with no loss.",
+        "from_path": "$.state.score",
+        "mutation_class": "M04_FIELD_TYPE_NARROWING",
+        "operation": "cast_state_value",
+        "precondition": "value is integral (4.0)",
+        "to_path": "$.state.score",
+        "witness_id": "WIT-CASE-CP-G02-P02-M04"
+      },
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Tool 'lookup' was renamed and its operation_id changed to 'catalog.lookup.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G02-P02-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.lookup.v2",
+        "new_tool_name": "find_item",
+        "note": "Relevant tool renamed and its operation_id changed; identity is lost.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": true,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G02-P02",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P02-M06",
+      "change": {
+        "added_parameter": {
+          "default": 10,
+          "name": "limit",
+          "required": false,
+          "type": "integer"
+        },
+        "affects_resume": false,
+        "note": "New parameter is optional with a default; the existing tool call remains valid.",
+        "removed_parameter": null,
+        "renamed_parameter": null,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G02-P02",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'check.approved' was renamed and its semantic_key changed to 'unmapped.check.approved'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G02-P03-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_node_id": "check.approved.v2",
+        "new_semantic_key": "unmapped.check.approved",
+        "note": "Paused node renamed and its semantic_key changed; no mapping identifies the resume node.",
+        "old_node_id": "check.approved",
+        "semantic_key": "check-approved",
+        "semantic_key_changed": true,
+        "target_node": "check.approved"
+      },
+      "checkpoint_id": "CP-G02-P03",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P03-M02",
+      "change": {
+        "affects_resume": false,
+        "note": "Deleted node is already completed and not on the remaining resume path.",
+        "replacement_node": null,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G02-P03",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P03-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_state_key": "approved_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "approved"
+      },
+      "checkpoint_id": "CP-G02-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G02-P03",
+        "expected_semantic_effect": "Reads on the resume path resolve to the preserved value.",
+        "from_path": "$.state.approved",
+        "mutation_class": "M03_STATE_KEY_RENAME",
+        "operation": "map_state_key",
+        "precondition": "old value preserved under the new key",
+        "to_path": "$.state.approved_v2",
+        "witness_id": "WIT-CASE-CP-G02-P03-M03"
+      },
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G02-P03-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value cannot be narrowed to integer without loss.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 2.5,
+        "value_satisfies_new_type": false
+      },
+      "checkpoint_id": "CP-G02-P03",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P03-M05",
+      "change": {
+        "affects_resume": false,
+        "new_operation_id": "catalog.archive.v1",
+        "new_tool_name": "archive_v2",
+        "note": "Renamed tool is not referenced by this graph or checkpoint.",
+        "old_operation_id": "catalog.archive.v1",
+        "old_tool_name": "archive",
+        "operation_id_changed": false,
+        "target_node": null,
+        "target_tool": "archive"
+      },
+      "checkpoint_id": "CP-G02-P03",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P03-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": true,
+        "note": "Required parameter renamed with an explicit mapping.",
+        "removed_parameter": null,
+        "renamed_parameter": {
+          "new": "query_key",
+          "old": "key"
+        },
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G02-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G02-P03",
+        "expected_semantic_effect": "Pending/recorded tool call supplies the renamed parameter with the same value.",
+        "from_path": "key",
+        "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+        "operation": "map_tool_parameter",
+        "precondition": "mapping is explicit and value type unchanged",
+        "to_path": "query_key",
+        "witness_id": "WIT-CASE-CP-G02-P03-M06"
+      },
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P04-M01",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_node_id": "start.v2",
+        "note": "Renamed node is already completed and not on the remaining resume path.",
+        "old_node_id": "start",
+        "semantic_key": "start",
+        "semantic_key_changed": false,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G02-P04",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P04-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Deleted node on the resume path has a semantically equivalent replacement with the same semantic_key.",
+        "replacement_node": "tool.lookup.replacement",
+        "replacement_semantic_key": "lookup",
+        "target_node": "tool.lookup"
+      },
+      "checkpoint_id": "CP-G02-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G02-P04",
+        "expected_semantic_effect": "Resume continues through the replacement node with identical semantics.",
+        "from_path": "$.graph.nodes.tool.lookup",
+        "mutation_class": "M02_NODE_DELETE",
+        "operation": "map_node",
+        "precondition": "replacement node carries the same semantic_key and edges are rewired",
+        "to_path": "$.graph.nodes.tool.lookup.replacement",
+        "witness_id": "WIT-CASE-CP-G02-P04-M02"
+      },
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Protected state key 'lookup_key' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G02-P04-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_state_key": "lookup_key_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "lookup_key"
+      },
+      "checkpoint_id": "CP-G02-P04",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P04-M04",
+      "change": {
+        "field": "retries",
+        "new_type": {
+          "maximum": 3,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "note": "Checkpoint value satisfies the narrowed range; no conversion needed.",
+        "old_type": {
+          "maximum": 5,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "value": 0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G02-P04",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P04-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.lookup.v1",
+        "new_tool_name": "find_item",
+        "note": "Relevant tool renamed; operation_id unchanged, explicit mapping exists.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": false,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G02-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G02-P04",
+        "expected_semantic_effect": "Tool call routes to the same operation under its new name.",
+        "from_path": "lookup",
+        "mutation_class": "M05_TOOL_NAME_CHANGE",
+        "operation": "map_tool_name",
+        "precondition": "operation_id unchanged (catalog.lookup.v1)",
+        "to_path": "find_item",
+        "witness_id": "WIT-CASE-CP-G02-P04-M05"
+      },
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Required parameter 'key' of tool 'lookup' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G02-P04-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": false,
+        "note": "Required parameter removed without a mapping.",
+        "removed_parameter": "key",
+        "renamed_parameter": null,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G02-P04",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P05-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_node_id": "tool.lookup.v2",
+        "note": "Paused node renamed; semantic_key unchanged, explicit mapping exists.",
+        "old_node_id": "tool.lookup",
+        "semantic_key": "lookup",
+        "semantic_key_changed": false,
+        "target_node": "tool.lookup"
+      },
+      "checkpoint_id": "CP-G02-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G02-P05",
+        "expected_semantic_effect": "Resume continues at the renamed node with identical semantics.",
+        "from_path": "$.graph.nodes.tool.lookup",
+        "mutation_class": "M01_NODE_RENAME",
+        "operation": "map_node",
+        "precondition": "semantic_key unchanged",
+        "to_path": "$.graph.nodes.tool.lookup.v2",
+        "witness_id": "WIT-CASE-CP-G02-P05-M01"
+      },
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'tool.lookup' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G02-P05-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Paused node deleted with no semantically equivalent replacement.",
+        "replacement_node": null,
+        "target_node": "tool.lookup"
+      },
+      "checkpoint_id": "CP-G02-P05",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P05-M03",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_state_key": "run_note_v2",
+        "note": "Renamed state key is never read or written on the remaining resume path.",
+        "old_state_key": "run_note"
+      },
+      "checkpoint_id": "CP-G02-P05",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P05-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value is integral; a lossless cast to integer exists.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 4.0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G02-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G02-P05",
+        "expected_semantic_effect": "Value becomes integer 4 with no loss.",
+        "from_path": "$.state.score",
+        "mutation_class": "M04_FIELD_TYPE_NARROWING",
+        "operation": "cast_state_value",
+        "precondition": "value is integral (4.0)",
+        "to_path": "$.state.score",
+        "witness_id": "WIT-CASE-CP-G02-P05-M04"
+      },
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Tool 'lookup' was renamed and its operation_id changed to 'catalog.lookup.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G02-P05-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.lookup.v2",
+        "new_tool_name": "find_item",
+        "note": "Relevant tool renamed and its operation_id changed; identity is lost.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": true,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G02-P05",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P05-M06",
+      "change": {
+        "added_parameter": {
+          "default": 10,
+          "name": "limit",
+          "required": false,
+          "type": "integer"
+        },
+        "affects_resume": false,
+        "note": "New parameter is optional with a default; the existing tool call remains valid.",
+        "removed_parameter": null,
+        "renamed_parameter": null,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G02-P05",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'tool.lookup' was renamed and its semantic_key changed to 'unmapped.tool.lookup'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G02-P06-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_node_id": "tool.lookup.v2",
+        "new_semantic_key": "unmapped.tool.lookup",
+        "note": "Paused node renamed and its semantic_key changed; no mapping identifies the resume node.",
+        "old_node_id": "tool.lookup",
+        "semantic_key": "lookup",
+        "semantic_key_changed": true,
+        "target_node": "tool.lookup"
+      },
+      "checkpoint_id": "CP-G02-P06",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P06-M02",
+      "change": {
+        "affects_resume": false,
+        "note": "Deleted node is already completed and not on the remaining resume path.",
+        "replacement_node": null,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G02-P06",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P06-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_state_key": "lookup_key_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "lookup_key"
+      },
+      "checkpoint_id": "CP-G02-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G02-P06",
+        "expected_semantic_effect": "Reads on the resume path resolve to the preserved value.",
+        "from_path": "$.state.lookup_key",
+        "mutation_class": "M03_STATE_KEY_RENAME",
+        "operation": "map_state_key",
+        "precondition": "old value preserved under the new key",
+        "to_path": "$.state.lookup_key_v2",
+        "witness_id": "WIT-CASE-CP-G02-P06-M03"
+      },
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G02-P06-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value cannot be narrowed to integer without loss.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 2.5,
+        "value_satisfies_new_type": false
+      },
+      "checkpoint_id": "CP-G02-P06",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P06-M05",
+      "change": {
+        "affects_resume": false,
+        "new_operation_id": "catalog.lookup.v1",
+        "new_tool_name": "find_item",
+        "note": "Renamed tool already completed and is not called again on the remaining resume path.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": false,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G02-P06",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G02-P06-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": true,
+        "note": "Required parameter renamed with an explicit mapping.",
+        "removed_parameter": null,
+        "renamed_parameter": {
+          "new": "query_key",
+          "old": "key"
+        },
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G02-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G02-P06",
+        "expected_semantic_effect": "Pending/recorded tool call supplies the renamed parameter with the same value.",
+        "from_path": "key",
+        "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+        "operation": "map_tool_parameter",
+        "precondition": "mapping is explicit and value type unchanged",
+        "to_path": "query_key",
+        "witness_id": "WIT-CASE-CP-G02-P06-M06"
+      },
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G02-conditional",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P01-M01",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_node_id": "start.v2",
+        "note": "Renamed node is already completed and not on the remaining resume path.",
+        "old_node_id": "start",
+        "semantic_key": "start",
+        "semantic_key_changed": false,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G03-P01",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P01-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Deleted node on the resume path has a semantically equivalent replacement with the same semantic_key.",
+        "replacement_node": "approval.review.replacement",
+        "replacement_semantic_key": "approval-review",
+        "target_node": "approval.review"
+      },
+      "checkpoint_id": "CP-G03-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G03-P01",
+        "expected_semantic_effect": "Resume continues through the replacement node with identical semantics.",
+        "from_path": "$.graph.nodes.approval.review",
+        "mutation_class": "M02_NODE_DELETE",
+        "operation": "map_node",
+        "precondition": "replacement node carries the same semantic_key and edges are rewired",
+        "to_path": "$.graph.nodes.approval.review.replacement",
+        "witness_id": "WIT-CASE-CP-G03-P01-M02"
+      },
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Protected state key 'request_id' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G03-P01-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_state_key": "request_id_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "request_id"
+      },
+      "checkpoint_id": "CP-G03-P01",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P01-M04",
+      "change": {
+        "field": "retries",
+        "new_type": {
+          "maximum": 3,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "note": "Checkpoint value satisfies the narrowed range; no conversion needed.",
+        "old_type": {
+          "maximum": 5,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "value": 0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G03-P01",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P01-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.lookup.v1",
+        "new_tool_name": "find_item",
+        "note": "Relevant tool renamed; operation_id unchanged, explicit mapping exists.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": false,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G03-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G03-P01",
+        "expected_semantic_effect": "Tool call routes to the same operation under its new name.",
+        "from_path": "lookup",
+        "mutation_class": "M05_TOOL_NAME_CHANGE",
+        "operation": "map_tool_name",
+        "precondition": "operation_id unchanged (catalog.lookup.v1)",
+        "to_path": "find_item",
+        "witness_id": "WIT-CASE-CP-G03-P01-M05"
+      },
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Required parameter 'key' of tool 'lookup' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G03-P01-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": false,
+        "note": "Required parameter removed without a mapping.",
+        "removed_parameter": "key",
+        "renamed_parameter": null,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G03-P01",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P02-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_node_id": "approval.review.v2",
+        "note": "Paused node renamed; semantic_key unchanged, explicit mapping exists.",
+        "old_node_id": "approval.review",
+        "semantic_key": "approval-review",
+        "semantic_key_changed": false,
+        "target_node": "approval.review"
+      },
+      "checkpoint_id": "CP-G03-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G03-P02",
+        "expected_semantic_effect": "Resume continues at the renamed node with identical semantics.",
+        "from_path": "$.graph.nodes.approval.review",
+        "mutation_class": "M01_NODE_RENAME",
+        "operation": "map_node",
+        "precondition": "semantic_key unchanged",
+        "to_path": "$.graph.nodes.approval.review.v2",
+        "witness_id": "WIT-CASE-CP-G03-P02-M01"
+      },
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'approval.review' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G03-P02-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Paused node deleted with no semantically equivalent replacement.",
+        "replacement_node": null,
+        "target_node": "approval.review"
+      },
+      "checkpoint_id": "CP-G03-P02",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P02-M03",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_state_key": "run_note_v2",
+        "note": "Renamed state key is never read or written on the remaining resume path.",
+        "old_state_key": "run_note"
+      },
+      "checkpoint_id": "CP-G03-P02",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P02-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value is integral; a lossless cast to integer exists.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 4.0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G03-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G03-P02",
+        "expected_semantic_effect": "Value becomes integer 4 with no loss.",
+        "from_path": "$.state.score",
+        "mutation_class": "M04_FIELD_TYPE_NARROWING",
+        "operation": "cast_state_value",
+        "precondition": "value is integral (4.0)",
+        "to_path": "$.state.score",
+        "witness_id": "WIT-CASE-CP-G03-P02-M04"
+      },
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Tool 'lookup' was renamed and its operation_id changed to 'catalog.lookup.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G03-P02-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.lookup.v2",
+        "new_tool_name": "find_item",
+        "note": "Relevant tool renamed and its operation_id changed; identity is lost.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": true,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G03-P02",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P02-M06",
+      "change": {
+        "added_parameter": {
+          "default": 10,
+          "name": "limit",
+          "required": false,
+          "type": "integer"
+        },
+        "affects_resume": false,
+        "note": "New parameter is optional with a default; the existing tool call remains valid.",
+        "removed_parameter": null,
+        "renamed_parameter": null,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G03-P02",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'approval.review' was renamed and its semantic_key changed to 'unmapped.approval.review'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G03-P03-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_node_id": "approval.review.v2",
+        "new_semantic_key": "unmapped.approval.review",
+        "note": "Paused node renamed and its semantic_key changed; no mapping identifies the resume node.",
+        "old_node_id": "approval.review",
+        "semantic_key": "approval-review",
+        "semantic_key_changed": true,
+        "target_node": "approval.review"
+      },
+      "checkpoint_id": "CP-G03-P03",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P03-M02",
+      "change": {
+        "affects_resume": false,
+        "note": "Deleted node is already completed and not on the remaining resume path.",
+        "replacement_node": null,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G03-P03",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P03-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_state_key": "request_id_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "request_id"
+      },
+      "checkpoint_id": "CP-G03-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G03-P03",
+        "expected_semantic_effect": "Reads on the resume path resolve to the preserved value.",
+        "from_path": "$.state.request_id",
+        "mutation_class": "M03_STATE_KEY_RENAME",
+        "operation": "map_state_key",
+        "precondition": "old value preserved under the new key",
+        "to_path": "$.state.request_id_v2",
+        "witness_id": "WIT-CASE-CP-G03-P03-M03"
+      },
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G03-P03-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value cannot be narrowed to integer without loss.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 2.5,
+        "value_satisfies_new_type": false
+      },
+      "checkpoint_id": "CP-G03-P03",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P03-M05",
+      "change": {
+        "affects_resume": false,
+        "new_operation_id": "catalog.archive.v1",
+        "new_tool_name": "archive_v2",
+        "note": "Renamed tool is not referenced by this graph or checkpoint.",
+        "old_operation_id": "catalog.archive.v1",
+        "old_tool_name": "archive",
+        "operation_id_changed": false,
+        "target_node": null,
+        "target_tool": "archive"
+      },
+      "checkpoint_id": "CP-G03-P03",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P03-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": true,
+        "note": "Required parameter renamed with an explicit mapping.",
+        "removed_parameter": null,
+        "renamed_parameter": {
+          "new": "query_key",
+          "old": "key"
+        },
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G03-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G03-P03",
+        "expected_semantic_effect": "Pending/recorded tool call supplies the renamed parameter with the same value.",
+        "from_path": "key",
+        "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+        "operation": "map_tool_parameter",
+        "precondition": "mapping is explicit and value type unchanged",
+        "to_path": "query_key",
+        "witness_id": "WIT-CASE-CP-G03-P03-M06"
+      },
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P04-M01",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_node_id": "start.v2",
+        "note": "Renamed node is already completed and not on the remaining resume path.",
+        "old_node_id": "start",
+        "semantic_key": "start",
+        "semantic_key_changed": false,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G03-P04",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P04-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Deleted node on the resume path has a semantically equivalent replacement with the same semantic_key.",
+        "replacement_node": "tool.lookup.replacement",
+        "replacement_semantic_key": "lookup",
+        "target_node": "tool.lookup"
+      },
+      "checkpoint_id": "CP-G03-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G03-P04",
+        "expected_semantic_effect": "Resume continues through the replacement node with identical semantics.",
+        "from_path": "$.graph.nodes.tool.lookup",
+        "mutation_class": "M02_NODE_DELETE",
+        "operation": "map_node",
+        "precondition": "replacement node carries the same semantic_key and edges are rewired",
+        "to_path": "$.graph.nodes.tool.lookup.replacement",
+        "witness_id": "WIT-CASE-CP-G03-P04-M02"
+      },
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Protected state key 'lookup_key' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G03-P04-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_state_key": "lookup_key_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "lookup_key"
+      },
+      "checkpoint_id": "CP-G03-P04",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P04-M04",
+      "change": {
+        "field": "retries",
+        "new_type": {
+          "maximum": 3,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "note": "Checkpoint value satisfies the narrowed range; no conversion needed.",
+        "old_type": {
+          "maximum": 5,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "value": 0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G03-P04",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P04-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.lookup.v1",
+        "new_tool_name": "find_item",
+        "note": "Relevant tool renamed; operation_id unchanged, explicit mapping exists.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": false,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G03-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G03-P04",
+        "expected_semantic_effect": "Tool call routes to the same operation under its new name.",
+        "from_path": "lookup",
+        "mutation_class": "M05_TOOL_NAME_CHANGE",
+        "operation": "map_tool_name",
+        "precondition": "operation_id unchanged (catalog.lookup.v1)",
+        "to_path": "find_item",
+        "witness_id": "WIT-CASE-CP-G03-P04-M05"
+      },
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Required parameter 'key' of tool 'lookup' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G03-P04-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": false,
+        "note": "Required parameter removed without a mapping.",
+        "removed_parameter": "key",
+        "renamed_parameter": null,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G03-P04",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P05-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_node_id": "tool.lookup.v2",
+        "note": "Paused node renamed; semantic_key unchanged, explicit mapping exists.",
+        "old_node_id": "tool.lookup",
+        "semantic_key": "lookup",
+        "semantic_key_changed": false,
+        "target_node": "tool.lookup"
+      },
+      "checkpoint_id": "CP-G03-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G03-P05",
+        "expected_semantic_effect": "Resume continues at the renamed node with identical semantics.",
+        "from_path": "$.graph.nodes.tool.lookup",
+        "mutation_class": "M01_NODE_RENAME",
+        "operation": "map_node",
+        "precondition": "semantic_key unchanged",
+        "to_path": "$.graph.nodes.tool.lookup.v2",
+        "witness_id": "WIT-CASE-CP-G03-P05-M01"
+      },
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'tool.lookup' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G03-P05-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Paused node deleted with no semantically equivalent replacement.",
+        "replacement_node": null,
+        "target_node": "tool.lookup"
+      },
+      "checkpoint_id": "CP-G03-P05",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P05-M03",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_state_key": "run_note_v2",
+        "note": "Renamed state key is never read or written on the remaining resume path.",
+        "old_state_key": "run_note"
+      },
+      "checkpoint_id": "CP-G03-P05",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P05-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value is integral; a lossless cast to integer exists.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 4.0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G03-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G03-P05",
+        "expected_semantic_effect": "Value becomes integer 4 with no loss.",
+        "from_path": "$.state.score",
+        "mutation_class": "M04_FIELD_TYPE_NARROWING",
+        "operation": "cast_state_value",
+        "precondition": "value is integral (4.0)",
+        "to_path": "$.state.score",
+        "witness_id": "WIT-CASE-CP-G03-P05-M04"
+      },
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Tool 'lookup' was renamed and its operation_id changed to 'catalog.lookup.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G03-P05-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.lookup.v2",
+        "new_tool_name": "find_item",
+        "note": "Relevant tool renamed and its operation_id changed; identity is lost.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": true,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G03-P05",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P05-M06",
+      "change": {
+        "added_parameter": {
+          "default": 10,
+          "name": "limit",
+          "required": false,
+          "type": "integer"
+        },
+        "affects_resume": false,
+        "note": "New parameter is optional with a default; the existing tool call remains valid.",
+        "removed_parameter": null,
+        "renamed_parameter": null,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G03-P05",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'tool.lookup' was renamed and its semantic_key changed to 'unmapped.tool.lookup'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G03-P06-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_node_id": "tool.lookup.v2",
+        "new_semantic_key": "unmapped.tool.lookup",
+        "note": "Paused node renamed and its semantic_key changed; no mapping identifies the resume node.",
+        "old_node_id": "tool.lookup",
+        "semantic_key": "lookup",
+        "semantic_key_changed": true,
+        "target_node": "tool.lookup"
+      },
+      "checkpoint_id": "CP-G03-P06",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P06-M02",
+      "change": {
+        "affects_resume": false,
+        "note": "Deleted node is already completed and not on the remaining resume path.",
+        "replacement_node": null,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G03-P06",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P06-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_state_key": "lookup_key_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "lookup_key"
+      },
+      "checkpoint_id": "CP-G03-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G03-P06",
+        "expected_semantic_effect": "Reads on the resume path resolve to the preserved value.",
+        "from_path": "$.state.lookup_key",
+        "mutation_class": "M03_STATE_KEY_RENAME",
+        "operation": "map_state_key",
+        "precondition": "old value preserved under the new key",
+        "to_path": "$.state.lookup_key_v2",
+        "witness_id": "WIT-CASE-CP-G03-P06-M03"
+      },
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G03-P06-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value cannot be narrowed to integer without loss.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 2.5,
+        "value_satisfies_new_type": false
+      },
+      "checkpoint_id": "CP-G03-P06",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P06-M05",
+      "change": {
+        "affects_resume": false,
+        "new_operation_id": "catalog.lookup.v1",
+        "new_tool_name": "find_item",
+        "note": "Renamed tool already completed and is not called again on the remaining resume path.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": false,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G03-P06",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G03-P06-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": true,
+        "note": "Required parameter renamed with an explicit mapping.",
+        "removed_parameter": null,
+        "renamed_parameter": {
+          "new": "query_key",
+          "old": "key"
+        },
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G03-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G03-P06",
+        "expected_semantic_effect": "Pending/recorded tool call supplies the renamed parameter with the same value.",
+        "from_path": "key",
+        "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+        "operation": "map_tool_parameter",
+        "precondition": "mapping is explicit and value type unchanged",
+        "to_path": "query_key",
+        "witness_id": "WIT-CASE-CP-G03-P06-M06"
+      },
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G03-approval",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P01-M01",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_node_id": "start.v2",
+        "note": "Renamed node is already completed and not on the remaining resume path.",
+        "old_node_id": "start",
+        "semantic_key": "start",
+        "semantic_key_changed": false,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G04-P01",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P01-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Deleted node on the resume path has a semantically equivalent replacement with the same semantic_key.",
+        "replacement_node": "tool.lookup.replacement",
+        "replacement_semantic_key": "lookup",
+        "target_node": "tool.lookup"
+      },
+      "checkpoint_id": "CP-G04-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G04-P01",
+        "expected_semantic_effect": "Resume continues through the replacement node with identical semantics.",
+        "from_path": "$.graph.nodes.tool.lookup",
+        "mutation_class": "M02_NODE_DELETE",
+        "operation": "map_node",
+        "precondition": "replacement node carries the same semantic_key and edges are rewired",
+        "to_path": "$.graph.nodes.tool.lookup.replacement",
+        "witness_id": "WIT-CASE-CP-G04-P01-M02"
+      },
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Protected state key 'lookup_key' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G04-P01-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_state_key": "lookup_key_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "lookup_key"
+      },
+      "checkpoint_id": "CP-G04-P01",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P01-M04",
+      "change": {
+        "field": "retries",
+        "new_type": {
+          "maximum": 3,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "note": "Checkpoint value satisfies the narrowed range; no conversion needed.",
+        "old_type": {
+          "maximum": 5,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "value": 0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G04-P01",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P01-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.lookup.v1",
+        "new_tool_name": "find_item",
+        "note": "Relevant tool renamed; operation_id unchanged, explicit mapping exists.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": false,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G04-P01",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G04-P01",
+        "expected_semantic_effect": "Tool call routes to the same operation under its new name.",
+        "from_path": "lookup",
+        "mutation_class": "M05_TOOL_NAME_CHANGE",
+        "operation": "map_tool_name",
+        "precondition": "operation_id unchanged (catalog.lookup.v1)",
+        "to_path": "find_item",
+        "witness_id": "WIT-CASE-CP-G04-P01-M05"
+      },
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Required parameter 'key' of tool 'lookup' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G04-P01-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": false,
+        "note": "Required parameter removed without a mapping.",
+        "removed_parameter": "key",
+        "renamed_parameter": null,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G04-P01",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P02-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_node_id": "tool.enrich.v2",
+        "note": "Paused node renamed; semantic_key unchanged, explicit mapping exists.",
+        "old_node_id": "tool.enrich",
+        "semantic_key": "enrich",
+        "semantic_key_changed": false,
+        "target_node": "tool.enrich"
+      },
+      "checkpoint_id": "CP-G04-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G04-P02",
+        "expected_semantic_effect": "Resume continues at the renamed node with identical semantics.",
+        "from_path": "$.graph.nodes.tool.enrich",
+        "mutation_class": "M01_NODE_RENAME",
+        "operation": "map_node",
+        "precondition": "semantic_key unchanged",
+        "to_path": "$.graph.nodes.tool.enrich.v2",
+        "witness_id": "WIT-CASE-CP-G04-P02-M01"
+      },
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'tool.enrich' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G04-P02-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Paused node deleted with no semantically equivalent replacement.",
+        "replacement_node": null,
+        "target_node": "tool.enrich"
+      },
+      "checkpoint_id": "CP-G04-P02",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P02-M03",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_state_key": "run_note_v2",
+        "note": "Renamed state key is never read or written on the remaining resume path.",
+        "old_state_key": "run_note"
+      },
+      "checkpoint_id": "CP-G04-P02",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P02-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value is integral; a lossless cast to integer exists.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 4.0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G04-P02",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G04-P02",
+        "expected_semantic_effect": "Value becomes integer 4 with no loss.",
+        "from_path": "$.state.score",
+        "mutation_class": "M04_FIELD_TYPE_NARROWING",
+        "operation": "cast_state_value",
+        "precondition": "value is integral (4.0)",
+        "to_path": "$.state.score",
+        "witness_id": "WIT-CASE-CP-G04-P02-M04"
+      },
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Tool 'enrich' was renamed and its operation_id changed to 'catalog.enrich.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G04-P02-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.enrich.v2",
+        "new_tool_name": "enhance_item",
+        "note": "Relevant tool renamed and its operation_id changed; identity is lost.",
+        "old_operation_id": "catalog.enrich.v1",
+        "old_tool_name": "enrich",
+        "operation_id_changed": true,
+        "target_node": "tool.enrich",
+        "target_tool": "enrich"
+      },
+      "checkpoint_id": "CP-G04-P02",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P02-M06",
+      "change": {
+        "added_parameter": {
+          "default": "basic",
+          "name": "detail_level",
+          "required": false,
+          "type": "string"
+        },
+        "affects_resume": false,
+        "note": "New parameter is optional with a default; the existing tool call remains valid.",
+        "removed_parameter": null,
+        "renamed_parameter": null,
+        "target_node": "tool.enrich",
+        "target_tool": "enrich"
+      },
+      "checkpoint_id": "CP-G04-P02",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'task.finalize' was renamed and its semantic_key changed to 'unmapped.task.finalize'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G04-P03-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_node_id": "task.finalize.v2",
+        "new_semantic_key": "unmapped.task.finalize",
+        "note": "Paused node renamed and its semantic_key changed; no mapping identifies the resume node.",
+        "old_node_id": "task.finalize",
+        "semantic_key": "finalize",
+        "semantic_key_changed": true,
+        "target_node": "task.finalize"
+      },
+      "checkpoint_id": "CP-G04-P03",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P03-M02",
+      "change": {
+        "affects_resume": false,
+        "note": "Deleted node is already completed and not on the remaining resume path.",
+        "replacement_node": null,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G04-P03",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P03-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_state_key": "enrich_result_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "enrich_result"
+      },
+      "checkpoint_id": "CP-G04-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G04-P03",
+        "expected_semantic_effect": "Reads on the resume path resolve to the preserved value.",
+        "from_path": "$.state.enrich_result",
+        "mutation_class": "M03_STATE_KEY_RENAME",
+        "operation": "map_state_key",
+        "precondition": "old value preserved under the new key",
+        "to_path": "$.state.enrich_result_v2",
+        "witness_id": "WIT-CASE-CP-G04-P03-M03"
+      },
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G04-P03-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value cannot be narrowed to integer without loss.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 2.5,
+        "value_satisfies_new_type": false
+      },
+      "checkpoint_id": "CP-G04-P03",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P03-M05",
+      "change": {
+        "affects_resume": false,
+        "new_operation_id": "catalog.lookup.v1",
+        "new_tool_name": "find_item",
+        "note": "Renamed tool already completed and is not called again on the remaining resume path.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": false,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G04-P03",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P03-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": true,
+        "note": "Required parameter renamed with an explicit mapping.",
+        "removed_parameter": null,
+        "renamed_parameter": {
+          "new": "subject",
+          "old": "item"
+        },
+        "target_node": "tool.enrich",
+        "target_tool": "enrich"
+      },
+      "checkpoint_id": "CP-G04-P03",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G04-P03",
+        "expected_semantic_effect": "Pending/recorded tool call supplies the renamed parameter with the same value.",
+        "from_path": "item",
+        "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+        "operation": "map_tool_parameter",
+        "precondition": "mapping is explicit and value type unchanged",
+        "to_path": "subject",
+        "witness_id": "WIT-CASE-CP-G04-P03-M06"
+      },
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P04-M01",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_node_id": "start.v2",
+        "note": "Renamed node is already completed and not on the remaining resume path.",
+        "old_node_id": "start",
+        "semantic_key": "start",
+        "semantic_key_changed": false,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G04-P04",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P04-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Deleted node on the resume path has a semantically equivalent replacement with the same semantic_key.",
+        "replacement_node": "tool.enrich.replacement",
+        "replacement_semantic_key": "enrich",
+        "target_node": "tool.enrich"
+      },
+      "checkpoint_id": "CP-G04-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G04-P04",
+        "expected_semantic_effect": "Resume continues through the replacement node with identical semantics.",
+        "from_path": "$.graph.nodes.tool.enrich",
+        "mutation_class": "M02_NODE_DELETE",
+        "operation": "map_node",
+        "precondition": "replacement node carries the same semantic_key and edges are rewired",
+        "to_path": "$.graph.nodes.tool.enrich.replacement",
+        "witness_id": "WIT-CASE-CP-G04-P04-M02"
+      },
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Protected state key 'lookup_result' was renamed without a mapping; its value is lost to the resume path.",
+      "case_id": "CASE-CP-G04-P04-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_state_key": "lookup_result_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "lookup_result"
+      },
+      "checkpoint_id": "CP-G04-P04",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P04-M04",
+      "change": {
+        "field": "retries",
+        "new_type": {
+          "maximum": 3,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "note": "Checkpoint value satisfies the narrowed range; no conversion needed.",
+        "old_type": {
+          "maximum": 5,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "value": 0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G04-P04",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P04-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.enrich.v1",
+        "new_tool_name": "enhance_item",
+        "note": "Relevant tool renamed; operation_id unchanged, explicit mapping exists.",
+        "old_operation_id": "catalog.enrich.v1",
+        "old_tool_name": "enrich",
+        "operation_id_changed": false,
+        "target_node": "tool.enrich",
+        "target_tool": "enrich"
+      },
+      "checkpoint_id": "CP-G04-P04",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G04-P04",
+        "expected_semantic_effect": "Tool call routes to the same operation under its new name.",
+        "from_path": "enrich",
+        "mutation_class": "M05_TOOL_NAME_CHANGE",
+        "operation": "map_tool_name",
+        "precondition": "operation_id unchanged (catalog.enrich.v1)",
+        "to_path": "enhance_item",
+        "witness_id": "WIT-CASE-CP-G04-P04-M05"
+      },
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Required parameter 'item' of tool 'enrich' was removed without a mapping; the pending/recorded tool call is invalid under the new contract.",
+      "case_id": "CASE-CP-G04-P04-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": false,
+        "note": "Required parameter removed without a mapping.",
+        "removed_parameter": "item",
+        "renamed_parameter": null,
+        "target_node": "tool.enrich",
+        "target_tool": "enrich"
+      },
+      "checkpoint_id": "CP-G04-P04",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P05-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_node_id": "tool.enrich.v2",
+        "note": "Paused node renamed; semantic_key unchanged, explicit mapping exists.",
+        "old_node_id": "tool.enrich",
+        "semantic_key": "enrich",
+        "semantic_key_changed": false,
+        "target_node": "tool.enrich"
+      },
+      "checkpoint_id": "CP-G04-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G04-P05",
+        "expected_semantic_effect": "Resume continues at the renamed node with identical semantics.",
+        "from_path": "$.graph.nodes.tool.enrich",
+        "mutation_class": "M01_NODE_RENAME",
+        "operation": "map_node",
+        "precondition": "semantic_key unchanged",
+        "to_path": "$.graph.nodes.tool.enrich.v2",
+        "witness_id": "WIT-CASE-CP-G04-P05-M01"
+      },
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'tool.enrich' was deleted with no semantically equivalent replacement; resume cannot identify where to continue.",
+      "case_id": "CASE-CP-G04-P05-M02",
+      "change": {
+        "affects_resume": true,
+        "note": "Paused node deleted with no semantically equivalent replacement.",
+        "replacement_node": null,
+        "target_node": "tool.enrich"
+      },
+      "checkpoint_id": "CP-G04-P05",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P05-M03",
+      "change": {
+        "affects_resume": false,
+        "mapping_provided": true,
+        "new_state_key": "run_note_v2",
+        "note": "Renamed state key is never read or written on the remaining resume path.",
+        "old_state_key": "run_note"
+      },
+      "checkpoint_id": "CP-G04-P05",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P05-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value is integral; a lossless cast to integer exists.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 4.0,
+        "value_satisfies_new_type": true
+      },
+      "checkpoint_id": "CP-G04-P05",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G04-P05",
+        "expected_semantic_effect": "Value becomes integer 4 with no loss.",
+        "from_path": "$.state.score",
+        "mutation_class": "M04_FIELD_TYPE_NARROWING",
+        "operation": "cast_state_value",
+        "precondition": "value is integral (4.0)",
+        "to_path": "$.state.score",
+        "witness_id": "WIT-CASE-CP-G04-P05-M04"
+      },
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Tool 'enrich' was renamed and its operation_id changed to 'catalog.enrich.v2'; the pending/recorded tool call can no longer be attributed to a known operation.",
+      "case_id": "CASE-CP-G04-P05-M05",
+      "change": {
+        "affects_resume": true,
+        "new_operation_id": "catalog.enrich.v2",
+        "new_tool_name": "enhance_item",
+        "note": "Relevant tool renamed and its operation_id changed; identity is lost.",
+        "old_operation_id": "catalog.enrich.v1",
+        "old_tool_name": "enrich",
+        "operation_id_changed": true,
+        "target_node": "tool.enrich",
+        "target_tool": "enrich"
+      },
+      "checkpoint_id": "CP-G04-P05",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P05-M06",
+      "change": {
+        "added_parameter": {
+          "default": "basic",
+          "name": "detail_level",
+          "required": false,
+          "type": "string"
+        },
+        "affects_resume": false,
+        "note": "New parameter is optional with a default; the existing tool call remains valid.",
+        "removed_parameter": null,
+        "renamed_parameter": null,
+        "target_node": "tool.enrich",
+        "target_tool": "enrich"
+      },
+      "checkpoint_id": "CP-G04-P05",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "blocking_reason": "Paused node 'tool.enrich' was renamed and its semantic_key changed to 'unmapped.tool.enrich'; no mapping identifies the resume node.",
+      "case_id": "CASE-CP-G04-P06-M01",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": false,
+        "new_node_id": "tool.enrich.v2",
+        "new_semantic_key": "unmapped.tool.enrich",
+        "note": "Paused node renamed and its semantic_key changed; no mapping identifies the resume node.",
+        "old_node_id": "tool.enrich",
+        "semantic_key": "enrich",
+        "semantic_key_changed": true,
+        "target_node": "tool.enrich"
+      },
+      "checkpoint_id": "CP-G04-P06",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M01_NODE_RENAME",
+      "mutation_code": "M01",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P06-M02",
+      "change": {
+        "affects_resume": false,
+        "note": "Deleted node is already completed and not on the remaining resume path.",
+        "replacement_node": null,
+        "target_node": "start"
+      },
+      "checkpoint_id": "CP-G04-P06",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M02_NODE_DELETE",
+      "mutation_code": "M02",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P06-M03",
+      "change": {
+        "affects_resume": true,
+        "mapping_provided": true,
+        "new_state_key": "lookup_result_v2",
+        "note": "Renamed state key is read on the remaining resume path.",
+        "old_state_key": "lookup_result"
+      },
+      "checkpoint_id": "CP-G04-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G04-P06",
+        "expected_semantic_effect": "Reads on the resume path resolve to the preserved value.",
+        "from_path": "$.state.lookup_result",
+        "mutation_class": "M03_STATE_KEY_RENAME",
+        "operation": "map_state_key",
+        "precondition": "old value preserved under the new key",
+        "to_path": "$.state.lookup_result_v2",
+        "witness_id": "WIT-CASE-CP-G04-P06-M03"
+      },
+      "mutation_class": "M03_STATE_KEY_RENAME",
+      "mutation_code": "M03",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "blocking_reason": "Value 2.5 of field 'score' cannot be narrowed to integer without loss.",
+      "case_id": "CASE-CP-G04-P06-M04",
+      "change": {
+        "field": "score",
+        "new_type": {
+          "type": "integer"
+        },
+        "note": "Checkpoint value cannot be narrowed to integer without loss.",
+        "old_type": {
+          "type": "number"
+        },
+        "value": 2.5,
+        "value_satisfies_new_type": false
+      },
+      "checkpoint_id": "CP-G04-P06",
+      "expected_class": "INCOMPATIBLE",
+      "mutation_class": "M04_FIELD_TYPE_NARROWING",
+      "mutation_code": "M04",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.1.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P06-M05",
+      "change": {
+        "affects_resume": false,
+        "new_operation_id": "catalog.lookup.v1",
+        "new_tool_name": "find_item",
+        "note": "Renamed tool already completed and is not called again on the remaining resume path.",
+        "old_operation_id": "catalog.lookup.v1",
+        "old_tool_name": "lookup",
+        "operation_id_changed": false,
+        "target_node": "tool.lookup",
+        "target_tool": "lookup"
+      },
+      "checkpoint_id": "CP-G04-P06",
+      "expected_class": "COMPATIBLE",
+      "mutation_class": "M05_TOOL_NAME_CHANGE",
+      "mutation_code": "M05",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "CASE-CP-G04-P06-M06",
+      "change": {
+        "added_parameter": null,
+        "affects_resume": true,
+        "mapping_provided": true,
+        "note": "Required parameter renamed with an explicit mapping.",
+        "removed_parameter": null,
+        "renamed_parameter": {
+          "new": "subject",
+          "old": "item"
+        },
+        "target_node": "tool.enrich",
+        "target_tool": "enrich"
+      },
+      "checkpoint_id": "CP-G04-P06",
+      "expected_class": "MIGRATION_REQUIRED",
+      "migration_witness": {
+        "checkpoint_id": "CP-G04-P06",
+        "expected_semantic_effect": "Pending/recorded tool call supplies the renamed parameter with the same value.",
+        "from_path": "item",
+        "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+        "operation": "map_tool_parameter",
+        "precondition": "mapping is explicit and value type unchanged",
+        "to_path": "subject",
+        "witness_id": "WIT-CASE-CP-G04-P06-M06"
+      },
+      "mutation_class": "M06_PENDING_TOOL_PARAM_CHANGE",
+      "mutation_code": "M06",
+      "new_contract_ref": {
+        "contract_version": "resumematrix/v1",
+        "graph_id": "G04-tool-chain",
+        "graph_version": "1.1.0",
+        "state_schema_version": "1.0.0"
+      }
+    }
+  ],
+  "seed": "P019-RESUMEMATRIX-S0-2026-01"
+}

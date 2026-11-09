@@ -1,0 +1,27 @@
+
+==================================== ERRORS ====================================
+________________ ERROR collecting tests/compare/test_compare.py ________________
+ImportError while importing test module '/home/hatch/workspace/p019-resumematrix/tests/compare/test_compare.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/compare/test_compare.py:17: in <module>
+    from conftest import (
+E   ImportError: cannot import name 'enter' from 'conftest' (/home/hatch/workspace/p019-resumematrix/tests/witness/conftest.py)
+________________ ERROR collecting tests/compare/test_matrix.py _________________
+ImportError while importing test module '/home/hatch/workspace/p019-resumematrix/tests/compare/test_matrix.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/compare/test_matrix.py:22: in <module>
+    from conftest import all_cases, run_pair, run_witnessed
+E   ImportError: cannot import name 'run_witnessed' from 'conftest' (/home/hatch/workspace/p019-resumematrix/tests/witness/conftest.py)
+=========================== short test summary info ============================
+ERROR tests/compare/test_compare.py
+ERROR tests/compare/test_matrix.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 2 errors during collection !!!!!!!!!!!!!!!!!!!!
+2 errors in 0.16s

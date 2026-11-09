@@ -1,0 +1,45 @@
+# T014 — test commands (all run from ~/workspace/p019-resumematrix,
+# Python is .venv/bin/python; bare `python` does not exist; freeze base
+# HEAD c1c8539, working tree clean; 2026-11-08 GMT)
+
+# 1. Release gate (runs pytest + verify-s0 + ui-tests + ui-build + hash-check internally)
+.venv/bin/python -m resumematrix.cli verify-release
+# exit 0; verdict PASS; log TEST_LOGS/verify-release.log
+
+# 2. Full pytest
+.venv/bin/python -m pytest -q
+# exit 0; 380 passed in 46.18s; log TEST_LOGS/pytest.log
+
+# 3. UI build
+cd ui && npm run build
+# exit 0; 37 modules transformed; dist/index.html + assets + data; log TEST_LOGS/npm-build.log
+
+# 4. S0 re-verification
+.venv/bin/python -m resumematrix.cli verify-s0
+# exit 0; PASS (label match 168/168; incompatible 48/48; silent loss 0;
+# wrong node 0; false block 0/72; repeat 100 runs identical=True);
+# log TEST_LOGS/verify-s0.log
+
+# 5. Release checksum check
+sha256sum -c release/SHA256SUMS.txt
+# exit 0; 31 files, all OK; log TEST_LOGS/sha256sum-c.log
+
+# 6. Zip-vs-worktree verification (script in EVIDENCE/freeze.py;
+# re-run captured in TEST_LOGS/zip-verify.log)
+python3 /tmp/t014/freeze.py
+# source.zip: 454 files, 5829059 bytes, sha256=f7eb1977bb0792c221c6c4d726cc5169256339a1311635e1f24952f2d2e54344
+# dist.zip: 7 dist files + RUNNING.md, 100608 bytes, sha256=d7a3a195ad36fc9e9558cd32af6a120ddf834037586dd42496b99017f7279f13
+# unpack source.zip -> manifest 454 rows, 0 mismatches; worktree 0 mismatches
+# unpack dist.zip -> file set equal, 0 content mismatches, RUNNING.md match
+
+# 7. Screenshot / review-copy byte checks (shell, exit 0)
+# sha256sum of 16 copied PNGs == sha256sum of T007/T008 EVIDENCE sources (SCREENSHOT_SHA_MATCH)
+# cmp review/REVIEW_INDEX.md, REVIEW_PACK_01/02.md, INDEPENDENT_REVIEW.md,
+# evidence/review/re-review.md against release/ copies (REVIEW_COPIES_BYTE_IDENTICAL)
+
+# 8. Drive download-back check (see EVIDENCE/drive-archive.json)
+# drive files get source.zip (id 1_HtiFeGY52jn70RidBtliBLjNA7K10Sa) -> SHA-256 match
+# drive files get dist.zip (id 1br92ieEr_8fnZGxKX6zpjBGpUn2z4CHF) -> SHA-256 match
+# other 30 files: Drive size == local bytes, 0 mismatches
+
+# No NOT_RUN items. No test was faked or written without running.

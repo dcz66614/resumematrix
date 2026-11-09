@@ -1,0 +1,81 @@
+{
+  "contract_version": "resumematrix/v1",
+  "contract_versions": {
+    "canonical_hash": "1.0.0",
+    "checkpoint": "1.0.0",
+    "compatibility_enums": "1.0.0",
+    "graph": "1.0.0",
+    "state": "1.0.0",
+    "tool": "1.0.0"
+  },
+  "counts": {
+    "checkpoints": 24,
+    "control_cases": 24,
+    "mutation_cases": 144,
+    "total_cases": 168
+  },
+  "files": [
+    {
+      "bytes": 29948,
+      "path": "fixtures/s0/CHECKPOINT_GOLDENS.json",
+      "sha256": "6b066c7029005696444a96d9f55fec1a2ac2bb428f62bb562ffe0fc63e7ece0e"
+    },
+    {
+      "bytes": 80367,
+      "path": "fixtures/s0/EXPECTED_LABELS.json",
+      "sha256": "35be6b1c091848271c5fd050abd2dca7ded53f68f0efe1519cd67a99b4b06a82"
+    },
+    {
+      "bytes": 149396,
+      "path": "fixtures/s0/MIGRATION_MUTATIONS.json",
+      "sha256": "eec8f73c59f8f6beb082a477add03bd06acda80da34f029d02de361f54515170"
+    }
+  ],
+  "generator_version": "p019-t002-generator/1.0.0",
+  "label_distribution": {
+    "CONTROL": {
+      "COMPATIBLE": 24,
+      "INCOMPATIBLE": 0,
+      "MIGRATION_REQUIRED": 0,
+      "UNVERIFIABLE": 0
+    },
+    "M01_NODE_RENAME": {
+      "COMPATIBLE": 8,
+      "INCOMPATIBLE": 8,
+      "MIGRATION_REQUIRED": 8,
+      "UNVERIFIABLE": 0
+    },
+    "M02_NODE_DELETE": {
+      "COMPATIBLE": 8,
+      "INCOMPATIBLE": 8,
+      "MIGRATION_REQUIRED": 8,
+      "UNVERIFIABLE": 0
+    },
+    "M03_STATE_KEY_RENAME": {
+      "COMPATIBLE": 8,
+      "INCOMPATIBLE": 8,
+      "MIGRATION_REQUIRED": 8,
+      "UNVERIFIABLE": 0
+    },
+    "M04_FIELD_TYPE_NARROWING": {
+      "COMPATIBLE": 8,
+      "INCOMPATIBLE": 8,
+      "MIGRATION_REQUIRED": 8,
+      "UNVERIFIABLE": 0
+    },
+    "M05_TOOL_NAME_CHANGE": {
+      "COMPATIBLE": 8,
+      "INCOMPATIBLE": 8,
+      "MIGRATION_REQUIRED": 8,
+      "UNVERIFIABLE": 0
+    },
+    "M06_PENDING_TOOL_PARAM_CHANGE": {
+      "COMPATIBLE": 8,
+      "INCOMPATIBLE": 8,
+      "MIGRATION_REQUIRED": 8,
+      "UNVERIFIABLE": 0
+    }
+  },
+  "note": "Manifest lists the other fixture files (not itself); hashes are SHA-256 over the exact stored bytes.",
+  "seed": "P019-RESUMEMATRIX-S0-2026-01"
+}

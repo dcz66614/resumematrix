@@ -1,0 +1,8 @@
+== source.zip: manifest vs unpacked vs worktree ==
+manifest rows: 454 mismatches: []
+worktree mismatches: []
+tracked missing from zip: ['release/FILE_MANIFEST.csv', 'release/FIX_NOTES.md', 'release/INDEPENDENT_REVIEW.md', 'release/RELEASE_NOTES.md', 'release/REVIEW_INDEX.md', 'release/REVIEW_PACK_01.md', 'release/REVIEW_PACK_02.md', 'release/REVIEW_PACK_03-RE-REVIEW.md', 'release/RUNNING.md', 'release/SCREENSHOTS/t007-01-compatible-m01.png', 'release/SCREENSHOTS/t007-02-migration-required-m02.png', 'release/SCREENSHOTS/t007-03-incompatible-m03.png', 'release/SCREENSHOTS/t007-04-keyboard-selected-lookup.png', 'release/SCREENSHOTS/t008-01-compatible-m01.png', 'release/SCREENSHOTS/t008-01-matrix-full.png', 'release/SCREENSHOTS/t008-02-filtered-no-compatible.png', 'release/SCREENSHOTS/t008-02-migration-required-m02.png', 'release/SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P01-M01.png', 'release/SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P01-M02.png', 'release/SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P01-M03.png', 'release/SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P01-M06.png', 'release/SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P02-M05.png', 'release/SCREENSHOTS/t008-03-incompatible-m03.png', 'release/SCREENSHOTS/t008-04-evidence-control.png', 'release/SCREENSHOTS/t008-04-keyboard-selected-lookup.png', 'release/SHA256SUMS.txt', 'release/TEST_LOGS/npm-build.log', 'release/TEST_LOGS/pytest.log', 'release/TEST_LOGS/verify-release.log', 'release/TEST_LOGS/verify-s0.log', 'release/dist.zip', 'release/source.zip']
+== dist.zip vs ui/dist ==
+file sets equal: True
+content mismatches: []
+RUNNING.md == release/RUNNING.md: True

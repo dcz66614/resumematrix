@@ -1,0 +1,8 @@
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m pytest -q tests/security
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m pytest -q
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli verify-s0
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli verify-release
+cd ~/workspace/p019-resumematrix/ui && npm run test
+cd ~/workspace/p019-resumematrix/ui && npm run build
+cd ~/workspace/p019-resumematrix && .venv/bin/python tests/regression/offline_scan.py
+cd ~/workspace/p019-resumematrix/ui && npm audit --omit=dev

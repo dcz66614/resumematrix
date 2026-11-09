@@ -1,0 +1,13 @@
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m pytest -q tests/cli tests/report
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m pytest -q
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli verify-s0
+cd ~/workspace/p019-resumematrix/ui && npm run test
+cd ~/workspace/p019-resumematrix/ui && npm run build
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli run-matrix --out evidence/handoffs/T010/EVIDENCE/exports-run1 --run-id evidence-001
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli run-matrix --out evidence/handoffs/T010/EVIDENCE/exports-run2 --run-id evidence-001
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli init-workspace --db /tmp/t010-evidence/repo.sqlite3 --workspace ws-evidence
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli run-matrix --db /tmp/t010-evidence/repo.sqlite3 --workspace ws-evidence --run-id evidence-002 --out /tmp/t010-evidence/exp-db
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli list-runs --db /tmp/t010-evidence/repo.sqlite3
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli export-report --db /tmp/t010-evidence/repo.sqlite3 --run-id evidence-002 --out /tmp/t010-evidence/exp-re1
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli run-matrix --fixtures /tmp/does-not-exist --out /tmp/t010-evidence/bad
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli export-report --db /tmp/t010-evidence/repo.sqlite3 --run-id nope --out /tmp/t010-evidence/bad2

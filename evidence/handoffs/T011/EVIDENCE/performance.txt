@@ -1,0 +1,10 @@
+T011 performance summary (measured 2026-11-08 on this Linux VM, Python 3.12.3, Node v24.22.1)
+168-case matrix, 5 consecutive in-process runs (s): 0.107, 0.169, 0.090, 0.091, 0.120
+  mean 0.115s, min 0.090s, max 0.169s
+100-run repeat, in-process _repeat_hashes: 21.08s total (0.211s/run), all_identical=True
+verify-s0 (CLI, 100 runs): 10s wall
+repeat-s0 --runs 100 (CLI): 15s wall
+Full pytest, 325 tests: 70.75s wall
+verify-release (all gates): 119s wall (pytest 78.9s, verify-s0 14.5s, ui-tests 14.9s, ui-build 10.2s, hash-check 0.0s)
+UI vitest: 13.80s test duration (15s wall); UI build: 3.45s build (12s wall)
+No performance gate exists in the plan; nothing exceeds any stated limit.

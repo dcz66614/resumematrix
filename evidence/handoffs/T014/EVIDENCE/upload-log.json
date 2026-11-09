@@ -1,0 +1,130 @@
+{
+ "FILE_MANIFEST.csv": {
+  "id": "1aV5WL5CoRwpJ4Uo6Sz3JwGClc0GRTRW-",
+  "bytes": 52256
+ },
+ "FIX_NOTES.md": {
+  "id": "1mqyD8u2Bo127Po3rM8iq13sQe0tvcS3G",
+  "bytes": 3444
+ },
+ "INDEPENDENT_REVIEW.md": {
+  "id": "1hhl7kVcdFi7_R2gGox7KwVSizksAqq2H",
+  "bytes": 20178
+ },
+ "RELEASE_NOTES.md": {
+  "id": "1d75eJIp2CEsXNAt8MIIssil9StZcU_Oj",
+  "bytes": 7474
+ },
+ "REVIEW_INDEX.md": {
+  "id": "1BEPiHH52LPYObWukK8vf6ajMn675Khsh",
+  "bytes": 5651
+ },
+ "REVIEW_PACK_01.md": {
+  "id": "1n68T9PRwf7wqLA2Ix6IM4FGBeF5iWMbf",
+  "bytes": 13058
+ },
+ "REVIEW_PACK_02.md": {
+  "id": "1gu72gEjbGr0ZtRagjr9PhrCrOpTleuDz",
+  "bytes": 19599
+ },
+ "REVIEW_PACK_03-RE-REVIEW.md": {
+  "id": "1RMzyDKIyBZw7Qv_XmuRwULK8Y5dp6ZEa",
+  "bytes": 17274
+ },
+ "RUNNING.md": {
+  "id": "10mL--eIpuBjmODq_qmltkCd3BVSZrczl",
+  "bytes": 749
+ },
+ "SCREENSHOTS/t007-01-compatible-m01.png": {
+  "id": "1oGchAJOUgOFh2fOpor3Tsrt8_NY698Ph",
+  "bytes": 216442
+ },
+ "SCREENSHOTS/t007-02-migration-required-m02.png": {
+  "id": "1lcWb_JccirfftgCjMuW_40s2evCn9Tzb",
+  "bytes": 223297
+ },
+ "SCREENSHOTS/t007-03-incompatible-m03.png": {
+  "id": "1VxM6pTUVl1sqy8Hr_3q6hhiDVlvlaCjA",
+  "bytes": 252200
+ },
+ "SCREENSHOTS/t007-04-keyboard-selected-lookup.png": {
+  "id": "1jDNqg_nE_GHYqxSZUfCB96mmVF1lwa-D",
+  "bytes": 230130
+ },
+ "SCREENSHOTS/t008-01-compatible-m01.png": {
+  "id": "1fzxqmdtlanmHEnFTD2tiCfeRZVzAZNWf",
+  "bytes": 223558
+ },
+ "SCREENSHOTS/t008-01-matrix-full.png": {
+  "id": "1EEPqjjeze8WZ3vrYXJ8S2yzJinOh2iN5",
+  "bytes": 386112
+ },
+ "SCREENSHOTS/t008-02-filtered-no-compatible.png": {
+  "id": "1SaJfHqNbolgxZQHi1XNl6hh9rwqFfes9",
+  "bytes": 377010
+ },
+ "SCREENSHOTS/t008-02-migration-required-m02.png": {
+  "id": "187V6Kyo0sYExx3SOyXyIgEtxN4Kv_3VQ",
+  "bytes": 230439
+ },
+ "SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P01-M01.png": {
+  "id": "1_QODXDY33qVtwf0FPss7Yc0_nNEiR8QK",
+  "bytes": 509848
+ },
+ "SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P01-M02.png": {
+  "id": "1KD79Wn2LsGMRZ7ag25RRg9sFERlPNQt6",
+  "bytes": 555646
+ },
+ "SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P01-M03.png": {
+  "id": "1jAm8MFbaW0__4GhUP9V0n76AuRkujKkA",
+  "bytes": 524852
+ },
+ "SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P01-M06.png": {
+  "id": "1QPUOJOj40gWbQoskfr6vhN6sKByJc_4l",
+  "bytes": 525524
+ },
+ "SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P02-M05.png": {
+  "id": "1tMO8rG_PWm8Qj9oMyNw_EU7Lyjiy5cPJ",
+  "bytes": 534782
+ },
+ "SCREENSHOTS/t008-03-incompatible-m03.png": {
+  "id": "1tcW_gh3NXPL1rQlVFdM-jFxg_pLZcDEb",
+  "bytes": 259271
+ },
+ "SCREENSHOTS/t008-04-evidence-control.png": {
+  "id": "1CfVgGnHpTlTXRvU03LWWOUTI_fW_hNOd",
+  "bytes": 494489
+ },
+ "SCREENSHOTS/t008-04-keyboard-selected-lookup.png": {
+  "id": "1V7NHArNqQAtnndkmeahJTkcTxKYEk2k5",
+  "bytes": 236993
+ },
+ "SHA256SUMS.txt": {
+  "id": "1tOTL0QznPVlk_TStbxmjxetK0xZsh3LM",
+  "bytes": 3128
+ },
+ "TEST_LOGS/npm-build.log": {
+  "id": "1QF0ZKyARbLXnnj7gJ5RX-vaYd0qylPPC",
+  "bytes": 383
+ },
+ "TEST_LOGS/pytest.log": {
+  "id": "1XtawBS6O0LWyxqaugBXrzAC3GpBhEaQh",
+  "bytes": 501
+ },
+ "TEST_LOGS/verify-release.log": {
+  "id": "14EmHAjEyf1ADELu7SZyJdPhqg9A9dYE4",
+  "bytes": 364
+ },
+ "TEST_LOGS/verify-s0.log": {
+  "id": "1rMs3ornGC1qjkKlh73bE7NTO8YzdQ1fd",
+  "bytes": 137
+ },
+ "dist.zip": {
+  "id": "1br92ieEr_8fnZGxKX6zpjBGpUn2z4CHF",
+  "bytes": 100608
+ },
+ "source.zip": {
+  "id": "1_HtiFeGY52jn70RidBtliBLjNA7K10Sa",
+  "bytes": 5829059
+ }
+}

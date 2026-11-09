@@ -1,0 +1,8 @@
+README.md  5193
+SBOM.json  85189
+THIRD_PARTY_NOTICES.md  11807
+docs/DEPENDENCIES.md  4759
+docs/PRIVACY.md  4969
+docs/SECURITY.md  9041
+tests/security/conftest.py  1628
+tests/security/test_security.py  11584

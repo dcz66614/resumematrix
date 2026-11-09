@@ -1,0 +1,23 @@
+# T013 实际运行的测试命令（全部由审查员本人实际运行）
+
+工作目录：~/workspace/p019-resumematrix（除注明外）
+
+| 命令 | 结果 | 退出码 |
+|---|---|---|
+| `.venv/bin/python -m pytest -q` | 358 passed（53.96s） | 0 |
+| `.venv/bin/python -m pytest -q tests/regression` | 41 passed | 0 |
+| `.venv/bin/python -m pytest -q tests/security` | 33 passed | 0 |
+| `.venv/bin/python -m pytest -q tests/security tests/regression` | 74 passed | 0 |
+| `.venv/bin/python -m pytest -q tests/regression tests/security` | 4 errors during collection（P1-03） | 2 |
+| `.venv/bin/python -m resumematrix.cli verify-s0` | PASS（168/168；48/48；0；0；0/72；100 次 identical） | 0 |
+| `.venv/bin/python -m resumematrix.cli verify-release` | PASS（pytest / verify-s0 / ui-tests / ui-build / hash-check） | 0 |
+| `npm run test`（cwd `ui/`） | 55 passed | 0 |
+| `npm audit --omit=dev`（cwd `ui/`） | 审计端点 403 拦截，NOT_TESTED | 1 |
+| `.venv/bin/python -m resumematrix.cli run-matrix --run-id t013-probe --db /tmp/t013db/repo.sqlite --workspace ws1 --create-workspace --out /tmp/t013db/out --format both` | PASS（168 例；72/48/48/0；match 168/168；determinism 2 runs identical） | 0 |
+| `.venv/bin/python -m resumematrix.cli export-report --db /tmp/t013db/repo.sqlite --run-id t013-probe --out /tmp/t013db/export --format json` | OK（oracle_comparison 为 null，见 P2-09） | 0 |
+| `.venv/bin/python /tmp/t013_probes.py` | P-A–P-H 探针（见 EVIDENCE/probe-p-a-to-p-h.log） | 0 |
+| `.venv/bin/python /tmp/t013_probes2.py` | Q1/Q2 探针（见 EVIDENCE/probe-q1-q2.log） | 0 |
+| `.venv/bin/python -m resumematrix.cli verify-review-pack` | PASS（审查员实现后运行） | 0 |
+| `.venv/bin/python -m resumematrix.cli --help` | 确认冻结候选中无 verify-review-pack 子命令 | 0 |
+
+日志见 `TEST_LOGS/`，探针与专项检查输出见 `EVIDENCE/`。

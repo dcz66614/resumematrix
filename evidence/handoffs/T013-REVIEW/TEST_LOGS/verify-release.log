@@ -1,0 +1,11 @@
+verify-release: release gate summary
+
+| Step | Result | Time | Detail |
+|---|---|---|---|
+| pytest | PASS | 47.2s | exit 0 |
+| verify-s0 | PASS | 9.4s | exit 0 |
+| ui-tests | PASS | 11.5s | exit 0 |
+| ui-build | PASS | 8.0s | exit 0 |
+| hash-check | PASS | 0.0s | three canonical hashes match the frozen S0 hashes; verdict PASS; 168/168 labels |
+
+## Verdict: PASS

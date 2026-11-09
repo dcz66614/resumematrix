@@ -1,0 +1,263 @@
+{
+  "project": "P019 ResumeMatrix",
+  "task": "T014 freeze + Drive archive",
+  "freeze_commit": "aad5d4f",
+  "freeze_base_commit": "c1c8539",
+  "drive_project_folder": {
+    "name": "P019-resumematrix",
+    "id": "1QFMdm_C_Ou0qtk6SozZVBst44Kx54ecL"
+  },
+  "drive_parent_folder": {
+    "name": "agent project auto",
+    "id": "12ZG_zyoC1bU5-kWLBAHETp4fR2GwduWb"
+  },
+  "drive_release_folder": {
+    "name": "01_release",
+    "id": "10z1wVRyY8-4ISgAihrJxWa8BDAni1aC5"
+  },
+  "drive_subfolders": {
+    "TEST_LOGS": "1FTC1RKq09VGyx7RlCT2pvXJSJvvWYNSX",
+    "SCREENSHOTS": "166VtNSjAdzCxbPqcMrmuOGlJ01KRB0Gy"
+  },
+  "pre_existing_not_touched": [
+    "00_spec (id 1QqLB0LMMcFj-T8MwMV6N63p3XkAX0OiN)",
+    "P019_FULL_REPLY.md (id 194tyak6ti-BiQI3sxEA1QcULfhkM-8Nu)"
+  ],
+  "frozen_hashes": {
+    "source.zip": "f7eb1977bb0792c221c6c4d726cc5169256339a1311635e1f24952f2d2e54344",
+    "dist.zip": "d7a3a195ad36fc9e9558cd32af6a120ddf834037586dd42496b99017f7279f13"
+  },
+  "download_back_check": {
+    "source.zip": "SHA-256 match (downloaded 2026-11-08, /tmp/t014/dl-source.zip)",
+    "dist.zip": "SHA-256 match (downloaded 2026-11-08, /tmp/t014/dl-dist.zip)",
+    "other_30_files": "Drive size == local bytes for all 30"
+  },
+  "files": [
+    {
+      "release_path": "FILE_MANIFEST.csv",
+      "drive_file_id": "1aV5WL5CoRwpJ4Uo6Sz3JwGClc0GRTRW-",
+      "bytes": 52256,
+      "sha256": "5387dc21be08dd57e0282c8b1c2da838af42a0c17733027b78742ee867cdf95c",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "FIX_NOTES.md",
+      "drive_file_id": "1mqyD8u2Bo127Po3rM8iq13sQe0tvcS3G",
+      "bytes": 3444,
+      "sha256": "65837a7b8efb9d883b3cab32921e1d87a63b1267f29e951cf0492413d8ac1c6c",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "INDEPENDENT_REVIEW.md",
+      "drive_file_id": "1hhl7kVcdFi7_R2gGox7KwVSizksAqq2H",
+      "bytes": 20178,
+      "sha256": "3693fd63b3e10795b3e689ee240f2ff1f55b911a5a399d38b9a34f317015342f",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "RELEASE_NOTES.md",
+      "drive_file_id": "1d75eJIp2CEsXNAt8MIIssil9StZcU_Oj",
+      "bytes": 7474,
+      "sha256": "584e0c604a9334e7240418650e4598ad5dba028cc43210f990bfb4ddb3779687",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "REVIEW_INDEX.md",
+      "drive_file_id": "1BEPiHH52LPYObWukK8vf6ajMn675Khsh",
+      "bytes": 5651,
+      "sha256": "dcc3477b4fa1e59a348f1fc908042fb4719f4aea9eb16d984ced4318ebc2b3d8",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "REVIEW_PACK_01.md",
+      "drive_file_id": "1n68T9PRwf7wqLA2Ix6IM4FGBeF5iWMbf",
+      "bytes": 13058,
+      "sha256": "3cd6f09edd08f30a8ebbc261c177d9453bddd9cca5d9229df478e767bf03df89",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "REVIEW_PACK_02.md",
+      "drive_file_id": "1gu72gEjbGr0ZtRagjr9PhrCrOpTleuDz",
+      "bytes": 19599,
+      "sha256": "1115e3f8a19cf39d1c6d047fedea0e8702ee6432e3becf15425755a94af20321",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "REVIEW_PACK_03-RE-REVIEW.md",
+      "drive_file_id": "1RMzyDKIyBZw7Qv_XmuRwULK8Y5dp6ZEa",
+      "bytes": 17274,
+      "sha256": "781e851b7fdad7a25c1882e8a5c948ce30f47ed0f69674e44c2266a3afc15024",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "RUNNING.md",
+      "drive_file_id": "10mL--eIpuBjmODq_qmltkCd3BVSZrczl",
+      "bytes": 749,
+      "sha256": "fde92fcf137966d51559391e13c3c7ea0aea1d11818271b7beadf7ba366d12ba",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t007-01-compatible-m01.png",
+      "drive_file_id": "1oGchAJOUgOFh2fOpor3Tsrt8_NY698Ph",
+      "bytes": 216442,
+      "sha256": "ad1e6928923597070d3ba3ad61e7687490dcf639a1983d83ea9dd3abb470fea1",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t007-02-migration-required-m02.png",
+      "drive_file_id": "1lcWb_JccirfftgCjMuW_40s2evCn9Tzb",
+      "bytes": 223297,
+      "sha256": "3807690418aac99011d8eba0db0a18b9059cb4c3d632414671c945276a6cfcf3",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t007-03-incompatible-m03.png",
+      "drive_file_id": "1VxM6pTUVl1sqy8Hr_3q6hhiDVlvlaCjA",
+      "bytes": 252200,
+      "sha256": "969594bb3bd34ac5eac850a6ea816e68f728ba1d180521c319c36920c2d54661",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t007-04-keyboard-selected-lookup.png",
+      "drive_file_id": "1jDNqg_nE_GHYqxSZUfCB96mmVF1lwa-D",
+      "bytes": 230130,
+      "sha256": "f2bc0f6d83bdd02a6e4b7bf1cf12282b160e14c3e82d5a4507ec402c01c6eb4c",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t008-01-compatible-m01.png",
+      "drive_file_id": "1fzxqmdtlanmHEnFTD2tiCfeRZVzAZNWf",
+      "bytes": 223558,
+      "sha256": "305bb3255241e02d44f46ca35364bdc36fb9ddabc105817b51aad5096d7ae261",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t008-01-matrix-full.png",
+      "drive_file_id": "1EEPqjjeze8WZ3vrYXJ8S2yzJinOh2iN5",
+      "bytes": 386112,
+      "sha256": "b29bf0f1e14241de75199104079e580c1837833fb4615584135731b3f9ca687b",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t008-02-filtered-no-compatible.png",
+      "drive_file_id": "1SaJfHqNbolgxZQHi1XNl6hh9rwqFfes9",
+      "bytes": 377010,
+      "sha256": "5f3b81ed57618cd600f217e8800a7a8202e63a52fb83ec316303ae2e1bcc2e4c",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t008-02-migration-required-m02.png",
+      "drive_file_id": "187V6Kyo0sYExx3SOyXyIgEtxN4Kv_3VQ",
+      "bytes": 230439,
+      "sha256": "5183d858068eb1200024bc5a8be5deb464d07643c3b76a63828f5b2dd7696b7d",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P01-M01.png",
+      "drive_file_id": "1_QODXDY33qVtwf0FPss7Yc0_nNEiR8QK",
+      "bytes": 509848,
+      "sha256": "663d9aee6ed6ebc1ffe1e1692b86b5f55cf3261922739d6a192768ac2d3a26b4",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P01-M02.png",
+      "drive_file_id": "1KD79Wn2LsGMRZ7ag25RRg9sFERlPNQt6",
+      "bytes": 555646,
+      "sha256": "12f9cf02c6793129c46d0065e9a2960c89169598486938744c4a33f581c55643",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P01-M03.png",
+      "drive_file_id": "1jAm8MFbaW0__4GhUP9V0n76AuRkujKkA",
+      "bytes": 524852,
+      "sha256": "8cc9290a39ab0bbdcd938f442983e3db5bb73a4f865da9fce04380ddc538dd41",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P01-M06.png",
+      "drive_file_id": "1QPUOJOj40gWbQoskfr6vhN6sKByJc_4l",
+      "bytes": 525524,
+      "sha256": "385a887c77659528c773f3b3b7ebadc8029aa1c43fdc5b1d305622d8183e3704",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t008-03-evidence-CASE-CP-G01-P02-M05.png",
+      "drive_file_id": "1tMO8rG_PWm8Qj9oMyNw_EU7Lyjiy5cPJ",
+      "bytes": 534782,
+      "sha256": "732f4425a5f25140b6eca890f72acde4be59854b5d1aaf82f494cdcce27815c2",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t008-03-incompatible-m03.png",
+      "drive_file_id": "1tcW_gh3NXPL1rQlVFdM-jFxg_pLZcDEb",
+      "bytes": 259271,
+      "sha256": "7a0587290f6bdff0acb65656fb771d639d817eea06f29f2041dd5d0edb454458",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t008-04-evidence-control.png",
+      "drive_file_id": "1CfVgGnHpTlTXRvU03LWWOUTI_fW_hNOd",
+      "bytes": 494489,
+      "sha256": "30294e75c9fbdfe5b7aa2d27c1910ccae655e8609ce3937699596c6d2e1018d6",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SCREENSHOTS/t008-04-keyboard-selected-lookup.png",
+      "drive_file_id": "1V7NHArNqQAtnndkmeahJTkcTxKYEk2k5",
+      "bytes": 236993,
+      "sha256": "79e1d4def1579bcd5f6611bb407ffaa2d683543142605754a296d9e0851f39a8",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "SHA256SUMS.txt",
+      "drive_file_id": "1tOTL0QznPVlk_TStbxmjxetK0xZsh3LM",
+      "bytes": 3128,
+      "sha256": "13dd86e393fd7d76ca7c20fda33ddbd8319e926711ae5b8e9cc260d3911e2676",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "TEST_LOGS/npm-build.log",
+      "drive_file_id": "1QF0ZKyARbLXnnj7gJ5RX-vaYd0qylPPC",
+      "bytes": 383,
+      "sha256": "1eed8ada6466ea835ea14f5976d3b0640b13a6886900d68997488c5cc9ab6577",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "TEST_LOGS/pytest.log",
+      "drive_file_id": "1XtawBS6O0LWyxqaugBXrzAC3GpBhEaQh",
+      "bytes": 501,
+      "sha256": "abe8a5d6c04fe027c8f23d0716195ebf3459f903914bf8d2b9ae388e1a70fa9a",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "TEST_LOGS/verify-release.log",
+      "drive_file_id": "14EmHAjEyf1ADELu7SZyJdPhqg9A9dYE4",
+      "bytes": 364,
+      "sha256": "97fb5db67a3e40373ee0d4b647d8fbd136c5412e00b41f7161d0c395e14c26ea",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "TEST_LOGS/verify-s0.log",
+      "drive_file_id": "1rMs3ornGC1qjkKlh73bE7NTO8YzdQ1fd",
+      "bytes": 137,
+      "sha256": "4a0494054d3813c4b0dca5aeb846e506b67977f7901c53fa19f2ed6017684de9",
+      "drive_verified": "size_match"
+    },
+    {
+      "release_path": "dist.zip",
+      "drive_file_id": "1br92ieEr_8fnZGxKX6zpjBGpUn2z4CHF",
+      "bytes": 100608,
+      "sha256": "d7a3a195ad36fc9e9558cd32af6a120ddf834037586dd42496b99017f7279f13",
+      "drive_verified": "download_sha256_match"
+    },
+    {
+      "release_path": "source.zip",
+      "drive_file_id": "1_HtiFeGY52jn70RidBtliBLjNA7K10Sa",
+      "bytes": 5829059,
+      "sha256": "f7eb1977bb0792c221c6c4d726cc5169256339a1311635e1f24952f2d2e54344",
+      "drive_verified": "download_sha256_match"
+    }
+  ],
+  "total_files": 32,
+  "archive_status": "COMPLETE"
+}

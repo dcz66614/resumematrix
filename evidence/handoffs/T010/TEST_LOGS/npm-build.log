@@ -1,0 +1,13 @@
+
+> resumematrix-ui@0.1.0 build
+> tsc -b && vite build
+
+vite v6.4.5 building for production...
+transforming...
+✓ 37 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.42 kB │ gzip:  0.30 kB
+dist/assets/index-CLNmwqqP.css    1.47 kB │ gzip:  0.68 kB
+dist/assets/index-DN653ht0.js   253.06 kB │ gzip: 78.20 kB
+✓ built in 2.78s

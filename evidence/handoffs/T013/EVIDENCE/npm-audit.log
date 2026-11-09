@@ -1,0 +1,9 @@
+npm warn audit 403 Forbidden - POST https://registry.npmjs.org/-/npm/v1/security/audits/quick - policy_denied
+{
+  detail: 'POST /-/npm/v1/security/audits/quick not permitted by policy',
+  error: 'policy_denied',
+  policy: 'zz_managed_internal_spaces_package_registries',
+  rule: 'POST /-/npm/v1/security/audits/quick'
+}
+npm error audit endpoint returned an error
+npm error A complete log of this run can be found in: /home/hatch/.npm/_logs/2026-11-08T03_59_31_301Z-debug-0.log

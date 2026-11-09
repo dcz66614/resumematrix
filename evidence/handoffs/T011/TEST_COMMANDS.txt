@@ -1,0 +1,11 @@
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m pytest -q
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m pytest -q tests/regression/
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli verify-release
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli verify-s0
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli repeat-s0 --runs 100
+cd ~/workspace/p019-resumematrix/ui && npm run test
+cd ~/workspace/p019-resumematrix/ui && npm run build
+cd ~/workspace/p019-resumematrix && .venv/bin/python tests/regression/offline_scan.py
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli run-matrix --run-id t011-determinism --out /tmp/t011/exp1
+cd ~/workspace/p019-resumematrix && .venv/bin/python -m resumematrix.cli run-matrix --run-id t011-determinism --out /tmp/t011/exp2
+diff -r /tmp/t011/exp1 /tmp/t011/exp2

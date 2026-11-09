@@ -1,0 +1,14 @@
+artifacts/verification/DETERMINISM_REPORT.md  4239
+artifacts/verification/OFFLINE_SCAN.md  2160
+artifacts/verification/REGRESSION_REPORT.md  7652
+src/resumematrix/cli/__init__.py  61024
+src/resumematrix/cli/verify_release.py  8066
+tests/regression/conftest.py  3507
+tests/regression/offline_scan.py  7501
+tests/regression/test_boundaries.py  6429
+tests/regression/test_offline.py  1279
+tests/regression/test_regression_determinism.py  4232
+tests/regression/test_regression_matrix.py  6854
+tests/regression/test_state_protection.py  5996
+tests/regression/test_unknown_constructs.py  8875
+tests/regression/test_verify_release.py  3366

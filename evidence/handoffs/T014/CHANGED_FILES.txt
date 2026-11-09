@@ -1,0 +1,16 @@
+evidence/handoffs/T014/CHANGED_FILES.txt  779
+evidence/handoffs/T014/COMMIT.txt  8
+evidence/handoffs/T014/EVIDENCE/drive-archive.json  10060
+evidence/handoffs/T014/EVIDENCE/freeze.py  2767
+evidence/handoffs/T014/EVIDENCE/upload-log.json  3346
+evidence/handoffs/T014/KNOWN_LIMITATIONS.md  3389
+evidence/handoffs/T014/ROLLBACK.md  1284
+evidence/handoffs/T014/SUMMARY.md  4674
+evidence/handoffs/T014/TASK_ID.txt  5
+evidence/handoffs/T014/TEST_COMMANDS.txt  2203
+evidence/handoffs/T014/TEST_LOGS/npm-build.log  383
+evidence/handoffs/T014/TEST_LOGS/pytest.log  501
+evidence/handoffs/T014/TEST_LOGS/sha256sum-c.log  1213
+evidence/handoffs/T014/TEST_LOGS/verify-release.log  364
+evidence/handoffs/T014/TEST_LOGS/verify-s0.log  137
+evidence/handoffs/T014/TEST_LOGS/zip-verify.log  1633

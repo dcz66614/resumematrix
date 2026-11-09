@@ -1,0 +1,1226 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP-G01-P01",
+      "completed_path": [
+        "start"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G01-linear",
+      "graph_version": "1.0.0",
+      "paused_at": "BEFORE_NODE",
+      "paused_node_id": "prepare",
+      "pending_action": {
+        "kind": "none"
+      },
+      "run_id": "SYNTH-RUN-001",
+      "state": {
+        "request_id": "REQ-G01-P01",
+        "retries": 0,
+        "run_note": "synthetic-note-01",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G01-P02",
+      "completed_path": [
+        "start",
+        "prepare"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G01-linear",
+      "graph_version": "1.0.0",
+      "paused_at": "AFTER_NODE",
+      "paused_node_id": "prepare",
+      "pending_action": {
+        "kind": "none"
+      },
+      "run_id": "SYNTH-RUN-002",
+      "state": {
+        "lookup_key": "synthetic-item-02",
+        "request_id": "REQ-G01-P02",
+        "retries": 1,
+        "run_note": "synthetic-note-02",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G01-P03",
+      "completed_path": [
+        "start",
+        "prepare",
+        "tool.lookup"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G01-linear",
+      "graph_version": "1.0.0",
+      "paused_at": "WAITING_APPROVAL",
+      "paused_node_id": "task.finalize",
+      "pending_action": {
+        "approval_key": "approved",
+        "kind": "approval"
+      },
+      "run_id": "SYNTH-RUN-003",
+      "state": {
+        "approved": true,
+        "lookup_key": "synthetic-item-03",
+        "lookup_result": {
+          "item": "synthetic-item-03"
+        },
+        "request_id": "REQ-G01-P03",
+        "retries": 1,
+        "run_note": "synthetic-note-03",
+        "score": 2.5
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G01-P04",
+      "completed_path": [
+        "start",
+        "prepare"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G01-linear",
+      "graph_version": "1.0.0",
+      "paused_at": "WAITING_TOOL_RESULT",
+      "paused_node_id": "tool.lookup",
+      "pending_action": {
+        "kind": "tool_result",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-04"
+        },
+        "tool_name": "lookup"
+      },
+      "run_id": "SYNTH-RUN-004",
+      "state": {
+        "lookup_key": "synthetic-item-04",
+        "request_id": "REQ-G01-P04",
+        "retries": 0,
+        "run_note": "synthetic-note-04",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G01-P05",
+      "completed_path": [
+        "start",
+        "prepare"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G01-linear",
+      "graph_version": "1.0.0",
+      "paused_at": "BEFORE_TOOL_DISPATCH",
+      "paused_node_id": "tool.lookup",
+      "pending_action": {
+        "kind": "tool_dispatch",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-05"
+        },
+        "tool_name": "lookup"
+      },
+      "run_id": "SYNTH-RUN-005",
+      "state": {
+        "lookup_key": "synthetic-item-05",
+        "request_id": "REQ-G01-P05",
+        "retries": 1,
+        "run_note": "synthetic-note-05",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G01-P06",
+      "completed_path": [
+        "start",
+        "prepare",
+        "tool.lookup"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G01-linear",
+      "graph_version": "1.0.0",
+      "paused_at": "AFTER_TOOL_RESULT",
+      "paused_node_id": "tool.lookup",
+      "pending_action": {
+        "kind": "none"
+      },
+      "run_id": "SYNTH-RUN-006",
+      "state": {
+        "lookup_key": "synthetic-item-06",
+        "lookup_result": {
+          "item": "synthetic-item-06"
+        },
+        "request_id": "REQ-G01-P06",
+        "retries": 1,
+        "run_note": "synthetic-note-06",
+        "score": 2.5
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G02-P01",
+      "completed_path": [
+        "start",
+        "prepare"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G02-conditional",
+      "graph_version": "1.0.0",
+      "paused_at": "BEFORE_NODE",
+      "paused_node_id": "check.approved",
+      "pending_action": {
+        "kind": "none"
+      },
+      "run_id": "SYNTH-RUN-007",
+      "state": {
+        "approved": true,
+        "lookup_key": "synthetic-item-07",
+        "request_id": "REQ-G02-P01",
+        "retries": 0,
+        "run_note": "synthetic-note-07",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G02-P02",
+      "completed_path": [
+        "start",
+        "prepare",
+        "check.approved"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G02-conditional",
+      "graph_version": "1.0.0",
+      "paused_at": "AFTER_NODE",
+      "paused_node_id": "check.approved",
+      "pending_action": {
+        "kind": "none"
+      },
+      "run_id": "SYNTH-RUN-008",
+      "state": {
+        "approved": true,
+        "lookup_key": "synthetic-item-08",
+        "request_id": "REQ-G02-P02",
+        "retries": 1,
+        "run_note": "synthetic-note-08",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G02-P03",
+      "completed_path": [
+        "start",
+        "prepare"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G02-conditional",
+      "graph_version": "1.0.0",
+      "paused_at": "WAITING_APPROVAL",
+      "paused_node_id": "check.approved",
+      "pending_action": {
+        "approval_key": "approved",
+        "kind": "approval"
+      },
+      "run_id": "SYNTH-RUN-009",
+      "state": {
+        "approved": true,
+        "lookup_key": "synthetic-item-09",
+        "request_id": "REQ-G02-P03",
+        "retries": 1,
+        "run_note": "synthetic-note-09",
+        "score": 2.5
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G02-P04",
+      "completed_path": [
+        "start",
+        "prepare",
+        "check.approved",
+        "task.go"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G02-conditional",
+      "graph_version": "1.0.0",
+      "paused_at": "WAITING_TOOL_RESULT",
+      "paused_node_id": "tool.lookup",
+      "pending_action": {
+        "kind": "tool_result",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-10"
+        },
+        "tool_name": "lookup"
+      },
+      "run_id": "SYNTH-RUN-010",
+      "state": {
+        "approved": true,
+        "lookup_key": "synthetic-item-10",
+        "request_id": "REQ-G02-P04",
+        "retries": 0,
+        "run_note": "synthetic-note-10",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G02-P05",
+      "completed_path": [
+        "start",
+        "prepare",
+        "check.approved",
+        "task.go"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G02-conditional",
+      "graph_version": "1.0.0",
+      "paused_at": "BEFORE_TOOL_DISPATCH",
+      "paused_node_id": "tool.lookup",
+      "pending_action": {
+        "kind": "tool_dispatch",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-11"
+        },
+        "tool_name": "lookup"
+      },
+      "run_id": "SYNTH-RUN-011",
+      "state": {
+        "approved": true,
+        "lookup_key": "synthetic-item-11",
+        "request_id": "REQ-G02-P05",
+        "retries": 1,
+        "run_note": "synthetic-note-11",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G02-P06",
+      "completed_path": [
+        "start",
+        "prepare",
+        "check.approved",
+        "task.go",
+        "tool.lookup"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G02-conditional",
+      "graph_version": "1.0.0",
+      "paused_at": "AFTER_TOOL_RESULT",
+      "paused_node_id": "tool.lookup",
+      "pending_action": {
+        "kind": "none"
+      },
+      "run_id": "SYNTH-RUN-012",
+      "state": {
+        "approved": true,
+        "lookup_key": "synthetic-item-12",
+        "lookup_result": {
+          "item": "synthetic-item-12"
+        },
+        "request_id": "REQ-G02-P06",
+        "retries": 1,
+        "run_note": "synthetic-note-12",
+        "score": 2.5
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G03-P01",
+      "completed_path": [
+        "start",
+        "prepare"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G03-approval",
+      "graph_version": "1.0.0",
+      "paused_at": "BEFORE_NODE",
+      "paused_node_id": "approval.review",
+      "pending_action": {
+        "kind": "none"
+      },
+      "run_id": "SYNTH-RUN-013",
+      "state": {
+        "lookup_key": "synthetic-item-13",
+        "request_id": "REQ-G03-P01",
+        "retries": 0,
+        "run_note": "synthetic-note-13",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G03-P02",
+      "completed_path": [
+        "start",
+        "prepare",
+        "approval.review"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G03-approval",
+      "graph_version": "1.0.0",
+      "paused_at": "AFTER_NODE",
+      "paused_node_id": "approval.review",
+      "pending_action": {
+        "kind": "none"
+      },
+      "run_id": "SYNTH-RUN-014",
+      "state": {
+        "approved": true,
+        "lookup_key": "synthetic-item-14",
+        "request_id": "REQ-G03-P02",
+        "retries": 1,
+        "run_note": "synthetic-note-14",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G03-P03",
+      "completed_path": [
+        "start",
+        "prepare"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G03-approval",
+      "graph_version": "1.0.0",
+      "paused_at": "WAITING_APPROVAL",
+      "paused_node_id": "approval.review",
+      "pending_action": {
+        "approval_key": "approved",
+        "kind": "approval"
+      },
+      "run_id": "SYNTH-RUN-015",
+      "state": {
+        "approved": true,
+        "lookup_key": "synthetic-item-15",
+        "request_id": "REQ-G03-P03",
+        "retries": 1,
+        "run_note": "synthetic-note-15",
+        "score": 2.5
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G03-P04",
+      "completed_path": [
+        "start",
+        "prepare",
+        "approval.review"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G03-approval",
+      "graph_version": "1.0.0",
+      "paused_at": "WAITING_TOOL_RESULT",
+      "paused_node_id": "tool.lookup",
+      "pending_action": {
+        "kind": "tool_result",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-16"
+        },
+        "tool_name": "lookup"
+      },
+      "run_id": "SYNTH-RUN-016",
+      "state": {
+        "approved": true,
+        "lookup_key": "synthetic-item-16",
+        "request_id": "REQ-G03-P04",
+        "retries": 0,
+        "run_note": "synthetic-note-16",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G03-P05",
+      "completed_path": [
+        "start",
+        "prepare",
+        "approval.review"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G03-approval",
+      "graph_version": "1.0.0",
+      "paused_at": "BEFORE_TOOL_DISPATCH",
+      "paused_node_id": "tool.lookup",
+      "pending_action": {
+        "kind": "tool_dispatch",
+        "operation_id": "catalog.lookup.v1",
+        "parameters": {
+          "key": "synthetic-item-17"
+        },
+        "tool_name": "lookup"
+      },
+      "run_id": "SYNTH-RUN-017",
+      "state": {
+        "approved": true,
+        "lookup_key": "synthetic-item-17",
+        "request_id": "REQ-G03-P05",
+        "retries": 1,
+        "run_note": "synthetic-note-17",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G03-P06",
+      "completed_path": [
+        "start",
+        "prepare",
+        "approval.review",
+        "tool.lookup"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G03-approval",
+      "graph_version": "1.0.0",
+      "paused_at": "AFTER_TOOL_RESULT",
+      "paused_node_id": "tool.lookup",
+      "pending_action": {
+        "kind": "none"
+      },
+      "run_id": "SYNTH-RUN-018",
+      "state": {
+        "approved": true,
+        "lookup_key": "synthetic-item-18",
+        "lookup_result": {
+          "item": "synthetic-item-18"
+        },
+        "request_id": "REQ-G03-P06",
+        "retries": 1,
+        "run_note": "synthetic-note-18",
+        "score": 2.5
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G04-P01",
+      "completed_path": [
+        "start",
+        "prepare"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G04-tool-chain",
+      "graph_version": "1.0.0",
+      "paused_at": "BEFORE_NODE",
+      "paused_node_id": "tool.lookup",
+      "pending_action": {
+        "kind": "none"
+      },
+      "run_id": "SYNTH-RUN-019",
+      "state": {
+        "lookup_key": "synthetic-item-19",
+        "request_id": "REQ-G04-P01",
+        "retries": 0,
+        "run_note": "synthetic-note-19",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G04-P02",
+      "completed_path": [
+        "start",
+        "prepare",
+        "tool.lookup",
+        "tool.enrich"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G04-tool-chain",
+      "graph_version": "1.0.0",
+      "paused_at": "AFTER_NODE",
+      "paused_node_id": "tool.enrich",
+      "pending_action": {
+        "kind": "none"
+      },
+      "run_id": "SYNTH-RUN-020",
+      "state": {
+        "enrich_result": {
+          "detail": "synthetic-detail-20"
+        },
+        "lookup_key": "synthetic-item-20",
+        "lookup_result": {
+          "item": "synthetic-item-20"
+        },
+        "request_id": "REQ-G04-P02",
+        "retries": 1,
+        "run_note": "synthetic-note-20",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G04-P03",
+      "completed_path": [
+        "start",
+        "prepare",
+        "tool.lookup",
+        "tool.enrich"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G04-tool-chain",
+      "graph_version": "1.0.0",
+      "paused_at": "WAITING_APPROVAL",
+      "paused_node_id": "task.finalize",
+      "pending_action": {
+        "approval_key": "approved",
+        "kind": "approval"
+      },
+      "run_id": "SYNTH-RUN-021",
+      "state": {
+        "approved": true,
+        "enrich_result": {
+          "detail": "synthetic-detail-21"
+        },
+        "lookup_key": "synthetic-item-21",
+        "lookup_result": {
+          "item": "synthetic-item-21"
+        },
+        "request_id": "REQ-G04-P03",
+        "retries": 1,
+        "run_note": "synthetic-note-21",
+        "score": 2.5
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G04-P04",
+      "completed_path": [
+        "start",
+        "prepare",
+        "tool.lookup"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G04-tool-chain",
+      "graph_version": "1.0.0",
+      "paused_at": "WAITING_TOOL_RESULT",
+      "paused_node_id": "tool.enrich",
+      "pending_action": {
+        "kind": "tool_result",
+        "operation_id": "catalog.enrich.v1",
+        "parameters": {
+          "item": "synthetic-item-22"
+        },
+        "tool_name": "enrich"
+      },
+      "run_id": "SYNTH-RUN-022",
+      "state": {
+        "lookup_key": "synthetic-item-22",
+        "lookup_result": {
+          "item": "synthetic-item-22"
+        },
+        "request_id": "REQ-G04-P04",
+        "retries": 0,
+        "run_note": "synthetic-note-22",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G04-P05",
+      "completed_path": [
+        "start",
+        "prepare",
+        "tool.lookup"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G04-tool-chain",
+      "graph_version": "1.0.0",
+      "paused_at": "BEFORE_TOOL_DISPATCH",
+      "paused_node_id": "tool.enrich",
+      "pending_action": {
+        "kind": "tool_dispatch",
+        "operation_id": "catalog.enrich.v1",
+        "parameters": {
+          "item": "synthetic-item-23"
+        },
+        "tool_name": "enrich"
+      },
+      "run_id": "SYNTH-RUN-023",
+      "state": {
+        "lookup_key": "synthetic-item-23",
+        "lookup_result": {
+          "item": "synthetic-item-23"
+        },
+        "request_id": "REQ-G04-P05",
+        "retries": 1,
+        "run_note": "synthetic-note-23",
+        "score": 4.0
+      },
+      "state_schema_version": "1.0.0"
+    },
+    {
+      "checkpoint_id": "CP-G04-P06",
+      "completed_path": [
+        "start",
+        "prepare",
+        "tool.lookup",
+        "tool.enrich"
+      ],
+      "contract_version": "resumematrix/v1",
+      "graph_id": "G04-tool-chain",
+      "graph_version": "1.0.0",
+      "paused_at": "AFTER_TOOL_RESULT",
+      "paused_node_id": "tool.enrich",
+      "pending_action": {
+        "kind": "none"
+      },
+      "run_id": "SYNTH-RUN-024",
+      "state": {
+        "enrich_result": {
+          "detail": "synthetic-detail-24"
+        },
+        "lookup_key": "synthetic-item-24",
+        "lookup_result": {
+          "item": "synthetic-item-24"
+        },
+        "request_id": "REQ-G04-P06",
+        "retries": 1,
+        "run_note": "synthetic-note-24",
+        "score": 2.5
+      },
+      "state_schema_version": "1.0.0"
+    }
+  ],
+  "contract_version": "resumematrix/v1",
+  "contract_versions": {
+    "canonical_hash": "1.0.0",
+    "checkpoint": "1.0.0",
+    "compatibility_enums": "1.0.0",
+    "graph": "1.0.0",
+    "state": "1.0.0",
+    "tool": "1.0.0"
+  },
+  "generator_version": "p019-t002-generator/1.0.0",
+  "graphs": [
+    {
+      "contract_version": "resumematrix/v1",
+      "edges": [
+        {
+          "from": "start",
+          "to": "prepare"
+        },
+        {
+          "from": "prepare",
+          "to": "tool.lookup"
+        },
+        {
+          "from": "tool.lookup",
+          "to": "task.finalize"
+        },
+        {
+          "from": "task.finalize",
+          "to": "terminal"
+        }
+      ],
+      "entry_node": "start",
+      "graph_id": "G01-linear",
+      "graph_version": "1.0.0",
+      "nodes": [
+        {
+          "kind": "start",
+          "next": "prepare",
+          "node_id": "start",
+          "reads": [],
+          "semantic_key": "start",
+          "writes": [
+            "request_id",
+            "retries",
+            "score",
+            "run_note"
+          ]
+        },
+        {
+          "kind": "task",
+          "next": "tool.lookup",
+          "node_id": "prepare",
+          "reads": [
+            "request_id"
+          ],
+          "semantic_key": "prepare",
+          "writes": [
+            "lookup_key"
+          ]
+        },
+        {
+          "kind": "tool",
+          "next": "task.finalize",
+          "node_id": "tool.lookup",
+          "reads": [
+            "lookup_key"
+          ],
+          "semantic_key": "lookup",
+          "writes": [
+            "lookup_result"
+          ]
+        },
+        {
+          "kind": "task",
+          "next": "terminal",
+          "node_id": "task.finalize",
+          "reads": [
+            "lookup_result"
+          ],
+          "semantic_key": "finalize",
+          "writes": []
+        },
+        {
+          "kind": "terminal",
+          "next": null,
+          "node_id": "terminal",
+          "reads": [],
+          "semantic_key": "terminal",
+          "writes": []
+        }
+      ]
+    },
+    {
+      "contract_version": "resumematrix/v1",
+      "edges": [
+        {
+          "from": "start",
+          "to": "prepare"
+        },
+        {
+          "from": "prepare",
+          "to": "check.approved"
+        },
+        {
+          "condition": "true",
+          "from": "check.approved",
+          "to": "task.go"
+        },
+        {
+          "condition": "false",
+          "from": "check.approved",
+          "to": "terminal"
+        },
+        {
+          "from": "task.go",
+          "to": "tool.lookup"
+        },
+        {
+          "from": "tool.lookup",
+          "to": "task.finalize"
+        },
+        {
+          "from": "task.finalize",
+          "to": "terminal"
+        }
+      ],
+      "entry_node": "start",
+      "graph_id": "G02-conditional",
+      "graph_version": "1.0.0",
+      "nodes": [
+        {
+          "kind": "start",
+          "next": "prepare",
+          "node_id": "start",
+          "reads": [],
+          "semantic_key": "start",
+          "writes": [
+            "request_id",
+            "retries",
+            "score",
+            "run_note"
+          ]
+        },
+        {
+          "kind": "task",
+          "next": "check.approved",
+          "node_id": "prepare",
+          "reads": [
+            "request_id"
+          ],
+          "semantic_key": "prepare",
+          "writes": [
+            "lookup_key",
+            "approved"
+          ]
+        },
+        {
+          "branches": {
+            "false": "terminal",
+            "true": "task.go"
+          },
+          "kind": "conditional",
+          "next": null,
+          "node_id": "check.approved",
+          "reads": [
+            "approved"
+          ],
+          "semantic_key": "check-approved",
+          "writes": []
+        },
+        {
+          "kind": "task",
+          "next": "tool.lookup",
+          "node_id": "task.go",
+          "reads": [
+            "lookup_key"
+          ],
+          "semantic_key": "go",
+          "writes": []
+        },
+        {
+          "kind": "tool",
+          "next": "task.finalize",
+          "node_id": "tool.lookup",
+          "reads": [
+            "lookup_key"
+          ],
+          "semantic_key": "lookup",
+          "writes": [
+            "lookup_result"
+          ]
+        },
+        {
+          "kind": "task",
+          "next": "terminal",
+          "node_id": "task.finalize",
+          "reads": [
+            "lookup_result"
+          ],
+          "semantic_key": "finalize",
+          "writes": []
+        },
+        {
+          "kind": "terminal",
+          "next": null,
+          "node_id": "terminal",
+          "reads": [],
+          "semantic_key": "terminal",
+          "writes": []
+        }
+      ]
+    },
+    {
+      "contract_version": "resumematrix/v1",
+      "edges": [
+        {
+          "from": "start",
+          "to": "prepare"
+        },
+        {
+          "from": "prepare",
+          "to": "approval.review"
+        },
+        {
+          "from": "approval.review",
+          "to": "tool.lookup"
+        },
+        {
+          "from": "tool.lookup",
+          "to": "task.finalize"
+        },
+        {
+          "from": "task.finalize",
+          "to": "terminal"
+        }
+      ],
+      "entry_node": "start",
+      "graph_id": "G03-approval",
+      "graph_version": "1.0.0",
+      "nodes": [
+        {
+          "kind": "start",
+          "next": "prepare",
+          "node_id": "start",
+          "reads": [],
+          "semantic_key": "start",
+          "writes": [
+            "request_id",
+            "retries",
+            "score",
+            "run_note"
+          ]
+        },
+        {
+          "kind": "task",
+          "next": "approval.review",
+          "node_id": "prepare",
+          "reads": [
+            "request_id"
+          ],
+          "semantic_key": "prepare",
+          "writes": [
+            "lookup_key"
+          ]
+        },
+        {
+          "kind": "approval",
+          "next": "tool.lookup",
+          "node_id": "approval.review",
+          "reads": [
+            "request_id"
+          ],
+          "semantic_key": "approval-review",
+          "writes": [
+            "approved"
+          ]
+        },
+        {
+          "kind": "tool",
+          "next": "task.finalize",
+          "node_id": "tool.lookup",
+          "reads": [
+            "lookup_key"
+          ],
+          "semantic_key": "lookup",
+          "writes": [
+            "lookup_result"
+          ]
+        },
+        {
+          "kind": "task",
+          "next": "terminal",
+          "node_id": "task.finalize",
+          "reads": [
+            "lookup_result"
+          ],
+          "semantic_key": "finalize",
+          "writes": []
+        },
+        {
+          "kind": "terminal",
+          "next": null,
+          "node_id": "terminal",
+          "reads": [],
+          "semantic_key": "terminal",
+          "writes": []
+        }
+      ]
+    },
+    {
+      "contract_version": "resumematrix/v1",
+      "edges": [
+        {
+          "from": "start",
+          "to": "prepare"
+        },
+        {
+          "from": "prepare",
+          "to": "tool.lookup"
+        },
+        {
+          "from": "tool.lookup",
+          "to": "tool.enrich"
+        },
+        {
+          "from": "tool.enrich",
+          "to": "task.finalize"
+        },
+        {
+          "from": "task.finalize",
+          "to": "terminal"
+        }
+      ],
+      "entry_node": "start",
+      "graph_id": "G04-tool-chain",
+      "graph_version": "1.0.0",
+      "nodes": [
+        {
+          "kind": "start",
+          "next": "prepare",
+          "node_id": "start",
+          "reads": [],
+          "semantic_key": "start",
+          "writes": [
+            "request_id",
+            "retries",
+            "score",
+            "run_note"
+          ]
+        },
+        {
+          "kind": "task",
+          "next": "tool.lookup",
+          "node_id": "prepare",
+          "reads": [
+            "request_id"
+          ],
+          "semantic_key": "prepare",
+          "writes": [
+            "lookup_key"
+          ]
+        },
+        {
+          "kind": "tool",
+          "next": "tool.enrich",
+          "node_id": "tool.lookup",
+          "reads": [
+            "lookup_key"
+          ],
+          "semantic_key": "lookup",
+          "writes": [
+            "lookup_result"
+          ]
+        },
+        {
+          "kind": "tool",
+          "next": "task.finalize",
+          "node_id": "tool.enrich",
+          "reads": [
+            "lookup_result"
+          ],
+          "semantic_key": "enrich",
+          "writes": [
+            "enrich_result"
+          ]
+        },
+        {
+          "kind": "task",
+          "next": "terminal",
+          "node_id": "task.finalize",
+          "reads": [
+            "enrich_result"
+          ],
+          "semantic_key": "finalize",
+          "writes": []
+        },
+        {
+          "kind": "terminal",
+          "next": null,
+          "node_id": "terminal",
+          "reads": [],
+          "semantic_key": "terminal",
+          "writes": []
+        }
+      ]
+    }
+  ],
+  "seed": "P019-RESUMEMATRIX-S0-2026-01",
+  "state_schema": {
+    "contract_version": "resumematrix/v1",
+    "properties": {
+      "approved": {
+        "type": "boolean"
+      },
+      "enrich_result": {
+        "properties": {
+          "detail": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "detail"
+        ],
+        "type": "object"
+      },
+      "lookup_key": {
+        "type": "string"
+      },
+      "lookup_result": {
+        "properties": {
+          "item": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "item"
+        ],
+        "type": "object"
+      },
+      "request_id": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "retries": {
+        "maximum": 5,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "run_note": {
+        "type": "string"
+      },
+      "score": {
+        "type": "number"
+      }
+    },
+    "required": [
+      "request_id"
+    ],
+    "schema_version": "1.0.0"
+  },
+  "tool_contracts": [
+    {
+      "contract_version": "resumematrix/v1",
+      "mock_result": {
+        "payload": {
+          "item": "synthetic-item-01"
+        },
+        "status": "ok"
+      },
+      "operation_id": "catalog.lookup.v1",
+      "parameters_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "key": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "key"
+        ],
+        "type": "object"
+      },
+      "tool_name": "lookup"
+    },
+    {
+      "contract_version": "resumematrix/v1",
+      "mock_result": {
+        "payload": {
+          "detail": "synthetic-detail-01"
+        },
+        "status": "ok"
+      },
+      "operation_id": "catalog.enrich.v1",
+      "parameters_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "item": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "item"
+        ],
+        "type": "object"
+      },
+      "tool_name": "enrich"
+    },
+    {
+      "contract_version": "resumematrix/v1",
+      "mock_result": {
+        "payload": {
+          "archived": true
+        },
+        "status": "ok"
+      },
+      "operation_id": "catalog.archive.v1",
+      "parameters_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "key": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "key"
+        ],
+        "type": "object"
+      },
+      "tool_name": "archive"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+CMD: .venv/bin/python -m resumematrix.cli verify-s0
+ELAPSED_S: 10
+EXIT: 0
+---
+verify-s0: PASS (label match 168/168; incompatible 48/48; silent loss 0; wrong node 0; false block 0/72; repeat 100 runs identical=True)

@@ -1,0 +1,27 @@
+body { font-family: system-ui, sans-serif; margin: 0; color: #111; background: #fff; }
+main { max-width: 1400px; margin: 0 auto; padding: 16px; }
+header p, footer p { max-width: 90ch; }
+.panels { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+@media (max-width: 900px) { .panels { grid-template-columns: 1fr; } }
+.graph-panel { border: 1px solid #888; padding: 12px; overflow-x: auto; }
+.graph-panel svg { display: block; }
+.graph-panel g[role="button"]:focus { outline: 3px solid #000; outline-offset: 2px; }
+.node-list { font-size: 13px; }
+.removed-note { background: #f4cccc; padding: 8px; }
+.paths { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+@media (max-width: 900px) { .paths { grid-template-columns: 1fr; } }
+dl > div { margin: 4px 0; }
+dt { font-weight: bold; display: inline; }
+dt::after { content: ": "; }
+dd { display: inline; margin: 0; }
+select { font-size: 15px; max-width: 100%; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.compatibility-matrix table { border-collapse: collapse; margin: 12px 0; }
+.compatibility-matrix th, .compatibility-matrix td { border: 1px solid #888; padding: 4px 8px; text-align: left; }
+.matrix-cell { min-width: 44px; min-height: 32px; font-weight: bold; cursor: pointer; }
+.matrix-cell-compatible { background: #d9ead3; }
+.matrix-cell-migration_required { background: #fff2cc; }
+.matrix-cell-incompatible { background: #f4cccc; }
+.matrix-cell-unverifiable { background: #d9d9d9; }
+.compatibility-matrix fieldset label { margin-right: 12px; }
+nav[aria-label="Views"] button[aria-pressed="true"] { font-weight: bold; outline: 2px solid #000; }
